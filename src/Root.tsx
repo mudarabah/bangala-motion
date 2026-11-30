@@ -19,6 +19,7 @@ import { TOTAL_SECONDS_18, Video18 } from "./v18/Mishtio";
 import { TOTAL_SECONDS_19, Video19 } from "./v19/MishtioCatalog";
 import { TOTAL_SECONDS_20, Video20 } from "./v20/MishtioNights";
 import { TOTAL_SECONDS_24, Video24 } from "./v24/MishtioExplainer";
+import { TOTAL_SECONDS_25, Video25 } from "./v25/Tutor";
 import { TOTAL_SECONDS_21, Video21 } from "./v21/NoStock";
 import { TOTAL_SECONDS_22, Video22 } from "./v22/Udyokta";
 import { TOTAL_SECONDS_23, Video23 } from "./v23/HairClip";
@@ -28,6 +29,16 @@ import { TOTAL_SECONDS, Video } from "./Video";
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Folder name="Tutor">
+        <Composition
+          id="HomeTutorCombined"
+          component={Video25}
+          durationInFrames={Math.ceil(TOTAL_SECONDS_25 * 30)}
+          fps={30}
+          width={3840}
+          height={2160}
+        />
+      </Folder>
       <Folder name="Mishtio">
         <Composition
           id="MishtioExplainer"

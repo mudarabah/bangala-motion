@@ -1,0 +1,641 @@
+{
+  "language_code": null,
+  "segments": [
+    {
+      "text": "\u0986\u09aa\u09a8\u09be\u09b0 \u09b8\u09a8\u09cd\u09a4\u09be\u09a8\u09c7\u09b0 \u099c\u09a8\u09cd\u09af \u0995\u09bf \u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc \u09b6\u09bf\u0995\u09cd\u09b7\u09be \u09b6\u09be\u0996\u09be\u09b0 \u098f\u0995\u099c\u09a8 \u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09af\u09cb\u0997\u09cd\u09af \u0997\u09c3\u09b9\u09b6\u09bf\u0995\u09cd\u09b7\u0995 \u0996\u09c1\u0981\u099c\u099b\u09c7\u09a8? Public \u09ac\u09bf\u09b6\u09cd\u09ac\u09ac\u09bf\u09a6\u09cd\u09af\u09be\u09b2\u09af\u09bc \u09a5\u09c7\u0995\u09c7 BBA, MBA \u09b8\u09ae\u09cd\u09aa\u09a8\u09cd\u09a8 \u0995\u09b0\u09be \u09b6\u09bf\u0995\u09cd\u09b7\u0995 \u09aa\u09a1\u09bc\u09be\u09ac\u09c7\u09a8\u0964 \u09a8\u09ac\u09ae \u09a5\u09c7\u0995\u09c7 \u09a6\u09cd\u09ac\u09be\u09a6\u09b6 \u09b6\u09cd\u09b0\u09c7\u09a3\u09c0, \u09b9\u09bf\u09b8\u09be\u09ac\u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8, Finance \u0993 Banking \u098f\u09ac\u0982 \u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc \u0989\u09a6\u09cd\u09af\u09cb\u0997 \u09b8\u09b9 \u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc \u09b6\u09bf\u0995\u09cd\u09b7\u09be\u09b0 \u09b8\u09ac \u09ac\u09bf\u09b7\u09af\u09bc\u0964 \u09ae\u09c1\u0996\u09b8\u09cd\u09a5 \u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09a4\u09be \u09a8\u09af\u09bc, \u09ac\u09b0\u0982 \u09a7\u09be\u09b0\u09a3\u09be\u09b0 \u09b8\u09cd\u09ac\u099a\u09cd\u099b\u09a4\u09be\u09b0 \u0989\u09aa\u09b0 \u0997\u09c1\u09b0\u09c1\u09a4\u09cd\u09ac \u09a6\u09bf\u09af\u09bc\u09c7 \u09aa\u09a1\u09bc\u09be\u09a8\u09cb \u09b9\u09af\u09bc\u0964 \u09ae\u09bf\u09b0\u09aa\u09c1\u09b0 \u098f\u09b2\u09be\u0995\u09be\u09af\u09bc \u09ac\u09be\u09b8\u09be\u09af\u09bc \u0997\u09bf\u09af\u09bc\u09c7 \u09af\u09a4\u09cd\u09a8 \u09b8\u09b9\u0995\u09be\u09b0\u09c7 \u09aa\u09a1\u09bc\u09be\u09a8\u09cb \u09b9\u09af\u09bc\u0964 \u09b8\u09a8\u09cd\u09a4\u09be\u09a8\u09c7\u09b0 Academic \u09ad\u09bf\u09a4\u09cd\u09a4\u09bf \u09ae\u099c\u09ac\u09c1\u09a4 \u0995\u09b0\u09a4\u09c7 \u0986\u099c\u0987 \u09af\u09cb\u0997\u09be\u09af\u09cb\u0997 \u0995\u09b0\u09c1\u09a8\u0964",
+      "start_time": 0.18,
+      "end_time": 28.98,
+      "speaker": {
+        "id": "speaker_0",
+        "name": "Speaker 0"
+      },
+      "words": [
+        {
+          "text": "\u0986\u09aa\u09a8\u09be\u09b0",
+          "start_time": 0.18,
+          "end_time": 0.44
+        },
+        {
+          "text": " ",
+          "start_time": 0.44,
+          "end_time": 0.5
+        },
+        {
+          "text": "\u09b8\u09a8\u09cd\u09a4\u09be\u09a8\u09c7\u09b0",
+          "start_time": 0.5,
+          "end_time": 0.96
+        },
+        {
+          "text": " ",
+          "start_time": 0.96,
+          "end_time": 1.0
+        },
+        {
+          "text": "\u099c\u09a8\u09cd\u09af",
+          "start_time": 1.02,
+          "end_time": 1.22
+        },
+        {
+          "text": " ",
+          "start_time": 1.22,
+          "end_time": 1.32
+        },
+        {
+          "text": "\u0995\u09bf",
+          "start_time": 1.32,
+          "end_time": 1.5
+        },
+        {
+          "text": " ",
+          "start_time": 1.5,
+          "end_time": 1.88
+        },
+        {
+          "text": "\u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc",
+          "start_time": 1.88,
+          "end_time": 2.22
+        },
+        {
+          "text": " ",
+          "start_time": 2.22,
+          "end_time": 2.3
+        },
+        {
+          "text": "\u09b6\u09bf\u0995\u09cd\u09b7\u09be",
+          "start_time": 2.3,
+          "end_time": 2.56
+        },
+        {
+          "text": " ",
+          "start_time": 2.56,
+          "end_time": 2.62
+        },
+        {
+          "text": "\u09b6\u09be\u0996\u09be\u09b0",
+          "start_time": 2.62,
+          "end_time": 2.88
+        },
+        {
+          "text": " ",
+          "start_time": 2.88,
+          "end_time": 2.94
+        },
+        {
+          "text": "\u098f\u0995\u099c\u09a8",
+          "start_time": 2.94,
+          "end_time": 3.24
+        },
+        {
+          "text": " ",
+          "start_time": 3.24,
+          "end_time": 3.44
+        },
+        {
+          "text": "\u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09af\u09cb\u0997\u09cd\u09af",
+          "start_time": 3.44,
+          "end_time": 4.04
+        },
+        {
+          "text": " ",
+          "start_time": 4.04,
+          "end_time": 4.14
+        },
+        {
+          "text": "\u0997\u09c3\u09b9\u09b6\u09bf\u0995\u09cd\u09b7\u0995",
+          "start_time": 4.14,
+          "end_time": 4.68
+        },
+        {
+          "text": " ",
+          "start_time": 4.68,
+          "end_time": 4.74
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u099b\u09c7\u09a8?",
+          "start_time": 4.74,
+          "end_time": 5.16
+        },
+        {
+          "text": " ",
+          "start_time": 5.16,
+          "end_time": 5.16
+        },
+        {
+          "text": "Public",
+          "start_time": 5.64,
+          "end_time": 5.94
+        },
+        {
+          "text": " ",
+          "start_time": 5.94,
+          "end_time": 6.0
+        },
+        {
+          "text": "\u09ac\u09bf\u09b6\u09cd\u09ac\u09ac\u09bf\u09a6\u09cd\u09af\u09be\u09b2\u09af\u09bc",
+          "start_time": 6.0,
+          "end_time": 6.64
+        },
+        {
+          "text": " ",
+          "start_time": 6.64,
+          "end_time": 6.7
+        },
+        {
+          "text": "\u09a5\u09c7\u0995\u09c7",
+          "start_time": 6.7,
+          "end_time": 6.98
+        },
+        {
+          "text": " ",
+          "start_time": 6.98,
+          "end_time": 7.16
+        },
+        {
+          "text": "BBA,",
+          "start_time": 7.16,
+          "end_time": 7.58
+        },
+        {
+          "text": " ",
+          "start_time": 7.58,
+          "end_time": 7.84
+        },
+        {
+          "text": "MBA",
+          "start_time": 7.84,
+          "end_time": 8.14
+        },
+        {
+          "text": " ",
+          "start_time": 8.14,
+          "end_time": 8.22
+        },
+        {
+          "text": "\u09b8\u09ae\u09cd\u09aa\u09a8\u09cd\u09a8",
+          "start_time": 8.22,
+          "end_time": 8.6
+        },
+        {
+          "text": " ",
+          "start_time": 8.6,
+          "end_time": 8.66
+        },
+        {
+          "text": "\u0995\u09b0\u09be",
+          "start_time": 8.68,
+          "end_time": 8.86
+        },
+        {
+          "text": " ",
+          "start_time": 8.86,
+          "end_time": 8.94
+        },
+        {
+          "text": "\u09b6\u09bf\u0995\u09cd\u09b7\u0995",
+          "start_time": 8.94,
+          "end_time": 9.26
+        },
+        {
+          "text": " ",
+          "start_time": 9.26,
+          "end_time": 9.32
+        },
+        {
+          "text": "\u09aa\u09a1\u09bc\u09be\u09ac\u09c7\u09a8\u0964",
+          "start_time": 9.32,
+          "end_time": 10.02
+        },
+        {
+          "text": " ",
+          "start_time": 10.02,
+          "end_time": 10.08
+        },
+        {
+          "text": "\u09a8\u09ac\u09ae",
+          "start_time": 10.1,
+          "end_time": 10.32
+        },
+        {
+          "text": " ",
+          "start_time": 10.32,
+          "end_time": 10.42
+        },
+        {
+          "text": "\u09a5\u09c7\u0995\u09c7",
+          "start_time": 10.42,
+          "end_time": 10.64
+        },
+        {
+          "text": " ",
+          "start_time": 10.64,
+          "end_time": 10.7
+        },
+        {
+          "text": "\u09a6\u09cd\u09ac\u09be\u09a6\u09b6",
+          "start_time": 10.7,
+          "end_time": 11.02
+        },
+        {
+          "text": " ",
+          "start_time": 11.02,
+          "end_time": 11.08
+        },
+        {
+          "text": "\u09b6\u09cd\u09b0\u09c7\u09a3\u09c0,",
+          "start_time": 11.08,
+          "end_time": 11.36
+        },
+        {
+          "text": " ",
+          "start_time": 11.36,
+          "end_time": 11.64
+        },
+        {
+          "text": "\u09b9\u09bf\u09b8\u09be\u09ac\u09ac\u09bf\u099c\u09cd\u099e\u09be\u09a8,",
+          "start_time": 11.64,
+          "end_time": 12.3
+        },
+        {
+          "text": " ",
+          "start_time": 12.3,
+          "end_time": 12.6
+        },
+        {
+          "text": "Finance",
+          "start_time": 12.6,
+          "end_time": 13.0
+        },
+        {
+          "text": " ",
+          "start_time": 13.0,
+          "end_time": 13.06
+        },
+        {
+          "text": "\u0993",
+          "start_time": 13.08,
+          "end_time": 13.12
+        },
+        {
+          "text": " ",
+          "start_time": 13.12,
+          "end_time": 13.22
+        },
+        {
+          "text": "Banking",
+          "start_time": 13.22,
+          "end_time": 13.64
+        },
+        {
+          "text": " ",
+          "start_time": 13.64,
+          "end_time": 13.9
+        },
+        {
+          "text": "\u098f\u09ac\u0982",
+          "start_time": 13.9,
+          "end_time": 14.08
+        },
+        {
+          "text": " ",
+          "start_time": 14.08,
+          "end_time": 14.16
+        },
+        {
+          "text": "\u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc",
+          "start_time": 14.16,
+          "end_time": 14.58
+        },
+        {
+          "text": " ",
+          "start_time": 14.58,
+          "end_time": 14.64
+        },
+        {
+          "text": "\u0989\u09a6\u09cd\u09af\u09cb\u0997",
+          "start_time": 14.64,
+          "end_time": 14.9
+        },
+        {
+          "text": " ",
+          "start_time": 14.9,
+          "end_time": 15.0
+        },
+        {
+          "text": "\u09b8\u09b9",
+          "start_time": 15.0,
+          "end_time": 15.2
+        },
+        {
+          "text": " ",
+          "start_time": 15.2,
+          "end_time": 15.46
+        },
+        {
+          "text": "\u09ac\u09cd\u09af\u09ac\u09b8\u09be\u09af\u09bc",
+          "start_time": 15.46,
+          "end_time": 15.82
+        },
+        {
+          "text": " ",
+          "start_time": 15.82,
+          "end_time": 15.9
+        },
+        {
+          "text": "\u09b6\u09bf\u0995\u09cd\u09b7\u09be\u09b0",
+          "start_time": 15.9,
+          "end_time": 16.219
+        },
+        {
+          "text": " ",
+          "start_time": 16.219,
+          "end_time": 16.4
+        },
+        {
+          "text": "\u09b8\u09ac",
+          "start_time": 16.4,
+          "end_time": 16.58
+        },
+        {
+          "text": " ",
+          "start_time": 16.58,
+          "end_time": 16.62
+        },
+        {
+          "text": "\u09ac\u09bf\u09b7\u09af\u09bc\u0964",
+          "start_time": 16.62,
+          "end_time": 17.32
+        },
+        {
+          "text": " ",
+          "start_time": 17.32,
+          "end_time": 17.38
+        },
+        {
+          "text": "\u09ae\u09c1\u0996\u09b8\u09cd\u09a5",
+          "start_time": 17.4,
+          "end_time": 17.8
+        },
+        {
+          "text": " ",
+          "start_time": 17.8,
+          "end_time": 17.86
+        },
+        {
+          "text": "\u09a8\u09bf\u09b0\u09cd\u09ad\u09b0\u09a4\u09be",
+          "start_time": 17.86,
+          "end_time": 18.34
+        },
+        {
+          "text": " ",
+          "start_time": 18.34,
+          "end_time": 18.42
+        },
+        {
+          "text": "\u09a8\u09af\u09bc,",
+          "start_time": 18.42,
+          "end_time": 18.58
+        },
+        {
+          "text": " ",
+          "start_time": 18.58,
+          "end_time": 18.92
+        },
+        {
+          "text": "\u09ac\u09b0\u0982",
+          "start_time": 18.92,
+          "end_time": 19.16
+        },
+        {
+          "text": " ",
+          "start_time": 19.16,
+          "end_time": 19.3
+        },
+        {
+          "text": "\u09a7\u09be\u09b0\u09a3\u09be\u09b0",
+          "start_time": 19.3,
+          "end_time": 19.76
+        },
+        {
+          "text": " ",
+          "start_time": 19.76,
+          "end_time": 19.84
+        },
+        {
+          "text": "\u09b8\u09cd\u09ac\u099a\u09cd\u099b\u09a4\u09be\u09b0",
+          "start_time": 19.84,
+          "end_time": 20.3
+        },
+        {
+          "text": " ",
+          "start_time": 20.3,
+          "end_time": 20.34
+        },
+        {
+          "text": "\u0989\u09aa\u09b0",
+          "start_time": 20.34,
+          "end_time": 20.56
+        },
+        {
+          "text": " ",
+          "start_time": 20.56,
+          "end_time": 20.62
+        },
+        {
+          "text": "\u0997\u09c1\u09b0\u09c1\u09a4\u09cd\u09ac",
+          "start_time": 20.62,
+          "end_time": 20.92
+        },
+        {
+          "text": " ",
+          "start_time": 20.92,
+          "end_time": 21.0
+        },
+        {
+          "text": "\u09a6\u09bf\u09af\u09bc\u09c7",
+          "start_time": 21.0,
+          "end_time": 21.14
+        },
+        {
+          "text": " ",
+          "start_time": 21.14,
+          "end_time": 21.2
+        },
+        {
+          "text": "\u09aa\u09a1\u09bc\u09be\u09a8\u09cb",
+          "start_time": 21.2,
+          "end_time": 21.48
+        },
+        {
+          "text": " ",
+          "start_time": 21.48,
+          "end_time": 21.54
+        },
+        {
+          "text": "\u09b9\u09af\u09bc\u0964",
+          "start_time": 21.54,
+          "end_time": 22.04
+        },
+        {
+          "text": " ",
+          "start_time": 22.04,
+          "end_time": 22.1
+        },
+        {
+          "text": "\u09ae\u09bf\u09b0\u09aa\u09c1\u09b0",
+          "start_time": 22.12,
+          "end_time": 22.44
+        },
+        {
+          "text": " ",
+          "start_time": 22.44,
+          "end_time": 22.5
+        },
+        {
+          "text": "\u098f\u09b2\u09be\u0995\u09be\u09af\u09bc",
+          "start_time": 22.5,
+          "end_time": 22.86
+        },
+        {
+          "text": " ",
+          "start_time": 22.86,
+          "end_time": 23.16
+        },
+        {
+          "text": "\u09ac\u09be\u09b8\u09be\u09af\u09bc",
+          "start_time": 23.16,
+          "end_time": 23.48
+        },
+        {
+          "text": " ",
+          "start_time": 23.48,
+          "end_time": 23.56
+        },
+        {
+          "text": "\u0997\u09bf\u09af\u09bc\u09c7",
+          "start_time": 23.56,
+          "end_time": 23.78
+        },
+        {
+          "text": " ",
+          "start_time": 23.78,
+          "end_time": 23.86
+        },
+        {
+          "text": "\u09af\u09a4\u09cd\u09a8",
+          "start_time": 23.86,
+          "end_time": 24.12
+        },
+        {
+          "text": " ",
+          "start_time": 24.12,
+          "end_time": 24.22
+        },
+        {
+          "text": "\u09b8\u09b9\u0995\u09be\u09b0\u09c7",
+          "start_time": 24.22,
+          "end_time": 24.6
+        },
+        {
+          "text": " ",
+          "start_time": 24.6,
+          "end_time": 24.66
+        },
+        {
+          "text": "\u09aa\u09a1\u09bc\u09be\u09a8\u09cb",
+          "start_time": 24.66,
+          "end_time": 24.92
+        },
+        {
+          "text": " ",
+          "start_time": 24.92,
+          "end_time": 24.98
+        },
+        {
+          "text": "\u09b9\u09af\u09bc\u0964",
+          "start_time": 24.98,
+          "end_time": 25.5
+        },
+        {
+          "text": " ",
+          "start_time": 25.5,
+          "end_time": 25.56
+        },
+        {
+          "text": "\u09b8\u09a8\u09cd\u09a4\u09be\u09a8\u09c7\u09b0",
+          "start_time": 25.56,
+          "end_time": 26.04
+        },
+        {
+          "text": " ",
+          "start_time": 26.04,
+          "end_time": 26.12
+        },
+        {
+          "text": "Academic",
+          "start_time": 26.12,
+          "end_time": 26.56
+        },
+        {
+          "text": " ",
+          "start_time": 26.56,
+          "end_time": 26.6
+        },
+        {
+          "text": "\u09ad\u09bf\u09a4\u09cd\u09a4\u09bf",
+          "start_time": 26.6,
+          "end_time": 26.86
+        },
+        {
+          "text": " ",
+          "start_time": 26.86,
+          "end_time": 26.94
+        },
+        {
+          "text": "\u09ae\u099c\u09ac\u09c1\u09a4",
+          "start_time": 26.94,
+          "end_time": 27.3
+        },
+        {
+          "text": " ",
+          "start_time": 27.3,
+          "end_time": 27.36
+        },
+        {
+          "text": "\u0995\u09b0\u09a4\u09c7",
+          "start_time": 27.36,
+          "end_time": 27.88
+        },
+        {
+          "text": " ",
+          "start_time": 27.88,
+          "end_time": 28.02
+        },
+        {
+          "text": "\u0986\u099c\u0987",
+          "start_time": 28.02,
+          "end_time": 28.2
+        },
+        {
+          "text": " ",
+          "start_time": 28.2,
+          "end_time": 28.26
+        },
+        {
+          "text": "\u09af\u09cb\u0997\u09be\u09af\u09cb\u0997",
+          "start_time": 28.26,
+          "end_time": 28.6
+        },
+        {
+          "text": " ",
+          "start_time": 28.6,
+          "end_time": 28.66
+        },
+        {
+          "text": "\u0995\u09b0\u09c1\u09a8\u0964",
+          "start_time": 28.66,
+          "end_time": 28.98
+        }
+      ]
+    }
+  ]
+}
