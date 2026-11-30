@@ -38,15 +38,16 @@ import {
   Wallet,
 } from "lucide-react";
 import { AbsoluteFill, interpolate, staticFile, useVideoConfig } from "remotion";
-import { Appear, Background, Float, Glass, IconTile, PaletteProvider, Pop, Scene, useActive, useProgress, useTime } from "../components/kit";
+import { Appear, Background, Float, Glass, IconTile, PaletteProvider, Pop, useActive, useProgress, useTime } from "../components/kit";
 import { SfxTrack, type Cue } from "../components/SoundDesign";
-import { design, motion, pinkPalette } from "../theme";
+import { design, pinkPalette } from "../theme";
 import { Strike } from "../v2/ui";
 import { Sweep } from "../v4/parts";
 import { makeSay } from "../v11/sayf";
 import { C, Wash } from "../v11/ui";
 import { BERRY, CAKES, CHOC, Corner, MishtioCard, PINK, Photo, PinkBox } from "../mishtio/kit";
 import { BrowserShot, PhoneShot, Spot } from "./frames";
+import { LightSweep, SlideScene, T_OUT } from "./transition";
 import { audioDuration, MUTE, SCENE_START, tail, W, WORDS, type SceneKey } from "./timeline";
 
 // Throat clears hidden; prices shown as figures; the closing address shown as the URL.
@@ -701,6 +702,8 @@ const ORDER = Object.keys(SCENE_START) as SceneKey[];
 const PRE = 0.4;
 export const TOTAL_SECONDS_24 = audioDuration + tail;
 const NO_CORNER = new Set<SceneKey>(["what", "end"]);
+// Chapter changes get a light sweep: problems → Mishtio → features → who → close.
+const CHAPTERS: SceneKey[] = ["p1", "what", "shop", "who", "end"];
 
 const cues: Cue[] = [
   ...Object.values(SCENE_START).slice(1).map((i): Cue => [W[i] - 0.45, "whoosh"]),
@@ -719,7 +722,7 @@ const voiceVolume = (frame: number) => {
 
 export const Video24: React.FC = () => {
   const { fps } = useVideoConfig();
-  const overlap = motion.transitionFrames / fps;
+  const overlap = T_OUT / fps;
   return (
     <PaletteProvider value={pinkPalette}>
       <AbsoluteFill>
@@ -728,14 +731,18 @@ export const Video24: React.FC = () => {
           {ORDER.map((key, i) => {
             const Comp = SCENES[key];
             const start = W[SCENE_START[key]];
-            const to = i === ORDER.length - 1 ? TOTAL_SECONDS_24 + 1 : W[SCENE_START[ORDER[i + 1]]] - PRE + overlap;
+            const last = i === ORDER.length - 1;
+            const to = last ? TOTAL_SECONDS_24 + 1 : W[SCENE_START[ORDER[i + 1]]] - PRE + overlap;
             return (
-              <Scene key={key} from={Math.max(0, start - PRE)} to={to}>
+              <SlideScene key={key} from={Math.max(0, start - PRE)} to={to} first={i === 0} last={last}>
                 <Comp />
                 {NO_CORNER.has(key) ? null : <Corner at={start - 0.3} />}
-              </Scene>
+              </SlideScene>
             );
           })}
+          {CHAPTERS.map((k) => (
+            <LightSweep key={k} at={W[SCENE_START[k]] - PRE + 0.15} />
+          ))}
         </div>
         <Audio src={staticFile("voiceover-mishtio-explainer.mp3")} volume={voiceVolume} />
         <SfxTrack cues={cues} />

@@ -22,6 +22,8 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 // Absolute start frame of the scene we are inside, so seconds from the timeline
 // can be turned into frames local to the scene's <Sequence>.
 const StartCtx = createContext(0);
+// For videos that wrap scenes their own way (custom transitions) but still use the timing hooks.
+export const SceneStartProvider = StartCtx.Provider;
 
 // Animations start a few frames before the word so they are settled as it is heard.
 export const LEAD = 4;
