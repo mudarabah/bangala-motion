@@ -1,0 +1,4773 @@
+{
+  "language_code": null,
+  "segments": [
+    {
+      "text": "\u0986\u09aa\u09c1, Google \u098f \u0995\u09c7\u0995 \u09ae\u09bf\u09b0\u09aa\u09c1\u09b0 \u09b2\u09bf\u0996\u09b2\u09c7 \u09b8\u09ac \u09ac\u09a1\u09bc bakery \u0986\u09b8\u09c7\u0964 ",
+      "start_time": 0.36,
+      "end_time": 4.86,
+      "speaker": {
+        "id": "speaker_0",
+        "name": "Speaker 0"
+      },
+      "words": [
+        {
+          "text": "\u0986\u09aa\u09c1,",
+          "start_time": 0.36,
+          "end_time": 0.78
+        },
+        {
+          "text": " ",
+          "start_time": 0.78,
+          "end_time": 1.52
+        },
+        {
+          "text": "Google",
+          "start_time": 1.52,
+          "end_time": 1.8
+        },
+        {
+          "text": " ",
+          "start_time": 1.8,
+          "end_time": 1.82
+        },
+        {
+          "text": "\u098f",
+          "start_time": 1.84,
+          "end_time": 1.88
+        },
+        {
+          "text": " ",
+          "start_time": 1.88,
+          "end_time": 2.04
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 2.04,
+          "end_time": 2.24
+        },
+        {
+          "text": " ",
+          "start_time": 2.24,
+          "end_time": 2.32
+        },
+        {
+          "text": "\u09ae\u09bf\u09b0\u09aa\u09c1\u09b0",
+          "start_time": 2.32,
+          "end_time": 2.68
+        },
+        {
+          "text": " ",
+          "start_time": 2.68,
+          "end_time": 2.72
+        },
+        {
+          "text": "\u09b2\u09bf\u0996\u09b2\u09c7",
+          "start_time": 2.72,
+          "end_time": 3.08
+        },
+        {
+          "text": " ",
+          "start_time": 3.08,
+          "end_time": 3.46
+        },
+        {
+          "text": "\u09b8\u09ac",
+          "start_time": 3.46,
+          "end_time": 3.82
+        },
+        {
+          "text": " ",
+          "start_time": 3.82,
+          "end_time": 3.86
+        },
+        {
+          "text": "\u09ac\u09a1\u09bc",
+          "start_time": 3.86,
+          "end_time": 4.08
+        },
+        {
+          "text": " ",
+          "start_time": 4.08,
+          "end_time": 4.14
+        },
+        {
+          "text": "bakery",
+          "start_time": 4.14,
+          "end_time": 4.5
+        },
+        {
+          "text": " ",
+          "start_time": 4.5,
+          "end_time": 4.58
+        },
+        {
+          "text": "\u0986\u09b8\u09c7\u0964",
+          "start_time": 4.58,
+          "end_time": 4.86
+        },
+        {
+          "text": " ",
+          "start_time": 4.86,
+          "end_time": 4.86
+        }
+      ]
+    },
+    {
+      "text": "\u0986\u09ae\u09be\u09b0 shop \u09a4\u09cb \u0995\u09cb\u09a5\u09be\u0993 \u09a8\u09c7\u0987\u0964 ",
+      "start_time": 5.94,
+      "end_time": 7.4,
+      "speaker": {
+        "id": "speaker_0",
+        "name": "Speaker 0"
+      },
+      "words": [
+        {
+          "text": "\u0986\u09ae\u09be\u09b0",
+          "start_time": 5.94,
+          "end_time": 6.22
+        },
+        {
+          "text": " ",
+          "start_time": 6.22,
+          "end_time": 6.26
+        },
+        {
+          "text": "shop",
+          "start_time": 6.26,
+          "end_time": 6.46
+        },
+        {
+          "text": " ",
+          "start_time": 6.46,
+          "end_time": 6.52
+        },
+        {
+          "text": "\u09a4\u09cb",
+          "start_time": 6.52,
+          "end_time": 6.62
+        },
+        {
+          "text": " ",
+          "start_time": 6.62,
+          "end_time": 6.68
+        },
+        {
+          "text": "\u0995\u09cb\u09a5\u09be\u0993",
+          "start_time": 6.68,
+          "end_time": 7.06
+        },
+        {
+          "text": " ",
+          "start_time": 7.06,
+          "end_time": 7.16
+        },
+        {
+          "text": "\u09a8\u09c7\u0987\u0964",
+          "start_time": 7.16,
+          "end_time": 7.4
+        },
+        {
+          "text": " ",
+          "start_time": 7.4,
+          "end_time": 7.4
+        }
+      ]
+    },
+    {
+      "text": "\u0985\u09a5\u099a \u0986\u09ae\u09be\u09b0 \u0995\u09c7\u0995 \u0995\u09bf \u0993\u09a6\u09c7\u09b0 \u099a\u09c7\u09af\u09bc\u09c7 \u0996\u09be\u09b0\u09be\u09aa? \u0995\u09c7\u0995 \u0996\u09be\u09b0\u09be\u09aa \u09a8\u09be \u09a4\u09be\u09a8\u09bf\u09af\u09bc\u09be\u0964 \u09b8\u09ae\u09b8\u09cd\u09af\u09be \u09b9\u09b2\u09cb Google \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u099a\u09c7\u09a8\u09c7 \u09a8\u09be\u0964 \u0986\u099c \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u09a6\u09c1\u099f\u09cb \u09b6\u09ac\u09cd\u09a6 \u09b6\u09c7\u0996\u09be\u09ac\u09cb SEO \u0986\u09b0 Local SEO\u0964 Google \u09b9\u09b2\u09cb \u098f\u0995\u099f\u09be \u09ac\u09bf\u09b6\u09be\u09b2 library\u09b0 \u09ae\u09a4\u09cb \u0986\u09b0 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be website \u098f\u0995 \u098f\u0995\u099f\u09be \u09ac\u0987\u0964 \u0995\u09c7\u0989 \u0995\u09bf\u099b\u09c1 \u0996\u09c1\u0981\u099c\u09b2\u09c7 librarian \u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7 \u09ae\u09be\u09a8\u09be\u09a8\u09b8\u0987 \u09ac\u0987\u0997\u09c1\u09b2\u09cb \u09b8\u09be\u09ae\u09a8\u09c7 \u098f\u09a8\u09c7 \u09a6\u09c7\u09a8\u0964 SEO \u09ae\u09be\u09a8\u09c7 Search Engine Optimization\u0964 \u09b8\u09b9\u099c \u09ad\u09be\u09b7\u09be\u09af\u09bc \u09a4\u09cb\u09ae\u09be\u09b0 \u09ac\u0987\u09af\u09bc\u09c7\u09b0 \u0997\u09be\u09af\u09bc\u09c7 \u09aa\u09b0\u09bf\u09b7\u09cd\u0995\u09be\u09b0 label \u09b2\u09be\u0997\u09be\u09a8\u09cb \u09af\u09be\u09a4\u09c7 librarian \u09ac\u09c1\u099d\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u09a8 \u098f\u099f\u09be \u0995\u09bf\u09b8\u09c7\u09b0 \u09ac\u0987 \u0986\u09b0 \u09a0\u09bf\u0995 \u09ae\u09be\u09a8\u09c1\u09b7\u09c7\u09b0 \u09b9\u09be\u09a4\u09c7 \u09a4\u09c1\u09b2\u09c7 \u09a6\u09bf\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u09a8\u0964 \u0995\u09c7\u0989 \u09b6\u09c1\u09a7\u09c1 \u0995\u09c7\u0995 \u0996\u09c1\u0981\u099c\u09b2\u09c7 \u09b8\u09be\u09b0\u09be \u09a6\u09c7\u09b6\u09c7\u09b0 \u09b9\u09be\u099c\u09be\u09b0 \u09b9\u09be\u099c\u09be\u09b0 shop \u0986\u09b8\u09c7\u0964 \u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u0995\u09c7\u0989 \u0995\u09c7\u0995 \u09ae\u09bf\u09b0\u09aa\u09c1\u09b0 \u09ac\u09be \u0986\u09ae\u09be\u09b0 \u0995\u09be\u099b\u09c7 \u0995\u09c7\u0995\u09c7\u09b0 shop \u09b2\u09bf\u0996\u09b2\u09c7 Google \u0996\u09cb\u0981\u099c\u09c7 \u09a4\u09be\u09b0 \u0986\u09b6\u09aa\u09be\u09b6\u09c7\u09b0 shop\u0964 Local SEO \u09ae\u09be\u09a8\u09c7 Google \u0995\u09c7 \u09a4\u09cb\u09ae\u09be\u09b0 \u098f\u09b2\u09be\u0995\u09be\u099f\u09be \u099c\u09be\u09a8\u09be\u09a8\u09cb \u09af\u09be\u09a4\u09c7 \u09a4\u09cb\u09ae\u09be\u09b0 \u098f\u09b2\u09be\u0995\u09be\u09b0 \u09ae\u09be\u09a8\u09c1\u09b7 \u0995\u09c7\u0995 \u0996\u09c1\u0981\u099c\u09b2\u09c7 \u09a4\u09cb\u09ae\u09be\u09b0 shop \u099f\u09be\u0993 \u09a4\u09be\u09b0 \u09b8\u09be\u09ae\u09a8\u09c7 \u0986\u09b8\u09be\u09b0 \u09b8\u09c1\u09af\u09cb\u0997 \u09aa\u09be\u09af\u09bc\u0964 \u0995\u09bf\u09a8\u09cd\u09a4\u09c1 \u0986\u09aa\u09c1 \u0986\u09ae\u09be\u09b0 \u09a4\u09cb Facebook page \u0986\u099b\u09c7\u0964 Google \u09a6\u09bf\u09af\u09bc\u09c7 \u0995\u09bf \u09b2\u09be\u09ad? \u098f\u0995, \u09af\u09c7 \u0996\u09c1\u0981\u099c\u099b\u09c7 \u09b8\u09c7 \u0995\u09bf\u09a8\u09a4\u09c7 \u099a\u09be\u09af\u09bc\u0964 Facebook \u098f \u09ae\u09be\u09a8\u09c1\u09b7 scroll \u0995\u09b0\u09a4\u09c7 \u0995\u09b0\u09a4\u09c7 \u0995\u09c7\u0995 \u09a6\u09c7\u0996\u09c7\u0964 Google \u098f \u09ae\u09be\u09a8\u09c1\u09b7 \u09a8\u09bf\u099c\u09c7 \u09a5\u09c7\u0995\u09c7 \u0995\u09c7\u0995 \u0996\u09cb\u0981\u099c\u09c7\u0964 \u09ae\u09be\u09a8\u09c7 \u09a4\u09be\u09b0 \u098f\u0996\u09a8\u0987 \u0995\u09c7\u0995 \u09a6\u09b0\u0995\u09be\u09b0\u0964 \u09a6\u09c1\u0987, \u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8\u09c7\u09b0 \u0996\u09b0\u099a \u099b\u09be\u09a1\u09bc\u09be\u0987 Google \u098f\u09b0 \u09b8\u09be\u09a7\u09be\u09b0\u09a3 search \u098f \u0995\u09c7\u0989 \u09a4\u09cb\u09ae\u09be\u09b0 shop \u098f click \u0995\u09b0\u09b2\u09c7 \u09a4\u09be\u09b0 \u099c\u09a8\u09cd\u09af \u09a4\u09cb\u09ae\u09be\u0995\u09c7 \u099f\u09be\u0995\u09be \u09a6\u09bf\u09a4\u09c7 \u09b9\u09af\u09bc \u09a8\u09be\u0964 \u09a4\u09bf\u09a8, Google Map \u098f\u0993 shop\u0964 Customer Map \u098f \u09a6\u09c7\u0996\u09ac\u09c7 \u09a4\u09c1\u09ae\u09bf \u09a4\u09be\u09b0 \u0995\u09a4 \u0995\u09be\u099b\u09c7\u0964 \u099a\u09be\u09b0, Google Review \u09ae\u09be\u09a8\u09c7 \u09ad\u09b0\u09b8\u09be\u0964 \u09a8\u09a4\u09c1\u09a8 customer Google \u098f \u0986\u0997\u09c7\u09b0 customer \u09a6\u09c7\u09b0 review \u09a6\u09c7\u0996\u09c7 \u09ad\u09b0\u09b8\u09be \u09aa\u09be\u09af\u09bc\u0964 \u0986\u09b0 \u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7 \u09ac\u09a1\u09bc \u0995\u09a5\u09be \u09a4\u09cb\u09ae\u09be\u09b0 shop \u09a4\u0996\u09a8 \u09b6\u09c1\u09a7\u09c1 Facebook \u098f\u09b0 \u0989\u09aa\u09b0 \u09a8\u09bf\u09b0\u09cd\u09ad\u09b0 \u0995\u09b0\u09ac\u09c7 \u09a8\u09be\u0964 \u09b8\u09c1\u0996\u09ac\u09b0 \u09b9\u09b2\u09cb \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u09b0 marketing section \u098f \u098f\u0996\u09a8 \u09a8\u09a4\u09c1\u09a8 feature \u098f\u09b8\u09c7\u099b\u09c7 Google \u098f \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09be\u0993\u09af\u09bc\u09be\u0964 \u09ae\u09be\u09a4\u09cd\u09b0 \u099a\u09be\u09b0\u099f\u09be \u09a7\u09be\u09aa\u0964 \u09a7\u09be\u09aa \u098f\u0995, \u098f\u09b2\u09be\u0995\u09be \u09a6\u09be\u0993\u0964 \u09a4\u09cb\u09ae\u09be\u09b0 \u098f\u09b2\u09be\u0995\u09be \u0986\u09b0 \u09b6\u09b9\u09b0\u09c7\u09b0 \u09a8\u09be\u09ae \u09b2\u09c7\u0996\u09cb\u0964 \u09af\u09c7\u09ae\u09a8 \u09ae\u09bf\u09b0\u09aa\u09c1\u09b0, \u09a2\u09be\u0995\u09be\u0964 \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993 \u098f\u099f\u09be \u09a4\u09cb\u09ae\u09be\u09b0 shop \u098f\u09b0 \u09aa\u09be\u09a4\u09be\u0997\u09c1\u09b2\u09cb\u09b0 \u09b6\u09bf\u09b0\u09cb\u09a8\u09be\u09ae\u09c7 \u09ac\u09b8\u09bf\u09af\u09bc\u09c7 \u09a6\u09c7\u09ac\u09c7 \u09af\u09be\u09a4\u09c7 Google \u09ac\u09cb\u099d\u09c7 \u09a4\u09c1\u09ae\u09bf \u0995\u09cb\u09a5\u09be\u09af\u09bc\u0964 \u09a7\u09be\u09aa \u09a6\u09c1\u0987, Google Maps \u098f shop \u09a4\u09cb\u09b2\u09cb\u0964 \u098f\u0995\u099f\u09be free Google Business Profile \u0996\u09cb\u09b2\u09cb\u0964 Category \u09a6\u09be\u0993 \u0995\u09c7\u0995 shop \u09ac\u09be bakery \u0986\u09b0 website \u098f\u09b0 \u0998\u09b0\u09c7 \u09a4\u09cb\u09ae\u09be\u09b0 \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993 shop \u098f\u09b0 link \u09ac\u09b8\u09be\u0993\u0964 \u09a4\u09be\u09b0\u09aa\u09b0 Maps \u098f\u09b0 link \u099f\u09be \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7 paste \u0995\u09b0\u09cb\u0964 \u09a7\u09be\u09aa \u09a4\u09bf\u09a8, review \u09a8\u09be\u0993\u0964 Business Profile \u09a5\u09c7\u0995\u09c7 Ask for Reviews link copy \u0995\u09b0\u09c7 \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7 \u09b0\u09be\u0996\u09cb\u0964 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be order \u098f\u09b0 \u09aa\u09b0 customer \u0995\u09c7 WhatsApp \u098f link \u099f\u09be \u09aa\u09be\u09a0\u09be\u0993\u0964 \u09a7\u09be\u09aa \u099a\u09be\u09b0, Search Console \u09af\u09c1\u0995\u09cd\u09a4 \u0995\u09b0\u09cb\u0964 Google \u098f\u09b0 Search Console \u098f shop \u09af\u09cb\u0997 \u0995\u09b0\u09c7 \u09af\u09c7 code \u09aa\u09be\u09ac\u09c7 \u09b8\u09c7\u099f\u09be \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7 paste \u0995\u09b0\u09c7 save \u0995\u09b0\u09cb\u0964 \u09a4\u09be\u09b0\u09aa\u09b0 verify \u099a\u09be\u09aa\u09cb\u0964 \u09b6\u09c7\u09b7\u09c7 \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993 \u09a5\u09c7\u0995\u09c7 Sitemap link copy \u0995\u09b0\u09c7 \u09b8\u09c7\u0996\u09be\u09a8\u09c7 \u09a6\u09be\u0993\u0964 \u098f\u09a4\u09c7 Google \u09a4\u09cb\u09ae\u09be\u09b0 shop \u098f\u09b0 \u09b8\u09ac \u09aa\u09be\u09a4\u09be \u09b8\u09b9\u099c\u09c7 \u0996\u09c1\u0981\u099c\u09c7 \u09aa\u09be\u09af\u09bc\u0964 Search Console \u09b6\u09c1\u09a8\u09c7\u0987 \u09a4\u09cb \u09ad\u09af\u09bc \u09b2\u09be\u0997\u099b\u09c7\u0964 \u09ad\u09af\u09bc\u09c7\u09b0 \u0995\u09bf\u099b\u09c1 \u09a8\u09c7\u0987\u0964 \u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7 \u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be \u09a7\u09be\u09aa\u09c7\u09b0 \u09aa\u09be\u09b6\u09c7 \u09b2\u09c7\u0996\u09be \u0986\u099b\u09c7 \u0995\u09c0 \u0995\u09b0\u09a4\u09c7 \u09b9\u09ac\u09c7 \u0986\u09b0 \u09b8\u09b0\u09be\u09b8\u09b0\u09bf \u0996\u09cb\u09b2\u09be\u09b0 link \u0993 \u09a6\u09c7\u0993\u09af\u09bc\u09be \u0986\u099b\u09c7\u0964 \u09a4\u09be\u09b9\u09b2\u09c7 \u0995\u09be\u09b2\u0995\u09c7\u0987 \u0986\u09ae\u09bf Google \u098f \u098f\u0995 \u09a8\u09ae\u09cd\u09ac\u09b0\u09c7\u0964 \u0989\u0981\u09b9\u09c1, \u0989\u0981\u09b9\u09c1\u0964 Google \u098f \u0995\u09c7 \u0995\u09cb\u09a5\u09be\u09af\u09bc \u0986\u09b8\u09ac\u09c7 \u09b8\u09c7\u099f\u09be Google \u09a8\u09bf\u099c\u09c7 \u09a0\u09bf\u0995 \u0995\u09b0\u09c7\u0964 \u0986\u09b0 \u098f\u09a4\u09c7 \u0995\u09af\u09bc\u09c7\u0995 \u09b8\u09aa\u09cd\u09a4\u09be\u09b9 \u09ac\u09be \u09a4\u09be\u09b0 \u09ac\u09c7\u09b6\u09bf \u09b8\u09ae\u09af\u09bc \u09b2\u09be\u0997\u09a4\u09c7 \u09aa\u09be\u09b0\u09c7\u0964 \u0995\u09c7\u0989 \u09af\u09a6\u09bf \u09ac\u09b2\u09c7 \u0995\u09be\u09b2\u0995\u09c7\u0987 Google \u098f \u098f\u0995 \u09a8\u09ae\u09cd\u09ac\u09b0, \u09ac\u09c1\u099d\u09ac\u09c7 \u09b8\u09c7 \u09b8\u09a4\u09cd\u09af\u09bf \u09ac\u09b2\u099b\u09c7 \u09a8\u09be\u0964 \u09a4\u09c1\u09ae\u09bf \u09b6\u09c1\u09a7\u09c1 \u09a7\u09be\u09aa\u0997\u09c1\u09b2\u09cb \u09a0\u09bf\u0995\u09ae\u09a4\u09cb \u09b6\u09c7\u09b7 \u0995\u09b0\u09cb \u0986\u09b0 \u09a8\u09bf\u09af\u09bc\u09ae\u09bf\u09a4 review \u099c\u09ae\u09be\u0993\u0964 \u0986\u09b0\u09c7 \u098f\u0987 \u09b8\u09ac \u09a4\u09cb \u0986\u09ae\u09be\u09a6\u09c7\u09b0 \u09aa\u09be\u09b6\u09c7\u0987\u0964",
+      "start_time": 8.44,
+      "end_time": 217.56,
+      "speaker": {
+        "id": "speaker_0",
+        "name": "Speaker 0"
+      },
+      "words": [
+        {
+          "text": "\u0985\u09a5\u099a",
+          "start_time": 8.44,
+          "end_time": 8.7
+        },
+        {
+          "text": " ",
+          "start_time": 8.7,
+          "end_time": 8.82
+        },
+        {
+          "text": "\u0986\u09ae\u09be\u09b0",
+          "start_time": 9.24,
+          "end_time": 9.48
+        },
+        {
+          "text": " ",
+          "start_time": 9.48,
+          "end_time": 9.54
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 9.54,
+          "end_time": 9.7
+        },
+        {
+          "text": " ",
+          "start_time": 9.7,
+          "end_time": 9.74
+        },
+        {
+          "text": "\u0995\u09bf",
+          "start_time": 9.74,
+          "end_time": 9.84
+        },
+        {
+          "text": " ",
+          "start_time": 9.84,
+          "end_time": 9.88
+        },
+        {
+          "text": "\u0993\u09a6\u09c7\u09b0",
+          "start_time": 9.88,
+          "end_time": 10.12
+        },
+        {
+          "text": " ",
+          "start_time": 10.12,
+          "end_time": 10.18
+        },
+        {
+          "text": "\u099a\u09c7\u09af\u09bc\u09c7",
+          "start_time": 10.18,
+          "end_time": 10.32
+        },
+        {
+          "text": " ",
+          "start_time": 10.32,
+          "end_time": 10.4
+        },
+        {
+          "text": "\u0996\u09be\u09b0\u09be\u09aa?",
+          "start_time": 10.4,
+          "end_time": 10.94
+        },
+        {
+          "text": " ",
+          "start_time": 10.94,
+          "end_time": 10.94
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 11.56,
+          "end_time": 11.8
+        },
+        {
+          "text": " ",
+          "start_time": 11.8,
+          "end_time": 11.9
+        },
+        {
+          "text": "\u0996\u09be\u09b0\u09be\u09aa",
+          "start_time": 11.9,
+          "end_time": 12.3
+        },
+        {
+          "text": " ",
+          "start_time": 12.3,
+          "end_time": 12.36
+        },
+        {
+          "text": "\u09a8\u09be",
+          "start_time": 12.36,
+          "end_time": 12.52
+        },
+        {
+          "text": " ",
+          "start_time": 12.52,
+          "end_time": 12.68
+        },
+        {
+          "text": "\u09a4\u09be\u09a8\u09bf\u09af\u09bc\u09be\u0964",
+          "start_time": 12.68,
+          "end_time": 13.66
+        },
+        {
+          "text": " ",
+          "start_time": 13.66,
+          "end_time": 13.74
+        },
+        {
+          "text": "\u09b8\u09ae\u09b8\u09cd\u09af\u09be",
+          "start_time": 13.74,
+          "end_time": 14.16
+        },
+        {
+          "text": " ",
+          "start_time": 14.16,
+          "end_time": 14.2
+        },
+        {
+          "text": "\u09b9\u09b2\u09cb",
+          "start_time": 14.2,
+          "end_time": 14.48
+        },
+        {
+          "text": " ",
+          "start_time": 14.48,
+          "end_time": 14.86
+        },
+        {
+          "text": "Google",
+          "start_time": 14.86,
+          "end_time": 15.16
+        },
+        {
+          "text": " ",
+          "start_time": 15.16,
+          "end_time": 15.22
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u0995\u09c7",
+          "start_time": 15.22,
+          "end_time": 15.54
+        },
+        {
+          "text": " ",
+          "start_time": 15.54,
+          "end_time": 15.58
+        },
+        {
+          "text": "\u099a\u09c7\u09a8\u09c7",
+          "start_time": 15.58,
+          "end_time": 15.78
+        },
+        {
+          "text": " ",
+          "start_time": 15.78,
+          "end_time": 15.84
+        },
+        {
+          "text": "\u09a8\u09be\u0964",
+          "start_time": 15.84,
+          "end_time": 16.02
+        },
+        {
+          "text": " ",
+          "start_time": 16.02,
+          "end_time": 16.74
+        },
+        {
+          "text": "\u0986\u099c",
+          "start_time": 16.74,
+          "end_time": 16.92
+        },
+        {
+          "text": " ",
+          "start_time": 16.92,
+          "end_time": 16.98
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u0995\u09c7",
+          "start_time": 16.98,
+          "end_time": 17.32
+        },
+        {
+          "text": " ",
+          "start_time": 17.32,
+          "end_time": 17.46
+        },
+        {
+          "text": "\u09a6\u09c1\u099f\u09cb",
+          "start_time": 17.46,
+          "end_time": 17.7
+        },
+        {
+          "text": " ",
+          "start_time": 17.7,
+          "end_time": 17.76
+        },
+        {
+          "text": "\u09b6\u09ac\u09cd\u09a6",
+          "start_time": 17.76,
+          "end_time": 18.0
+        },
+        {
+          "text": " ",
+          "start_time": 18.0,
+          "end_time": 18.06
+        },
+        {
+          "text": "\u09b6\u09c7\u0996\u09be\u09ac\u09cb",
+          "start_time": 18.06,
+          "end_time": 18.44
+        },
+        {
+          "text": " ",
+          "start_time": 18.44,
+          "end_time": 19.06
+        },
+        {
+          "text": "SEO",
+          "start_time": 19.06,
+          "end_time": 19.74
+        },
+        {
+          "text": " ",
+          "start_time": 19.74,
+          "end_time": 20.16
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 20.16,
+          "end_time": 20.32
+        },
+        {
+          "text": " ",
+          "start_time": 20.32,
+          "end_time": 20.68
+        },
+        {
+          "text": "Local",
+          "start_time": 20.68,
+          "end_time": 21.02
+        },
+        {
+          "text": " ",
+          "start_time": 21.02,
+          "end_time": 21.18
+        },
+        {
+          "text": "SEO\u0964",
+          "start_time": 21.18,
+          "end_time": 21.72
+        },
+        {
+          "text": " ",
+          "start_time": 21.72,
+          "end_time": 22.48
+        },
+        {
+          "text": "Google",
+          "start_time": 22.48,
+          "end_time": 22.78
+        },
+        {
+          "text": " ",
+          "start_time": 22.78,
+          "end_time": 22.86
+        },
+        {
+          "text": "\u09b9\u09b2\u09cb",
+          "start_time": 22.86,
+          "end_time": 23.14
+        },
+        {
+          "text": " ",
+          "start_time": 23.14,
+          "end_time": 23.3
+        },
+        {
+          "text": "\u098f\u0995\u099f\u09be",
+          "start_time": 23.3,
+          "end_time": 23.52
+        },
+        {
+          "text": " ",
+          "start_time": 23.52,
+          "end_time": 23.68
+        },
+        {
+          "text": "\u09ac\u09bf\u09b6\u09be\u09b2",
+          "start_time": 23.68,
+          "end_time": 24.2
+        },
+        {
+          "text": " ",
+          "start_time": 24.2,
+          "end_time": 24.28
+        },
+        {
+          "text": "library\u09b0",
+          "start_time": 24.28,
+          "end_time": 24.8
+        },
+        {
+          "text": " ",
+          "start_time": 24.8,
+          "end_time": 24.84
+        },
+        {
+          "text": "\u09ae\u09a4\u09cb",
+          "start_time": 24.86,
+          "end_time": 25.12
+        },
+        {
+          "text": " ",
+          "start_time": 25.12,
+          "end_time": 25.56
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 25.56,
+          "end_time": 25.7
+        },
+        {
+          "text": " ",
+          "start_time": 25.7,
+          "end_time": 25.74
+        },
+        {
+          "text": "\u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be",
+          "start_time": 25.74,
+          "end_time": 26.16
+        },
+        {
+          "text": " ",
+          "start_time": 26.16,
+          "end_time": 26.24
+        },
+        {
+          "text": "website",
+          "start_time": 26.24,
+          "end_time": 26.84
+        },
+        {
+          "text": " ",
+          "start_time": 26.84,
+          "end_time": 27.08
+        },
+        {
+          "text": "\u098f\u0995",
+          "start_time": 27.08,
+          "end_time": 27.16
+        },
+        {
+          "text": " ",
+          "start_time": 27.16,
+          "end_time": 27.2
+        },
+        {
+          "text": "\u098f\u0995\u099f\u09be",
+          "start_time": 27.2,
+          "end_time": 27.44
+        },
+        {
+          "text": " ",
+          "start_time": 27.44,
+          "end_time": 27.56
+        },
+        {
+          "text": "\u09ac\u0987\u0964",
+          "start_time": 27.56,
+          "end_time": 28.38
+        },
+        {
+          "text": " ",
+          "start_time": 28.38,
+          "end_time": 28.42
+        },
+        {
+          "text": "\u0995\u09c7\u0989",
+          "start_time": 28.42,
+          "end_time": 28.58
+        },
+        {
+          "text": " ",
+          "start_time": 28.58,
+          "end_time": 28.64
+        },
+        {
+          "text": "\u0995\u09bf\u099b\u09c1",
+          "start_time": 28.64,
+          "end_time": 28.86
+        },
+        {
+          "text": " ",
+          "start_time": 28.86,
+          "end_time": 28.94
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u09b2\u09c7",
+          "start_time": 28.94,
+          "end_time": 29.44
+        },
+        {
+          "text": " ",
+          "start_time": 29.44,
+          "end_time": 29.8
+        },
+        {
+          "text": "librarian",
+          "start_time": 29.8,
+          "end_time": 30.42
+        },
+        {
+          "text": " ",
+          "start_time": 30.42,
+          "end_time": 30.58
+        },
+        {
+          "text": "\u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7",
+          "start_time": 30.58,
+          "end_time": 31.04
+        },
+        {
+          "text": " ",
+          "start_time": 31.04,
+          "end_time": 31.12
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09be\u09a8\u09b8\u0987",
+          "start_time": 31.12,
+          "end_time": 31.66
+        },
+        {
+          "text": " ",
+          "start_time": 31.66,
+          "end_time": 31.72
+        },
+        {
+          "text": "\u09ac\u0987\u0997\u09c1\u09b2\u09cb",
+          "start_time": 31.72,
+          "end_time": 32.119
+        },
+        {
+          "text": " ",
+          "start_time": 32.119,
+          "end_time": 32.24
+        },
+        {
+          "text": "\u09b8\u09be\u09ae\u09a8\u09c7",
+          "start_time": 32.24,
+          "end_time": 32.56
+        },
+        {
+          "text": " ",
+          "start_time": 32.56,
+          "end_time": 32.58
+        },
+        {
+          "text": "\u098f\u09a8\u09c7",
+          "start_time": 32.58,
+          "end_time": 32.72
+        },
+        {
+          "text": " ",
+          "start_time": 32.72,
+          "end_time": 32.8
+        },
+        {
+          "text": "\u09a6\u09c7\u09a8\u0964",
+          "start_time": 32.8,
+          "end_time": 33.02
+        },
+        {
+          "text": " ",
+          "start_time": 33.02,
+          "end_time": 33.86
+        },
+        {
+          "text": "SEO",
+          "start_time": 33.86,
+          "end_time": 34.5
+        },
+        {
+          "text": " ",
+          "start_time": 34.5,
+          "end_time": 34.58
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c7",
+          "start_time": 34.58,
+          "end_time": 34.88
+        },
+        {
+          "text": " ",
+          "start_time": 34.88,
+          "end_time": 35.32
+        },
+        {
+          "text": "Search",
+          "start_time": 35.32,
+          "end_time": 35.66
+        },
+        {
+          "text": " ",
+          "start_time": 35.66,
+          "end_time": 35.78
+        },
+        {
+          "text": "Engine",
+          "start_time": 35.78,
+          "end_time": 36.16
+        },
+        {
+          "text": " ",
+          "start_time": 36.16,
+          "end_time": 36.34
+        },
+        {
+          "text": "Optimization\u0964",
+          "start_time": 36.34,
+          "end_time": 37.24
+        },
+        {
+          "text": " ",
+          "start_time": 37.24,
+          "end_time": 37.9
+        },
+        {
+          "text": "\u09b8\u09b9\u099c",
+          "start_time": 37.9,
+          "end_time": 38.16
+        },
+        {
+          "text": " ",
+          "start_time": 38.16,
+          "end_time": 38.24
+        },
+        {
+          "text": "\u09ad\u09be\u09b7\u09be\u09af\u09bc",
+          "start_time": 38.24,
+          "end_time": 38.6
+        },
+        {
+          "text": " ",
+          "start_time": 38.6,
+          "end_time": 38.98
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 38.98,
+          "end_time": 39.3
+        },
+        {
+          "text": " ",
+          "start_time": 39.3,
+          "end_time": 39.34
+        },
+        {
+          "text": "\u09ac\u0987\u09af\u09bc\u09c7\u09b0",
+          "start_time": 39.34,
+          "end_time": 39.6
+        },
+        {
+          "text": " ",
+          "start_time": 39.6,
+          "end_time": 39.68
+        },
+        {
+          "text": "\u0997\u09be\u09af\u09bc\u09c7",
+          "start_time": 39.68,
+          "end_time": 40.0
+        },
+        {
+          "text": " ",
+          "start_time": 40.0,
+          "end_time": 40.06
+        },
+        {
+          "text": "\u09aa\u09b0\u09bf\u09b7\u09cd\u0995\u09be\u09b0",
+          "start_time": 40.06,
+          "end_time": 40.62
+        },
+        {
+          "text": " ",
+          "start_time": 40.62,
+          "end_time": 40.68
+        },
+        {
+          "text": "label",
+          "start_time": 40.68,
+          "end_time": 40.96
+        },
+        {
+          "text": " ",
+          "start_time": 40.96,
+          "end_time": 41.04
+        },
+        {
+          "text": "\u09b2\u09be\u0997\u09be\u09a8\u09cb",
+          "start_time": 41.04,
+          "end_time": 41.42
+        },
+        {
+          "text": " ",
+          "start_time": 41.42,
+          "end_time": 41.76
+        },
+        {
+          "text": "\u09af\u09be\u09a4\u09c7",
+          "start_time": 41.76,
+          "end_time": 41.98
+        },
+        {
+          "text": " ",
+          "start_time": 41.98,
+          "end_time": 42.04
+        },
+        {
+          "text": "librarian",
+          "start_time": 42.04,
+          "end_time": 42.6
+        },
+        {
+          "text": " ",
+          "start_time": 42.6,
+          "end_time": 42.7
+        },
+        {
+          "text": "\u09ac\u09c1\u099d\u09a4\u09c7",
+          "start_time": 42.7,
+          "end_time": 43.06
+        },
+        {
+          "text": " ",
+          "start_time": 43.06,
+          "end_time": 43.1
+        },
+        {
+          "text": "\u09aa\u09be\u09b0\u09c7\u09a8",
+          "start_time": 43.1,
+          "end_time": 43.48
+        },
+        {
+          "text": " ",
+          "start_time": 43.48,
+          "end_time": 43.54
+        },
+        {
+          "text": "\u098f\u099f\u09be",
+          "start_time": 43.54,
+          "end_time": 43.72
+        },
+        {
+          "text": " ",
+          "start_time": 43.72,
+          "end_time": 43.86
+        },
+        {
+          "text": "\u0995\u09bf\u09b8\u09c7\u09b0",
+          "start_time": 43.86,
+          "end_time": 44.2
+        },
+        {
+          "text": " ",
+          "start_time": 44.2,
+          "end_time": 44.28
+        },
+        {
+          "text": "\u09ac\u0987",
+          "start_time": 44.28,
+          "end_time": 44.46
+        },
+        {
+          "text": " ",
+          "start_time": 44.46,
+          "end_time": 44.82
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 44.82,
+          "end_time": 45.0
+        },
+        {
+          "text": " ",
+          "start_time": 45.0,
+          "end_time": 45.06
+        },
+        {
+          "text": "\u09a0\u09bf\u0995",
+          "start_time": 45.06,
+          "end_time": 45.28
+        },
+        {
+          "text": " ",
+          "start_time": 45.28,
+          "end_time": 45.36
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c1\u09b7\u09c7\u09b0",
+          "start_time": 45.36,
+          "end_time": 45.76
+        },
+        {
+          "text": " ",
+          "start_time": 45.76,
+          "end_time": 45.8
+        },
+        {
+          "text": "\u09b9\u09be\u09a4\u09c7",
+          "start_time": 45.8,
+          "end_time": 46.1
+        },
+        {
+          "text": " ",
+          "start_time": 46.1,
+          "end_time": 46.14
+        },
+        {
+          "text": "\u09a4\u09c1\u09b2\u09c7",
+          "start_time": 46.16,
+          "end_time": 46.34
+        },
+        {
+          "text": " ",
+          "start_time": 46.34,
+          "end_time": 46.4
+        },
+        {
+          "text": "\u09a6\u09bf\u09a4\u09c7",
+          "start_time": 46.4,
+          "end_time": 46.6
+        },
+        {
+          "text": " ",
+          "start_time": 46.6,
+          "end_time": 46.64
+        },
+        {
+          "text": "\u09aa\u09be\u09b0\u09c7\u09a8\u0964",
+          "start_time": 46.64,
+          "end_time": 47.6
+        },
+        {
+          "text": " ",
+          "start_time": 47.6,
+          "end_time": 47.64
+        },
+        {
+          "text": "\u0995\u09c7\u0989",
+          "start_time": 47.64,
+          "end_time": 47.82
+        },
+        {
+          "text": " ",
+          "start_time": 47.82,
+          "end_time": 47.92
+        },
+        {
+          "text": "\u09b6\u09c1\u09a7\u09c1",
+          "start_time": 47.92,
+          "end_time": 48.18
+        },
+        {
+          "text": " ",
+          "start_time": 48.18,
+          "end_time": 48.4
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 48.4,
+          "end_time": 48.66
+        },
+        {
+          "text": " ",
+          "start_time": 48.66,
+          "end_time": 48.8
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u09b2\u09c7",
+          "start_time": 48.8,
+          "end_time": 49.24
+        },
+        {
+          "text": " ",
+          "start_time": 49.24,
+          "end_time": 49.56
+        },
+        {
+          "text": "\u09b8\u09be\u09b0\u09be",
+          "start_time": 49.56,
+          "end_time": 49.8
+        },
+        {
+          "text": " ",
+          "start_time": 49.8,
+          "end_time": 49.88
+        },
+        {
+          "text": "\u09a6\u09c7\u09b6\u09c7\u09b0",
+          "start_time": 49.88,
+          "end_time": 50.24
+        },
+        {
+          "text": " ",
+          "start_time": 50.24,
+          "end_time": 50.38
+        },
+        {
+          "text": "\u09b9\u09be\u099c\u09be\u09b0",
+          "start_time": 50.38,
+          "end_time": 50.76
+        },
+        {
+          "text": " ",
+          "start_time": 50.76,
+          "end_time": 50.8
+        },
+        {
+          "text": "\u09b9\u09be\u099c\u09be\u09b0",
+          "start_time": 50.8,
+          "end_time": 51.08
+        },
+        {
+          "text": " ",
+          "start_time": 51.08,
+          "end_time": 51.12
+        },
+        {
+          "text": "shop",
+          "start_time": 51.12,
+          "end_time": 51.34
+        },
+        {
+          "text": " ",
+          "start_time": 51.34,
+          "end_time": 51.42
+        },
+        {
+          "text": "\u0986\u09b8\u09c7\u0964",
+          "start_time": 51.42,
+          "end_time": 52.2
+        },
+        {
+          "text": " ",
+          "start_time": 52.2,
+          "end_time": 52.26
+        },
+        {
+          "text": "\u0995\u09bf\u09a8\u09cd\u09a4\u09c1",
+          "start_time": 52.26,
+          "end_time": 52.48
+        },
+        {
+          "text": " ",
+          "start_time": 52.48,
+          "end_time": 52.56
+        },
+        {
+          "text": "\u0995\u09c7\u0989",
+          "start_time": 52.56,
+          "end_time": 52.74
+        },
+        {
+          "text": " ",
+          "start_time": 52.74,
+          "end_time": 52.96
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 52.96,
+          "end_time": 53.22
+        },
+        {
+          "text": " ",
+          "start_time": 53.22,
+          "end_time": 53.36
+        },
+        {
+          "text": "\u09ae\u09bf\u09b0\u09aa\u09c1\u09b0",
+          "start_time": 53.36,
+          "end_time": 53.86
+        },
+        {
+          "text": " ",
+          "start_time": 53.86,
+          "end_time": 54.18
+        },
+        {
+          "text": "\u09ac\u09be",
+          "start_time": 54.18,
+          "end_time": 54.52
+        },
+        {
+          "text": " ",
+          "start_time": 54.52,
+          "end_time": 54.64
+        },
+        {
+          "text": "\u0986\u09ae\u09be\u09b0",
+          "start_time": 54.64,
+          "end_time": 54.88
+        },
+        {
+          "text": " ",
+          "start_time": 54.88,
+          "end_time": 54.94
+        },
+        {
+          "text": "\u0995\u09be\u099b\u09c7",
+          "start_time": 54.94,
+          "end_time": 55.22
+        },
+        {
+          "text": " ",
+          "start_time": 55.22,
+          "end_time": 55.28
+        },
+        {
+          "text": "\u0995\u09c7\u0995\u09c7\u09b0",
+          "start_time": 55.28,
+          "end_time": 55.62
+        },
+        {
+          "text": " ",
+          "start_time": 55.62,
+          "end_time": 55.68
+        },
+        {
+          "text": "shop",
+          "start_time": 55.68,
+          "end_time": 55.92
+        },
+        {
+          "text": " ",
+          "start_time": 55.92,
+          "end_time": 56.0
+        },
+        {
+          "text": "\u09b2\u09bf\u0996\u09b2\u09c7",
+          "start_time": 56.0,
+          "end_time": 56.36
+        },
+        {
+          "text": " ",
+          "start_time": 56.36,
+          "end_time": 56.82
+        },
+        {
+          "text": "Google",
+          "start_time": 56.82,
+          "end_time": 57.08
+        },
+        {
+          "text": " ",
+          "start_time": 57.08,
+          "end_time": 57.18
+        },
+        {
+          "text": "\u0996\u09cb\u0981\u099c\u09c7",
+          "start_time": 57.18,
+          "end_time": 57.5
+        },
+        {
+          "text": " ",
+          "start_time": 57.5,
+          "end_time": 57.68
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 57.7,
+          "end_time": 57.9
+        },
+        {
+          "text": " ",
+          "start_time": 57.9,
+          "end_time": 57.94
+        },
+        {
+          "text": "\u0986\u09b6\u09aa\u09be\u09b6\u09c7\u09b0",
+          "start_time": 57.98,
+          "end_time": 58.46
+        },
+        {
+          "text": " ",
+          "start_time": 58.46,
+          "end_time": 58.52
+        },
+        {
+          "text": "shop\u0964",
+          "start_time": 58.52,
+          "end_time": 58.84
+        },
+        {
+          "text": " ",
+          "start_time": 58.84,
+          "end_time": 59.58
+        },
+        {
+          "text": "Local",
+          "start_time": 59.58,
+          "end_time": 59.96
+        },
+        {
+          "text": " ",
+          "start_time": 59.96,
+          "end_time": 60.22
+        },
+        {
+          "text": "SEO",
+          "start_time": 60.22,
+          "end_time": 60.48
+        },
+        {
+          "text": " ",
+          "start_time": 60.48,
+          "end_time": 60.54
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c7",
+          "start_time": 60.54,
+          "end_time": 60.8
+        },
+        {
+          "text": " ",
+          "start_time": 60.8,
+          "end_time": 61.16
+        },
+        {
+          "text": "Google",
+          "start_time": 61.16,
+          "end_time": 61.46
+        },
+        {
+          "text": " ",
+          "start_time": 61.46,
+          "end_time": 61.56
+        },
+        {
+          "text": "\u0995\u09c7",
+          "start_time": 61.56,
+          "end_time": 61.66
+        },
+        {
+          "text": " ",
+          "start_time": 61.66,
+          "end_time": 61.86
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 61.86,
+          "end_time": 62.16
+        },
+        {
+          "text": " ",
+          "start_time": 62.16,
+          "end_time": 62.2
+        },
+        {
+          "text": "\u098f\u09b2\u09be\u0995\u09be\u099f\u09be",
+          "start_time": 62.2,
+          "end_time": 62.64
+        },
+        {
+          "text": " ",
+          "start_time": 62.64,
+          "end_time": 62.68
+        },
+        {
+          "text": "\u099c\u09be\u09a8\u09be\u09a8\u09cb",
+          "start_time": 62.68,
+          "end_time": 63.08
+        },
+        {
+          "text": " ",
+          "start_time": 63.08,
+          "end_time": 63.54
+        },
+        {
+          "text": "\u09af\u09be\u09a4\u09c7",
+          "start_time": 63.54,
+          "end_time": 63.76
+        },
+        {
+          "text": " ",
+          "start_time": 63.76,
+          "end_time": 63.9
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 63.9,
+          "end_time": 64.18
+        },
+        {
+          "text": " ",
+          "start_time": 64.18,
+          "end_time": 64.22
+        },
+        {
+          "text": "\u098f\u09b2\u09be\u0995\u09be\u09b0",
+          "start_time": 64.22,
+          "end_time": 64.54
+        },
+        {
+          "text": " ",
+          "start_time": 64.54,
+          "end_time": 64.599
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c1\u09b7",
+          "start_time": 64.599,
+          "end_time": 64.9
+        },
+        {
+          "text": " ",
+          "start_time": 64.9,
+          "end_time": 65.0
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 65.0,
+          "end_time": 65.22
+        },
+        {
+          "text": " ",
+          "start_time": 65.22,
+          "end_time": 65.28
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u09b2\u09c7",
+          "start_time": 65.28,
+          "end_time": 65.68
+        },
+        {
+          "text": " ",
+          "start_time": 65.68,
+          "end_time": 66.04
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 66.04,
+          "end_time": 66.34
+        },
+        {
+          "text": " ",
+          "start_time": 66.34,
+          "end_time": 66.4
+        },
+        {
+          "text": "shop",
+          "start_time": 66.4,
+          "end_time": 66.64
+        },
+        {
+          "text": " ",
+          "start_time": 66.64,
+          "end_time": 66.7
+        },
+        {
+          "text": "\u099f\u09be\u0993",
+          "start_time": 66.7,
+          "end_time": 66.84
+        },
+        {
+          "text": " ",
+          "start_time": 66.84,
+          "end_time": 66.96
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 66.96,
+          "end_time": 67.16
+        },
+        {
+          "text": " ",
+          "start_time": 67.16,
+          "end_time": 67.2
+        },
+        {
+          "text": "\u09b8\u09be\u09ae\u09a8\u09c7",
+          "start_time": 67.22,
+          "end_time": 67.52
+        },
+        {
+          "text": " ",
+          "start_time": 67.52,
+          "end_time": 67.56
+        },
+        {
+          "text": "\u0986\u09b8\u09be\u09b0",
+          "start_time": 67.56,
+          "end_time": 67.84
+        },
+        {
+          "text": " ",
+          "start_time": 67.84,
+          "end_time": 67.9
+        },
+        {
+          "text": "\u09b8\u09c1\u09af\u09cb\u0997",
+          "start_time": 67.9,
+          "end_time": 68.22
+        },
+        {
+          "text": " ",
+          "start_time": 68.22,
+          "end_time": 68.3
+        },
+        {
+          "text": "\u09aa\u09be\u09af\u09bc\u0964",
+          "start_time": 68.3,
+          "end_time": 69.06
+        },
+        {
+          "text": " ",
+          "start_time": 69.06,
+          "end_time": 69.12
+        },
+        {
+          "text": "\u0995\u09bf\u09a8\u09cd\u09a4\u09c1",
+          "start_time": 69.12,
+          "end_time": 69.4
+        },
+        {
+          "text": " ",
+          "start_time": 69.4,
+          "end_time": 69.48
+        },
+        {
+          "text": "\u0986\u09aa\u09c1",
+          "start_time": 69.48,
+          "end_time": 69.84
+        },
+        {
+          "text": " ",
+          "start_time": 69.84,
+          "end_time": 70.42
+        },
+        {
+          "text": "\u0986\u09ae\u09be\u09b0",
+          "start_time": 70.42,
+          "end_time": 70.6
+        },
+        {
+          "text": " ",
+          "start_time": 70.6,
+          "end_time": 70.66
+        },
+        {
+          "text": "\u09a4\u09cb",
+          "start_time": 70.66,
+          "end_time": 70.78
+        },
+        {
+          "text": " ",
+          "start_time": 70.78,
+          "end_time": 70.84
+        },
+        {
+          "text": "Facebook",
+          "start_time": 70.84,
+          "end_time": 71.28
+        },
+        {
+          "text": " ",
+          "start_time": 71.28,
+          "end_time": 71.36
+        },
+        {
+          "text": "page",
+          "start_time": 71.36,
+          "end_time": 71.62
+        },
+        {
+          "text": " ",
+          "start_time": 71.62,
+          "end_time": 71.7
+        },
+        {
+          "text": "\u0986\u099b\u09c7\u0964",
+          "start_time": 71.7,
+          "end_time": 72.02
+        },
+        {
+          "text": " ",
+          "start_time": 72.02,
+          "end_time": 72.66
+        },
+        {
+          "text": "Google",
+          "start_time": 72.66,
+          "end_time": 72.92
+        },
+        {
+          "text": " ",
+          "start_time": 72.92,
+          "end_time": 72.98
+        },
+        {
+          "text": "\u09a6\u09bf\u09af\u09bc\u09c7",
+          "start_time": 72.98,
+          "end_time": 73.16
+        },
+        {
+          "text": " ",
+          "start_time": 73.16,
+          "end_time": 73.22
+        },
+        {
+          "text": "\u0995\u09bf",
+          "start_time": 73.22,
+          "end_time": 73.34
+        },
+        {
+          "text": " ",
+          "start_time": 73.34,
+          "end_time": 73.4
+        },
+        {
+          "text": "\u09b2\u09be\u09ad?",
+          "start_time": 73.4,
+          "end_time": 73.7
+        },
+        {
+          "text": " ",
+          "start_time": 73.7,
+          "end_time": 73.7
+        },
+        {
+          "text": "\u098f\u0995,",
+          "start_time": 74.38,
+          "end_time": 74.66
+        },
+        {
+          "text": " ",
+          "start_time": 74.66,
+          "end_time": 75.16
+        },
+        {
+          "text": "\u09af\u09c7",
+          "start_time": 75.16,
+          "end_time": 75.34
+        },
+        {
+          "text": " ",
+          "start_time": 75.34,
+          "end_time": 75.4
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u099b\u09c7",
+          "start_time": 75.4,
+          "end_time": 75.96
+        },
+        {
+          "text": " ",
+          "start_time": 75.96,
+          "end_time": 76.26
+        },
+        {
+          "text": "\u09b8\u09c7",
+          "start_time": 76.26,
+          "end_time": 76.4
+        },
+        {
+          "text": " ",
+          "start_time": 76.4,
+          "end_time": 76.46
+        },
+        {
+          "text": "\u0995\u09bf\u09a8\u09a4\u09c7",
+          "start_time": 76.46,
+          "end_time": 76.8
+        },
+        {
+          "text": " ",
+          "start_time": 76.8,
+          "end_time": 76.84
+        },
+        {
+          "text": "\u099a\u09be\u09af\u09bc\u0964",
+          "start_time": 76.84,
+          "end_time": 77.54
+        },
+        {
+          "text": " ",
+          "start_time": 77.54,
+          "end_time": 77.58
+        },
+        {
+          "text": "Facebook",
+          "start_time": 77.58,
+          "end_time": 78.02
+        },
+        {
+          "text": " ",
+          "start_time": 78.02,
+          "end_time": 78.04
+        },
+        {
+          "text": "\u098f",
+          "start_time": 78.06,
+          "end_time": 78.12
+        },
+        {
+          "text": " ",
+          "start_time": 78.12,
+          "end_time": 78.16
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c1\u09b7",
+          "start_time": 78.16,
+          "end_time": 78.48
+        },
+        {
+          "text": " ",
+          "start_time": 78.48,
+          "end_time": 78.56
+        },
+        {
+          "text": "scroll",
+          "start_time": 78.56,
+          "end_time": 78.9
+        },
+        {
+          "text": " ",
+          "start_time": 78.9,
+          "end_time": 79.0
+        },
+        {
+          "text": "\u0995\u09b0\u09a4\u09c7",
+          "start_time": 79.0,
+          "end_time": 79.26
+        },
+        {
+          "text": " ",
+          "start_time": 79.26,
+          "end_time": 79.3
+        },
+        {
+          "text": "\u0995\u09b0\u09a4\u09c7",
+          "start_time": 79.3,
+          "end_time": 79.58
+        },
+        {
+          "text": " ",
+          "start_time": 79.58,
+          "end_time": 79.76
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 79.76,
+          "end_time": 79.94
+        },
+        {
+          "text": " ",
+          "start_time": 79.94,
+          "end_time": 80.04
+        },
+        {
+          "text": "\u09a6\u09c7\u0996\u09c7\u0964",
+          "start_time": 80.04,
+          "end_time": 80.88
+        },
+        {
+          "text": " ",
+          "start_time": 80.88,
+          "end_time": 80.94
+        },
+        {
+          "text": "Google",
+          "start_time": 80.94,
+          "end_time": 81.2
+        },
+        {
+          "text": " ",
+          "start_time": 81.2,
+          "end_time": 81.22
+        },
+        {
+          "text": "\u098f",
+          "start_time": 81.22,
+          "end_time": 81.3
+        },
+        {
+          "text": " ",
+          "start_time": 81.3,
+          "end_time": 81.34
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c1\u09b7",
+          "start_time": 81.34,
+          "end_time": 81.7
+        },
+        {
+          "text": " ",
+          "start_time": 81.7,
+          "end_time": 81.8
+        },
+        {
+          "text": "\u09a8\u09bf\u099c\u09c7",
+          "start_time": 81.8,
+          "end_time": 82.02
+        },
+        {
+          "text": " ",
+          "start_time": 82.02,
+          "end_time": 82.08
+        },
+        {
+          "text": "\u09a5\u09c7\u0995\u09c7",
+          "start_time": 82.08,
+          "end_time": 82.32
+        },
+        {
+          "text": " ",
+          "start_time": 82.32,
+          "end_time": 82.38
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 82.38,
+          "end_time": 82.58
+        },
+        {
+          "text": " ",
+          "start_time": 82.58,
+          "end_time": 82.62
+        },
+        {
+          "text": "\u0996\u09cb\u0981\u099c\u09c7\u0964",
+          "start_time": 82.62,
+          "end_time": 83.24
+        },
+        {
+          "text": " ",
+          "start_time": 83.24,
+          "end_time": 83.28
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c7",
+          "start_time": 83.28,
+          "end_time": 83.5
+        },
+        {
+          "text": " ",
+          "start_time": 83.5,
+          "end_time": 83.76
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 83.76,
+          "end_time": 84.02
+        },
+        {
+          "text": " ",
+          "start_time": 84.02,
+          "end_time": 84.12
+        },
+        {
+          "text": "\u098f\u0996\u09a8\u0987",
+          "start_time": 84.12,
+          "end_time": 84.44
+        },
+        {
+          "text": " ",
+          "start_time": 84.44,
+          "end_time": 84.54
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 84.54,
+          "end_time": 84.7
+        },
+        {
+          "text": " ",
+          "start_time": 84.7,
+          "end_time": 84.78
+        },
+        {
+          "text": "\u09a6\u09b0\u0995\u09be\u09b0\u0964",
+          "start_time": 84.78,
+          "end_time": 85.24
+        },
+        {
+          "text": " ",
+          "start_time": 85.24,
+          "end_time": 85.94
+        },
+        {
+          "text": "\u09a6\u09c1\u0987,",
+          "start_time": 85.96,
+          "end_time": 86.22
+        },
+        {
+          "text": " ",
+          "start_time": 86.22,
+          "end_time": 86.68
+        },
+        {
+          "text": "\u09ac\u09bf\u099c\u09cd\u099e\u09be\u09aa\u09a8\u09c7\u09b0",
+          "start_time": 86.68,
+          "end_time": 87.34
+        },
+        {
+          "text": " ",
+          "start_time": 87.34,
+          "end_time": 87.42
+        },
+        {
+          "text": "\u0996\u09b0\u099a",
+          "start_time": 87.42,
+          "end_time": 87.86
+        },
+        {
+          "text": " ",
+          "start_time": 87.86,
+          "end_time": 87.94
+        },
+        {
+          "text": "\u099b\u09be\u09a1\u09bc\u09be\u0987",
+          "start_time": 87.94,
+          "end_time": 88.32
+        },
+        {
+          "text": " ",
+          "start_time": 88.32,
+          "end_time": 88.92
+        },
+        {
+          "text": "Google",
+          "start_time": 88.92,
+          "end_time": 89.16
+        },
+        {
+          "text": " ",
+          "start_time": 89.16,
+          "end_time": 89.22
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 89.22,
+          "end_time": 89.32
+        },
+        {
+          "text": " ",
+          "start_time": 89.32,
+          "end_time": 89.38
+        },
+        {
+          "text": "\u09b8\u09be\u09a7\u09be\u09b0\u09a3",
+          "start_time": 89.38,
+          "end_time": 89.82
+        },
+        {
+          "text": " ",
+          "start_time": 89.82,
+          "end_time": 89.92
+        },
+        {
+          "text": "search",
+          "start_time": 89.92,
+          "end_time": 90.18
+        },
+        {
+          "text": " ",
+          "start_time": 90.18,
+          "end_time": 90.24
+        },
+        {
+          "text": "\u098f",
+          "start_time": 90.24,
+          "end_time": 90.3
+        },
+        {
+          "text": " ",
+          "start_time": 90.3,
+          "end_time": 90.4
+        },
+        {
+          "text": "\u0995\u09c7\u0989",
+          "start_time": 90.4,
+          "end_time": 90.52
+        },
+        {
+          "text": " ",
+          "start_time": 90.52,
+          "end_time": 90.58
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 90.58,
+          "end_time": 90.82
+        },
+        {
+          "text": " ",
+          "start_time": 90.82,
+          "end_time": 90.86
+        },
+        {
+          "text": "shop",
+          "start_time": 90.86,
+          "end_time": 91.04
+        },
+        {
+          "text": " ",
+          "start_time": 91.04,
+          "end_time": 91.1
+        },
+        {
+          "text": "\u098f",
+          "start_time": 91.1,
+          "end_time": 91.12
+        },
+        {
+          "text": " ",
+          "start_time": 91.12,
+          "end_time": 91.2
+        },
+        {
+          "text": "click",
+          "start_time": 91.2,
+          "end_time": 91.44
+        },
+        {
+          "text": " ",
+          "start_time": 91.44,
+          "end_time": 91.5
+        },
+        {
+          "text": "\u0995\u09b0\u09b2\u09c7",
+          "start_time": 91.5,
+          "end_time": 91.8
+        },
+        {
+          "text": " ",
+          "start_time": 91.8,
+          "end_time": 92.14
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 92.14,
+          "end_time": 92.28
+        },
+        {
+          "text": " ",
+          "start_time": 92.28,
+          "end_time": 92.36
+        },
+        {
+          "text": "\u099c\u09a8\u09cd\u09af",
+          "start_time": 92.36,
+          "end_time": 92.54
+        },
+        {
+          "text": " ",
+          "start_time": 92.54,
+          "end_time": 92.6
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u0995\u09c7",
+          "start_time": 92.6,
+          "end_time": 92.92
+        },
+        {
+          "text": " ",
+          "start_time": 92.92,
+          "end_time": 92.98
+        },
+        {
+          "text": "\u099f\u09be\u0995\u09be",
+          "start_time": 92.98,
+          "end_time": 93.22
+        },
+        {
+          "text": " ",
+          "start_time": 93.22,
+          "end_time": 93.28
+        },
+        {
+          "text": "\u09a6\u09bf\u09a4\u09c7",
+          "start_time": 93.28,
+          "end_time": 93.5
+        },
+        {
+          "text": " ",
+          "start_time": 93.5,
+          "end_time": 93.54
+        },
+        {
+          "text": "\u09b9\u09af\u09bc",
+          "start_time": 93.54,
+          "end_time": 93.68
+        },
+        {
+          "text": " ",
+          "start_time": 93.68,
+          "end_time": 93.74
+        },
+        {
+          "text": "\u09a8\u09be\u0964",
+          "start_time": 93.74,
+          "end_time": 94.44
+        },
+        {
+          "text": " ",
+          "start_time": 94.44,
+          "end_time": 94.48
+        },
+        {
+          "text": "\u09a4\u09bf\u09a8,",
+          "start_time": 94.5,
+          "end_time": 94.78
+        },
+        {
+          "text": " ",
+          "start_time": 94.78,
+          "end_time": 95.34
+        },
+        {
+          "text": "Google",
+          "start_time": 95.34,
+          "end_time": 95.6
+        },
+        {
+          "text": " ",
+          "start_time": 95.6,
+          "end_time": 95.7
+        },
+        {
+          "text": "Map",
+          "start_time": 95.7,
+          "end_time": 95.92
+        },
+        {
+          "text": " ",
+          "start_time": 95.92,
+          "end_time": 95.98
+        },
+        {
+          "text": "\u098f\u0993",
+          "start_time": 95.98,
+          "end_time": 96.08
+        },
+        {
+          "text": " ",
+          "start_time": 96.08,
+          "end_time": 96.22
+        },
+        {
+          "text": "shop\u0964",
+          "start_time": 96.22,
+          "end_time": 97.0
+        },
+        {
+          "text": " ",
+          "start_time": 97.0,
+          "end_time": 97.04
+        },
+        {
+          "text": "Customer",
+          "start_time": 97.04,
+          "end_time": 97.48
+        },
+        {
+          "text": " ",
+          "start_time": 97.48,
+          "end_time": 97.56
+        },
+        {
+          "text": "Map",
+          "start_time": 97.56,
+          "end_time": 97.74
+        },
+        {
+          "text": " ",
+          "start_time": 97.74,
+          "end_time": 97.78
+        },
+        {
+          "text": "\u098f",
+          "start_time": 97.78,
+          "end_time": 97.8
+        },
+        {
+          "text": " ",
+          "start_time": 97.8,
+          "end_time": 97.88
+        },
+        {
+          "text": "\u09a6\u09c7\u0996\u09ac\u09c7",
+          "start_time": 97.88,
+          "end_time": 98.28
+        },
+        {
+          "text": " ",
+          "start_time": 98.28,
+          "end_time": 98.48
+        },
+        {
+          "text": "\u09a4\u09c1\u09ae\u09bf",
+          "start_time": 98.48,
+          "end_time": 98.68
+        },
+        {
+          "text": " ",
+          "start_time": 98.68,
+          "end_time": 98.72
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 98.72,
+          "end_time": 98.84
+        },
+        {
+          "text": " ",
+          "start_time": 98.84,
+          "end_time": 98.98
+        },
+        {
+          "text": "\u0995\u09a4",
+          "start_time": 98.98,
+          "end_time": 99.24
+        },
+        {
+          "text": " ",
+          "start_time": 99.24,
+          "end_time": 99.32
+        },
+        {
+          "text": "\u0995\u09be\u099b\u09c7\u0964",
+          "start_time": 99.32,
+          "end_time": 100.28
+        },
+        {
+          "text": " ",
+          "start_time": 100.28,
+          "end_time": 100.36
+        },
+        {
+          "text": "\u099a\u09be\u09b0,",
+          "start_time": 100.36,
+          "end_time": 100.66
+        },
+        {
+          "text": " ",
+          "start_time": 100.66,
+          "end_time": 101.16
+        },
+        {
+          "text": "Google",
+          "start_time": 101.16,
+          "end_time": 101.44
+        },
+        {
+          "text": " ",
+          "start_time": 101.44,
+          "end_time": 101.54
+        },
+        {
+          "text": "Review",
+          "start_time": 101.54,
+          "end_time": 101.92
+        },
+        {
+          "text": " ",
+          "start_time": 101.92,
+          "end_time": 102.12
+        },
+        {
+          "text": "\u09ae\u09be\u09a8\u09c7",
+          "start_time": 102.12,
+          "end_time": 102.34
+        },
+        {
+          "text": " ",
+          "start_time": 102.34,
+          "end_time": 102.48
+        },
+        {
+          "text": "\u09ad\u09b0\u09b8\u09be\u0964",
+          "start_time": 102.48,
+          "end_time": 103.44
+        },
+        {
+          "text": " ",
+          "start_time": 103.44,
+          "end_time": 103.5
+        },
+        {
+          "text": "\u09a8\u09a4\u09c1\u09a8",
+          "start_time": 103.5,
+          "end_time": 103.8
+        },
+        {
+          "text": " ",
+          "start_time": 103.8,
+          "end_time": 103.88
+        },
+        {
+          "text": "customer",
+          "start_time": 103.88,
+          "end_time": 104.4
+        },
+        {
+          "text": " ",
+          "start_time": 104.4,
+          "end_time": 104.52
+        },
+        {
+          "text": "Google",
+          "start_time": 104.52,
+          "end_time": 104.8
+        },
+        {
+          "text": " ",
+          "start_time": 104.8,
+          "end_time": 104.84
+        },
+        {
+          "text": "\u098f",
+          "start_time": 104.84,
+          "end_time": 104.98
+        },
+        {
+          "text": " ",
+          "start_time": 104.98,
+          "end_time": 105.06
+        },
+        {
+          "text": "\u0986\u0997\u09c7\u09b0",
+          "start_time": 105.06,
+          "end_time": 105.32
+        },
+        {
+          "text": " ",
+          "start_time": 105.32,
+          "end_time": 105.36
+        },
+        {
+          "text": "customer",
+          "start_time": 105.36,
+          "end_time": 105.8
+        },
+        {
+          "text": " ",
+          "start_time": 105.8,
+          "end_time": 105.88
+        },
+        {
+          "text": "\u09a6\u09c7\u09b0",
+          "start_time": 105.88,
+          "end_time": 106.02
+        },
+        {
+          "text": " ",
+          "start_time": 106.02,
+          "end_time": 106.1
+        },
+        {
+          "text": "review",
+          "start_time": 106.1,
+          "end_time": 106.38
+        },
+        {
+          "text": " ",
+          "start_time": 106.38,
+          "end_time": 106.44
+        },
+        {
+          "text": "\u09a6\u09c7\u0996\u09c7",
+          "start_time": 106.44,
+          "end_time": 106.72
+        },
+        {
+          "text": " ",
+          "start_time": 106.72,
+          "end_time": 106.84
+        },
+        {
+          "text": "\u09ad\u09b0\u09b8\u09be",
+          "start_time": 106.84,
+          "end_time": 107.18
+        },
+        {
+          "text": " ",
+          "start_time": 107.18,
+          "end_time": 107.28
+        },
+        {
+          "text": "\u09aa\u09be\u09af\u09bc\u0964",
+          "start_time": 107.28,
+          "end_time": 107.94
+        },
+        {
+          "text": " ",
+          "start_time": 107.94,
+          "end_time": 108.0
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 108.0,
+          "end_time": 108.14
+        },
+        {
+          "text": " ",
+          "start_time": 108.14,
+          "end_time": 108.24
+        },
+        {
+          "text": "\u09b8\u09ac\u099a\u09c7\u09af\u09bc\u09c7",
+          "start_time": 108.24,
+          "end_time": 108.7
+        },
+        {
+          "text": " ",
+          "start_time": 108.7,
+          "end_time": 108.78
+        },
+        {
+          "text": "\u09ac\u09a1\u09bc",
+          "start_time": 108.78,
+          "end_time": 108.98
+        },
+        {
+          "text": " ",
+          "start_time": 108.98,
+          "end_time": 109.06
+        },
+        {
+          "text": "\u0995\u09a5\u09be",
+          "start_time": 109.06,
+          "end_time": 109.4
+        },
+        {
+          "text": " ",
+          "start_time": 109.4,
+          "end_time": 109.84
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 109.84,
+          "end_time": 110.14
+        },
+        {
+          "text": " ",
+          "start_time": 110.14,
+          "end_time": 110.2
+        },
+        {
+          "text": "shop",
+          "start_time": 110.2,
+          "end_time": 110.46
+        },
+        {
+          "text": " ",
+          "start_time": 110.46,
+          "end_time": 110.56
+        },
+        {
+          "text": "\u09a4\u0996\u09a8",
+          "start_time": 110.56,
+          "end_time": 110.82
+        },
+        {
+          "text": " ",
+          "start_time": 110.82,
+          "end_time": 110.88
+        },
+        {
+          "text": "\u09b6\u09c1\u09a7\u09c1",
+          "start_time": 110.88,
+          "end_time": 111.08
+        },
+        {
+          "text": " ",
+          "start_time": 111.08,
+          "end_time": 111.22
+        },
+        {
+          "text": "Facebook",
+          "start_time": 111.22,
+          "end_time": 111.66
+        },
+        {
+          "text": " ",
+          "start_time": 111.66,
+          "end_time": 111.7
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 111.7,
+          "end_time": 111.76
+        },
+        {
+          "text": " ",
+          "start_time": 111.76,
+          "end_time": 111.8
+        },
+        {
+          "text": "\u0989\u09aa\u09b0",
+          "start_time": 111.8,
+          "end_time": 112.0
+        },
+        {
+          "text": " ",
+          "start_time": 112.0,
+          "end_time": 112.06
+        },
+        {
+          "text": "\u09a8\u09bf\u09b0\u09cd\u09ad\u09b0",
+          "start_time": 112.06,
+          "end_time": 112.38
+        },
+        {
+          "text": " ",
+          "start_time": 112.38,
+          "end_time": 112.46
+        },
+        {
+          "text": "\u0995\u09b0\u09ac\u09c7",
+          "start_time": 112.46,
+          "end_time": 112.72
+        },
+        {
+          "text": " ",
+          "start_time": 112.72,
+          "end_time": 112.76
+        },
+        {
+          "text": "\u09a8\u09be\u0964",
+          "start_time": 112.76,
+          "end_time": 113.56
+        },
+        {
+          "text": " ",
+          "start_time": 113.56,
+          "end_time": 113.62
+        },
+        {
+          "text": "\u09b8\u09c1\u0996\u09ac\u09b0",
+          "start_time": 113.62,
+          "end_time": 114.06
+        },
+        {
+          "text": " ",
+          "start_time": 114.06,
+          "end_time": 114.12
+        },
+        {
+          "text": "\u09b9\u09b2\u09cb",
+          "start_time": 114.12,
+          "end_time": 114.34
+        },
+        {
+          "text": " ",
+          "start_time": 114.34,
+          "end_time": 114.64
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u09b0",
+          "start_time": 114.64,
+          "end_time": 115.08
+        },
+        {
+          "text": " ",
+          "start_time": 115.08,
+          "end_time": 115.16
+        },
+        {
+          "text": "marketing",
+          "start_time": 115.16,
+          "end_time": 115.56
+        },
+        {
+          "text": " ",
+          "start_time": 115.56,
+          "end_time": 115.64
+        },
+        {
+          "text": "section",
+          "start_time": 115.64,
+          "end_time": 116.0
+        },
+        {
+          "text": " ",
+          "start_time": 116.0,
+          "end_time": 116.04
+        },
+        {
+          "text": "\u098f",
+          "start_time": 116.04,
+          "end_time": 116.18
+        },
+        {
+          "text": " ",
+          "start_time": 116.18,
+          "end_time": 116.26
+        },
+        {
+          "text": "\u098f\u0996\u09a8",
+          "start_time": 116.26,
+          "end_time": 116.52
+        },
+        {
+          "text": " ",
+          "start_time": 116.52,
+          "end_time": 116.6
+        },
+        {
+          "text": "\u09a8\u09a4\u09c1\u09a8",
+          "start_time": 116.6,
+          "end_time": 116.9
+        },
+        {
+          "text": " ",
+          "start_time": 116.9,
+          "end_time": 116.98
+        },
+        {
+          "text": "feature",
+          "start_time": 116.98,
+          "end_time": 117.26
+        },
+        {
+          "text": " ",
+          "start_time": 117.26,
+          "end_time": 117.3
+        },
+        {
+          "text": "\u098f\u09b8\u09c7\u099b\u09c7",
+          "start_time": 117.3,
+          "end_time": 117.72
+        },
+        {
+          "text": " ",
+          "start_time": 117.72,
+          "end_time": 118.22
+        },
+        {
+          "text": "Google",
+          "start_time": 118.22,
+          "end_time": 118.48
+        },
+        {
+          "text": " ",
+          "start_time": 118.48,
+          "end_time": 118.52
+        },
+        {
+          "text": "\u098f",
+          "start_time": 118.52,
+          "end_time": 118.62
+        },
+        {
+          "text": " ",
+          "start_time": 118.62,
+          "end_time": 118.68
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u09c7",
+          "start_time": 118.68,
+          "end_time": 118.98
+        },
+        {
+          "text": " ",
+          "start_time": 118.98,
+          "end_time": 119.02
+        },
+        {
+          "text": "\u09aa\u09be\u0993\u09af\u09bc\u09be\u0964",
+          "start_time": 119.02,
+          "end_time": 119.64
+        },
+        {
+          "text": " ",
+          "start_time": 119.64,
+          "end_time": 119.68
+        },
+        {
+          "text": "\u09ae\u09be\u09a4\u09cd\u09b0",
+          "start_time": 119.68,
+          "end_time": 120.02
+        },
+        {
+          "text": " ",
+          "start_time": 120.02,
+          "end_time": 120.18
+        },
+        {
+          "text": "\u099a\u09be\u09b0\u099f\u09be",
+          "start_time": 120.18,
+          "end_time": 120.52
+        },
+        {
+          "text": " ",
+          "start_time": 120.52,
+          "end_time": 120.58
+        },
+        {
+          "text": "\u09a7\u09be\u09aa\u0964",
+          "start_time": 120.58,
+          "end_time": 121.46
+        },
+        {
+          "text": " ",
+          "start_time": 121.46,
+          "end_time": 121.5
+        },
+        {
+          "text": "\u09a7\u09be\u09aa",
+          "start_time": 121.52,
+          "end_time": 121.8
+        },
+        {
+          "text": " ",
+          "start_time": 121.8,
+          "end_time": 121.98
+        },
+        {
+          "text": "\u098f\u0995,",
+          "start_time": 121.98,
+          "end_time": 122.22
+        },
+        {
+          "text": " ",
+          "start_time": 122.22,
+          "end_time": 122.66
+        },
+        {
+          "text": "\u098f\u09b2\u09be\u0995\u09be",
+          "start_time": 122.66,
+          "end_time": 123.0
+        },
+        {
+          "text": " ",
+          "start_time": 123.0,
+          "end_time": 123.06
+        },
+        {
+          "text": "\u09a6\u09be\u0993\u0964",
+          "start_time": 123.06,
+          "end_time": 123.76
+        },
+        {
+          "text": " ",
+          "start_time": 123.76,
+          "end_time": 123.8
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 123.8,
+          "end_time": 124.1
+        },
+        {
+          "text": " ",
+          "start_time": 124.1,
+          "end_time": 124.16
+        },
+        {
+          "text": "\u098f\u09b2\u09be\u0995\u09be",
+          "start_time": 124.16,
+          "end_time": 124.68
+        },
+        {
+          "text": " ",
+          "start_time": 124.68,
+          "end_time": 124.74
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 124.74,
+          "end_time": 124.86
+        },
+        {
+          "text": " ",
+          "start_time": 124.86,
+          "end_time": 124.92
+        },
+        {
+          "text": "\u09b6\u09b9\u09b0\u09c7\u09b0",
+          "start_time": 124.92,
+          "end_time": 125.34
+        },
+        {
+          "text": " ",
+          "start_time": 125.34,
+          "end_time": 125.42
+        },
+        {
+          "text": "\u09a8\u09be\u09ae",
+          "start_time": 125.42,
+          "end_time": 125.6
+        },
+        {
+          "text": " ",
+          "start_time": 125.6,
+          "end_time": 125.68
+        },
+        {
+          "text": "\u09b2\u09c7\u0996\u09cb\u0964",
+          "start_time": 125.68,
+          "end_time": 126.26
+        },
+        {
+          "text": " ",
+          "start_time": 126.26,
+          "end_time": 126.32
+        },
+        {
+          "text": "\u09af\u09c7\u09ae\u09a8",
+          "start_time": 126.32,
+          "end_time": 126.66
+        },
+        {
+          "text": " ",
+          "start_time": 126.66,
+          "end_time": 126.94
+        },
+        {
+          "text": "\u09ae\u09bf\u09b0\u09aa\u09c1\u09b0,",
+          "start_time": 126.94,
+          "end_time": 127.44
+        },
+        {
+          "text": " ",
+          "start_time": 127.44,
+          "end_time": 127.66
+        },
+        {
+          "text": "\u09a2\u09be\u0995\u09be\u0964",
+          "start_time": 127.66,
+          "end_time": 128.52
+        },
+        {
+          "text": " ",
+          "start_time": 128.52,
+          "end_time": 128.58
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993",
+          "start_time": 128.58,
+          "end_time": 129.08
+        },
+        {
+          "text": " ",
+          "start_time": 129.08,
+          "end_time": 129.199
+        },
+        {
+          "text": "\u098f\u099f\u09be",
+          "start_time": 129.199,
+          "end_time": 129.36
+        },
+        {
+          "text": " ",
+          "start_time": 129.36,
+          "end_time": 129.419
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 129.419,
+          "end_time": 129.68
+        },
+        {
+          "text": " ",
+          "start_time": 129.68,
+          "end_time": 129.72
+        },
+        {
+          "text": "shop",
+          "start_time": 129.72,
+          "end_time": 129.919
+        },
+        {
+          "text": " ",
+          "start_time": 129.919,
+          "end_time": 129.96
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 129.979,
+          "end_time": 130.08
+        },
+        {
+          "text": " ",
+          "start_time": 130.08,
+          "end_time": 130.12
+        },
+        {
+          "text": "\u09aa\u09be\u09a4\u09be\u0997\u09c1\u09b2\u09cb\u09b0",
+          "start_time": 130.12,
+          "end_time": 130.66
+        },
+        {
+          "text": " ",
+          "start_time": 130.66,
+          "end_time": 130.72
+        },
+        {
+          "text": "\u09b6\u09bf\u09b0\u09cb\u09a8\u09be\u09ae\u09c7",
+          "start_time": 130.72,
+          "end_time": 131.22
+        },
+        {
+          "text": " ",
+          "start_time": 131.22,
+          "end_time": 131.26
+        },
+        {
+          "text": "\u09ac\u09b8\u09bf\u09af\u09bc\u09c7",
+          "start_time": 131.26,
+          "end_time": 131.56
+        },
+        {
+          "text": " ",
+          "start_time": 131.56,
+          "end_time": 131.62
+        },
+        {
+          "text": "\u09a6\u09c7\u09ac\u09c7",
+          "start_time": 131.62,
+          "end_time": 131.84
+        },
+        {
+          "text": " ",
+          "start_time": 131.84,
+          "end_time": 132.18
+        },
+        {
+          "text": "\u09af\u09be\u09a4\u09c7",
+          "start_time": 132.18,
+          "end_time": 132.42
+        },
+        {
+          "text": " ",
+          "start_time": 132.42,
+          "end_time": 132.48
+        },
+        {
+          "text": "Google",
+          "start_time": 132.48,
+          "end_time": 132.74
+        },
+        {
+          "text": " ",
+          "start_time": 132.74,
+          "end_time": 132.86
+        },
+        {
+          "text": "\u09ac\u09cb\u099d\u09c7",
+          "start_time": 132.86,
+          "end_time": 133.16
+        },
+        {
+          "text": " ",
+          "start_time": 133.16,
+          "end_time": 133.22
+        },
+        {
+          "text": "\u09a4\u09c1\u09ae\u09bf",
+          "start_time": 133.22,
+          "end_time": 133.44
+        },
+        {
+          "text": " ",
+          "start_time": 133.44,
+          "end_time": 133.48
+        },
+        {
+          "text": "\u0995\u09cb\u09a5\u09be\u09af\u09bc\u0964",
+          "start_time": 133.48,
+          "end_time": 134.42
+        },
+        {
+          "text": " ",
+          "start_time": 134.42,
+          "end_time": 134.48
+        },
+        {
+          "text": "\u09a7\u09be\u09aa",
+          "start_time": 134.48,
+          "end_time": 134.76
+        },
+        {
+          "text": " ",
+          "start_time": 134.76,
+          "end_time": 134.88
+        },
+        {
+          "text": "\u09a6\u09c1\u0987,",
+          "start_time": 134.88,
+          "end_time": 135.1
+        },
+        {
+          "text": " ",
+          "start_time": 135.1,
+          "end_time": 135.58
+        },
+        {
+          "text": "Google",
+          "start_time": 135.58,
+          "end_time": 135.84
+        },
+        {
+          "text": " ",
+          "start_time": 135.84,
+          "end_time": 135.94
+        },
+        {
+          "text": "Maps",
+          "start_time": 135.94,
+          "end_time": 136.22
+        },
+        {
+          "text": " ",
+          "start_time": 136.22,
+          "end_time": 136.28
+        },
+        {
+          "text": "\u098f",
+          "start_time": 136.28,
+          "end_time": 136.34
+        },
+        {
+          "text": " ",
+          "start_time": 136.34,
+          "end_time": 136.46
+        },
+        {
+          "text": "shop",
+          "start_time": 136.46,
+          "end_time": 136.7
+        },
+        {
+          "text": " ",
+          "start_time": 136.7,
+          "end_time": 136.8
+        },
+        {
+          "text": "\u09a4\u09cb\u09b2\u09cb\u0964",
+          "start_time": 136.8,
+          "end_time": 137.58
+        },
+        {
+          "text": " ",
+          "start_time": 137.58,
+          "end_time": 137.62
+        },
+        {
+          "text": "\u098f\u0995\u099f\u09be",
+          "start_time": 137.62,
+          "end_time": 137.82
+        },
+        {
+          "text": " ",
+          "start_time": 137.82,
+          "end_time": 137.96
+        },
+        {
+          "text": "free",
+          "start_time": 137.96,
+          "end_time": 138.18
+        },
+        {
+          "text": " ",
+          "start_time": 138.18,
+          "end_time": 138.3
+        },
+        {
+          "text": "Google",
+          "start_time": 138.3,
+          "end_time": 138.54
+        },
+        {
+          "text": " ",
+          "start_time": 138.54,
+          "end_time": 138.64
+        },
+        {
+          "text": "Business",
+          "start_time": 138.64,
+          "end_time": 138.96
+        },
+        {
+          "text": " ",
+          "start_time": 138.96,
+          "end_time": 139.04
+        },
+        {
+          "text": "Profile",
+          "start_time": 139.04,
+          "end_time": 139.42
+        },
+        {
+          "text": " ",
+          "start_time": 139.42,
+          "end_time": 139.5
+        },
+        {
+          "text": "\u0996\u09cb\u09b2\u09cb\u0964",
+          "start_time": 139.5,
+          "end_time": 140.12
+        },
+        {
+          "text": " ",
+          "start_time": 140.12,
+          "end_time": 140.16
+        },
+        {
+          "text": "Category",
+          "start_time": 140.16,
+          "end_time": 140.62
+        },
+        {
+          "text": " ",
+          "start_time": 140.62,
+          "end_time": 140.72
+        },
+        {
+          "text": "\u09a6\u09be\u0993",
+          "start_time": 140.72,
+          "end_time": 140.92
+        },
+        {
+          "text": " ",
+          "start_time": 140.92,
+          "end_time": 141.16
+        },
+        {
+          "text": "\u0995\u09c7\u0995",
+          "start_time": 141.16,
+          "end_time": 141.38
+        },
+        {
+          "text": " ",
+          "start_time": 141.38,
+          "end_time": 141.48
+        },
+        {
+          "text": "shop",
+          "start_time": 141.48,
+          "end_time": 141.78
+        },
+        {
+          "text": " ",
+          "start_time": 141.78,
+          "end_time": 141.92
+        },
+        {
+          "text": "\u09ac\u09be",
+          "start_time": 141.92,
+          "end_time": 142.02
+        },
+        {
+          "text": " ",
+          "start_time": 142.02,
+          "end_time": 142.1
+        },
+        {
+          "text": "bakery",
+          "start_time": 142.1,
+          "end_time": 142.52
+        },
+        {
+          "text": " ",
+          "start_time": 142.52,
+          "end_time": 142.94
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 142.94,
+          "end_time": 143.04
+        },
+        {
+          "text": " ",
+          "start_time": 143.04,
+          "end_time": 143.1
+        },
+        {
+          "text": "website",
+          "start_time": 143.1,
+          "end_time": 143.56
+        },
+        {
+          "text": " ",
+          "start_time": 143.56,
+          "end_time": 143.58
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 143.58,
+          "end_time": 143.68
+        },
+        {
+          "text": " ",
+          "start_time": 143.68,
+          "end_time": 143.74
+        },
+        {
+          "text": "\u0998\u09b0\u09c7",
+          "start_time": 143.74,
+          "end_time": 144.0
+        },
+        {
+          "text": " ",
+          "start_time": 144.0,
+          "end_time": 144.08
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 144.08,
+          "end_time": 144.34
+        },
+        {
+          "text": " ",
+          "start_time": 144.34,
+          "end_time": 144.4
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993",
+          "start_time": 144.4,
+          "end_time": 144.78
+        },
+        {
+          "text": " ",
+          "start_time": 144.78,
+          "end_time": 144.86
+        },
+        {
+          "text": "shop",
+          "start_time": 144.86,
+          "end_time": 145.06
+        },
+        {
+          "text": " ",
+          "start_time": 145.06,
+          "end_time": 145.1
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 145.12,
+          "end_time": 145.22
+        },
+        {
+          "text": " ",
+          "start_time": 145.22,
+          "end_time": 145.3
+        },
+        {
+          "text": "link",
+          "start_time": 145.3,
+          "end_time": 145.5
+        },
+        {
+          "text": " ",
+          "start_time": 145.5,
+          "end_time": 145.58
+        },
+        {
+          "text": "\u09ac\u09b8\u09be\u0993\u0964",
+          "start_time": 145.6,
+          "end_time": 146.36
+        },
+        {
+          "text": " ",
+          "start_time": 146.36,
+          "end_time": 146.4
+        },
+        {
+          "text": "\u09a4\u09be\u09b0\u09aa\u09b0",
+          "start_time": 146.4,
+          "end_time": 146.86
+        },
+        {
+          "text": " ",
+          "start_time": 146.86,
+          "end_time": 146.94
+        },
+        {
+          "text": "Maps",
+          "start_time": 146.94,
+          "end_time": 147.24
+        },
+        {
+          "text": " ",
+          "start_time": 147.24,
+          "end_time": 147.3
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 147.32,
+          "end_time": 147.4
+        },
+        {
+          "text": " ",
+          "start_time": 147.4,
+          "end_time": 147.46
+        },
+        {
+          "text": "link",
+          "start_time": 147.46,
+          "end_time": 147.64
+        },
+        {
+          "text": " ",
+          "start_time": 147.64,
+          "end_time": 147.72
+        },
+        {
+          "text": "\u099f\u09be",
+          "start_time": 147.72,
+          "end_time": 147.88
+        },
+        {
+          "text": " ",
+          "start_time": 147.88,
+          "end_time": 147.94
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7",
+          "start_time": 147.94,
+          "end_time": 148.5
+        },
+        {
+          "text": " ",
+          "start_time": 148.5,
+          "end_time": 148.62
+        },
+        {
+          "text": "paste",
+          "start_time": 148.62,
+          "end_time": 148.9
+        },
+        {
+          "text": " ",
+          "start_time": 148.9,
+          "end_time": 148.96
+        },
+        {
+          "text": "\u0995\u09b0\u09cb\u0964",
+          "start_time": 148.96,
+          "end_time": 149.78
+        },
+        {
+          "text": " ",
+          "start_time": 149.78,
+          "end_time": 149.84
+        },
+        {
+          "text": "\u09a7\u09be\u09aa",
+          "start_time": 149.84,
+          "end_time": 150.12
+        },
+        {
+          "text": " ",
+          "start_time": 150.12,
+          "end_time": 150.24
+        },
+        {
+          "text": "\u09a4\u09bf\u09a8,",
+          "start_time": 150.24,
+          "end_time": 150.5
+        },
+        {
+          "text": " ",
+          "start_time": 150.5,
+          "end_time": 151.0
+        },
+        {
+          "text": "review",
+          "start_time": 151.0,
+          "end_time": 151.32
+        },
+        {
+          "text": " ",
+          "start_time": 151.32,
+          "end_time": 151.4
+        },
+        {
+          "text": "\u09a8\u09be\u0993\u0964",
+          "start_time": 151.4,
+          "end_time": 152.2
+        },
+        {
+          "text": " ",
+          "start_time": 152.2,
+          "end_time": 152.24
+        },
+        {
+          "text": "Business",
+          "start_time": 152.24,
+          "end_time": 152.58
+        },
+        {
+          "text": " ",
+          "start_time": 152.58,
+          "end_time": 152.66
+        },
+        {
+          "text": "Profile",
+          "start_time": 152.66,
+          "end_time": 153.04
+        },
+        {
+          "text": " ",
+          "start_time": 153.04,
+          "end_time": 153.12
+        },
+        {
+          "text": "\u09a5\u09c7\u0995\u09c7",
+          "start_time": 153.12,
+          "end_time": 153.42
+        },
+        {
+          "text": " ",
+          "start_time": 153.42,
+          "end_time": 153.72
+        },
+        {
+          "text": "Ask",
+          "start_time": 153.72,
+          "end_time": 154.0
+        },
+        {
+          "text": " ",
+          "start_time": 154.0,
+          "end_time": 154.06
+        },
+        {
+          "text": "for",
+          "start_time": 154.06,
+          "end_time": 154.18
+        },
+        {
+          "text": " ",
+          "start_time": 154.18,
+          "end_time": 154.26
+        },
+        {
+          "text": "Reviews",
+          "start_time": 154.26,
+          "end_time": 154.64
+        },
+        {
+          "text": " ",
+          "start_time": 154.64,
+          "end_time": 154.74
+        },
+        {
+          "text": "link",
+          "start_time": 154.74,
+          "end_time": 154.96
+        },
+        {
+          "text": " ",
+          "start_time": 154.96,
+          "end_time": 155.06
+        },
+        {
+          "text": "copy",
+          "start_time": 155.06,
+          "end_time": 155.3
+        },
+        {
+          "text": " ",
+          "start_time": 155.3,
+          "end_time": 155.38
+        },
+        {
+          "text": "\u0995\u09b0\u09c7",
+          "start_time": 155.38,
+          "end_time": 155.66
+        },
+        {
+          "text": " ",
+          "start_time": 155.66,
+          "end_time": 155.74
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7",
+          "start_time": 155.74,
+          "end_time": 156.26
+        },
+        {
+          "text": " ",
+          "start_time": 156.26,
+          "end_time": 156.3
+        },
+        {
+          "text": "\u09b0\u09be\u0996\u09cb\u0964",
+          "start_time": 156.3,
+          "end_time": 157.08
+        },
+        {
+          "text": " ",
+          "start_time": 157.08,
+          "end_time": 157.12
+        },
+        {
+          "text": "\u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be",
+          "start_time": 157.12,
+          "end_time": 157.56
+        },
+        {
+          "text": " ",
+          "start_time": 157.56,
+          "end_time": 157.62
+        },
+        {
+          "text": "order",
+          "start_time": 157.62,
+          "end_time": 157.86
+        },
+        {
+          "text": " ",
+          "start_time": 157.86,
+          "end_time": 157.92
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 157.92,
+          "end_time": 158.04
+        },
+        {
+          "text": " ",
+          "start_time": 158.04,
+          "end_time": 158.08
+        },
+        {
+          "text": "\u09aa\u09b0",
+          "start_time": 158.08,
+          "end_time": 158.36
+        },
+        {
+          "text": " ",
+          "start_time": 158.36,
+          "end_time": 158.4
+        },
+        {
+          "text": "customer",
+          "start_time": 158.4,
+          "end_time": 158.86
+        },
+        {
+          "text": " ",
+          "start_time": 158.86,
+          "end_time": 158.96
+        },
+        {
+          "text": "\u0995\u09c7",
+          "start_time": 158.96,
+          "end_time": 159.08
+        },
+        {
+          "text": " ",
+          "start_time": 159.08,
+          "end_time": 159.16
+        },
+        {
+          "text": "WhatsApp",
+          "start_time": 159.16,
+          "end_time": 159.62
+        },
+        {
+          "text": " ",
+          "start_time": 159.62,
+          "end_time": 159.66
+        },
+        {
+          "text": "\u098f",
+          "start_time": 159.68,
+          "end_time": 159.7
+        },
+        {
+          "text": " ",
+          "start_time": 159.7,
+          "end_time": 159.8
+        },
+        {
+          "text": "link",
+          "start_time": 159.8,
+          "end_time": 159.98
+        },
+        {
+          "text": " ",
+          "start_time": 159.98,
+          "end_time": 160.04
+        },
+        {
+          "text": "\u099f\u09be",
+          "start_time": 160.04,
+          "end_time": 160.12
+        },
+        {
+          "text": " ",
+          "start_time": 160.12,
+          "end_time": 160.18
+        },
+        {
+          "text": "\u09aa\u09be\u09a0\u09be\u0993\u0964",
+          "start_time": 160.18,
+          "end_time": 161.12
+        },
+        {
+          "text": " ",
+          "start_time": 161.12,
+          "end_time": 161.18
+        },
+        {
+          "text": "\u09a7\u09be\u09aa",
+          "start_time": 161.18,
+          "end_time": 161.48
+        },
+        {
+          "text": " ",
+          "start_time": 161.48,
+          "end_time": 161.62
+        },
+        {
+          "text": "\u099a\u09be\u09b0,",
+          "start_time": 161.62,
+          "end_time": 161.92
+        },
+        {
+          "text": " ",
+          "start_time": 161.92,
+          "end_time": 162.44
+        },
+        {
+          "text": "Search",
+          "start_time": 162.44,
+          "end_time": 162.72
+        },
+        {
+          "text": " ",
+          "start_time": 162.72,
+          "end_time": 162.82
+        },
+        {
+          "text": "Console",
+          "start_time": 162.82,
+          "end_time": 163.28
+        },
+        {
+          "text": " ",
+          "start_time": 163.28,
+          "end_time": 163.4
+        },
+        {
+          "text": "\u09af\u09c1\u0995\u09cd\u09a4",
+          "start_time": 163.4,
+          "end_time": 163.66
+        },
+        {
+          "text": " ",
+          "start_time": 163.66,
+          "end_time": 163.76
+        },
+        {
+          "text": "\u0995\u09b0\u09cb\u0964",
+          "start_time": 163.76,
+          "end_time": 164.0
+        },
+        {
+          "text": " ",
+          "start_time": 164.0,
+          "end_time": 164.68
+        },
+        {
+          "text": "Google",
+          "start_time": 164.68,
+          "end_time": 164.94
+        },
+        {
+          "text": " ",
+          "start_time": 164.94,
+          "end_time": 165.0
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 165.0,
+          "end_time": 165.08
+        },
+        {
+          "text": " ",
+          "start_time": 165.08,
+          "end_time": 165.18
+        },
+        {
+          "text": "Search",
+          "start_time": 165.18,
+          "end_time": 165.44
+        },
+        {
+          "text": " ",
+          "start_time": 165.44,
+          "end_time": 165.5
+        },
+        {
+          "text": "Console",
+          "start_time": 165.5,
+          "end_time": 165.92
+        },
+        {
+          "text": " ",
+          "start_time": 165.92,
+          "end_time": 165.96
+        },
+        {
+          "text": "\u098f",
+          "start_time": 165.96,
+          "end_time": 166.02
+        },
+        {
+          "text": " ",
+          "start_time": 166.02,
+          "end_time": 166.14
+        },
+        {
+          "text": "shop",
+          "start_time": 166.14,
+          "end_time": 166.38
+        },
+        {
+          "text": " ",
+          "start_time": 166.38,
+          "end_time": 166.48
+        },
+        {
+          "text": "\u09af\u09cb\u0997",
+          "start_time": 166.48,
+          "end_time": 166.7
+        },
+        {
+          "text": " ",
+          "start_time": 166.7,
+          "end_time": 166.74
+        },
+        {
+          "text": "\u0995\u09b0\u09c7",
+          "start_time": 166.74,
+          "end_time": 166.94
+        },
+        {
+          "text": " ",
+          "start_time": 166.94,
+          "end_time": 167.02
+        },
+        {
+          "text": "\u09af\u09c7",
+          "start_time": 167.02,
+          "end_time": 167.18
+        },
+        {
+          "text": " ",
+          "start_time": 167.18,
+          "end_time": 167.24
+        },
+        {
+          "text": "code",
+          "start_time": 167.24,
+          "end_time": 167.46
+        },
+        {
+          "text": " ",
+          "start_time": 167.46,
+          "end_time": 167.54
+        },
+        {
+          "text": "\u09aa\u09be\u09ac\u09c7",
+          "start_time": 167.54,
+          "end_time": 167.82
+        },
+        {
+          "text": " ",
+          "start_time": 167.82,
+          "end_time": 168.16
+        },
+        {
+          "text": "\u09b8\u09c7\u099f\u09be",
+          "start_time": 168.16,
+          "end_time": 168.4
+        },
+        {
+          "text": " ",
+          "start_time": 168.4,
+          "end_time": 168.46
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7",
+          "start_time": 168.46,
+          "end_time": 169.0
+        },
+        {
+          "text": " ",
+          "start_time": 169.0,
+          "end_time": 169.12
+        },
+        {
+          "text": "paste",
+          "start_time": 169.12,
+          "end_time": 169.4
+        },
+        {
+          "text": " ",
+          "start_time": 169.4,
+          "end_time": 169.48
+        },
+        {
+          "text": "\u0995\u09b0\u09c7",
+          "start_time": 169.48,
+          "end_time": 169.76
+        },
+        {
+          "text": " ",
+          "start_time": 169.76,
+          "end_time": 169.84
+        },
+        {
+          "text": "save",
+          "start_time": 169.84,
+          "end_time": 170.08
+        },
+        {
+          "text": " ",
+          "start_time": 170.08,
+          "end_time": 170.16
+        },
+        {
+          "text": "\u0995\u09b0\u09cb\u0964",
+          "start_time": 170.16,
+          "end_time": 170.72
+        },
+        {
+          "text": " ",
+          "start_time": 170.72,
+          "end_time": 170.76
+        },
+        {
+          "text": "\u09a4\u09be\u09b0\u09aa\u09b0",
+          "start_time": 170.76,
+          "end_time": 171.18
+        },
+        {
+          "text": " ",
+          "start_time": 171.18,
+          "end_time": 171.24
+        },
+        {
+          "text": "verify",
+          "start_time": 171.24,
+          "end_time": 171.68
+        },
+        {
+          "text": " ",
+          "start_time": 171.68,
+          "end_time": 171.72
+        },
+        {
+          "text": "\u099a\u09be\u09aa\u09cb\u0964",
+          "start_time": 171.72,
+          "end_time": 172.56
+        },
+        {
+          "text": " ",
+          "start_time": 172.56,
+          "end_time": 172.64
+        },
+        {
+          "text": "\u09b6\u09c7\u09b7\u09c7",
+          "start_time": 172.64,
+          "end_time": 172.98
+        },
+        {
+          "text": " ",
+          "start_time": 172.98,
+          "end_time": 173.06
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993",
+          "start_time": 173.06,
+          "end_time": 173.46
+        },
+        {
+          "text": " ",
+          "start_time": 173.46,
+          "end_time": 173.54
+        },
+        {
+          "text": "\u09a5\u09c7\u0995\u09c7",
+          "start_time": 173.54,
+          "end_time": 173.88
+        },
+        {
+          "text": " ",
+          "start_time": 173.88,
+          "end_time": 173.96
+        },
+        {
+          "text": "Sitemap",
+          "start_time": 173.96,
+          "end_time": 174.5
+        },
+        {
+          "text": " ",
+          "start_time": 174.5,
+          "end_time": 174.56
+        },
+        {
+          "text": "link",
+          "start_time": 174.56,
+          "end_time": 174.78
+        },
+        {
+          "text": " ",
+          "start_time": 174.78,
+          "end_time": 174.88
+        },
+        {
+          "text": "copy",
+          "start_time": 174.88,
+          "end_time": 175.1
+        },
+        {
+          "text": " ",
+          "start_time": 175.1,
+          "end_time": 175.2
+        },
+        {
+          "text": "\u0995\u09b0\u09c7",
+          "start_time": 175.2,
+          "end_time": 175.44
+        },
+        {
+          "text": " ",
+          "start_time": 175.44,
+          "end_time": 175.5
+        },
+        {
+          "text": "\u09b8\u09c7\u0996\u09be\u09a8\u09c7",
+          "start_time": 175.5,
+          "end_time": 175.84
+        },
+        {
+          "text": " ",
+          "start_time": 175.84,
+          "end_time": 175.9
+        },
+        {
+          "text": "\u09a6\u09be\u0993\u0964",
+          "start_time": 175.92,
+          "end_time": 176.54
+        },
+        {
+          "text": " ",
+          "start_time": 176.54,
+          "end_time": 176.58
+        },
+        {
+          "text": "\u098f\u09a4\u09c7",
+          "start_time": 176.58,
+          "end_time": 176.8
+        },
+        {
+          "text": " ",
+          "start_time": 176.8,
+          "end_time": 176.88
+        },
+        {
+          "text": "Google",
+          "start_time": 176.88,
+          "end_time": 177.16
+        },
+        {
+          "text": " ",
+          "start_time": 177.16,
+          "end_time": 177.26
+        },
+        {
+          "text": "\u09a4\u09cb\u09ae\u09be\u09b0",
+          "start_time": 177.26,
+          "end_time": 177.52
+        },
+        {
+          "text": " ",
+          "start_time": 177.52,
+          "end_time": 177.56
+        },
+        {
+          "text": "shop",
+          "start_time": 177.56,
+          "end_time": 177.76
+        },
+        {
+          "text": " ",
+          "start_time": 177.76,
+          "end_time": 177.8
+        },
+        {
+          "text": "\u098f\u09b0",
+          "start_time": 177.82,
+          "end_time": 177.94
+        },
+        {
+          "text": " ",
+          "start_time": 177.94,
+          "end_time": 178.04
+        },
+        {
+          "text": "\u09b8\u09ac",
+          "start_time": 178.04,
+          "end_time": 178.34
+        },
+        {
+          "text": " ",
+          "start_time": 178.34,
+          "end_time": 178.38
+        },
+        {
+          "text": "\u09aa\u09be\u09a4\u09be",
+          "start_time": 178.38,
+          "end_time": 178.64
+        },
+        {
+          "text": " ",
+          "start_time": 178.64,
+          "end_time": 178.78
+        },
+        {
+          "text": "\u09b8\u09b9\u099c\u09c7",
+          "start_time": 178.78,
+          "end_time": 179.14
+        },
+        {
+          "text": " ",
+          "start_time": 179.14,
+          "end_time": 179.18
+        },
+        {
+          "text": "\u0996\u09c1\u0981\u099c\u09c7",
+          "start_time": 179.18,
+          "end_time": 179.46
+        },
+        {
+          "text": " ",
+          "start_time": 179.46,
+          "end_time": 179.5
+        },
+        {
+          "text": "\u09aa\u09be\u09af\u09bc\u0964",
+          "start_time": 179.5,
+          "end_time": 180.34
+        },
+        {
+          "text": " ",
+          "start_time": 180.34,
+          "end_time": 180.44
+        },
+        {
+          "text": "Search",
+          "start_time": 180.44,
+          "end_time": 180.82
+        },
+        {
+          "text": " ",
+          "start_time": 180.82,
+          "end_time": 180.9
+        },
+        {
+          "text": "Console",
+          "start_time": 180.9,
+          "end_time": 181.42
+        },
+        {
+          "text": " ",
+          "start_time": 181.42,
+          "end_time": 182.1
+        },
+        {
+          "text": "\u09b6\u09c1\u09a8\u09c7\u0987",
+          "start_time": 182.1,
+          "end_time": 182.4
+        },
+        {
+          "text": " ",
+          "start_time": 182.4,
+          "end_time": 182.48
+        },
+        {
+          "text": "\u09a4\u09cb",
+          "start_time": 182.48,
+          "end_time": 182.58
+        },
+        {
+          "text": " ",
+          "start_time": 182.58,
+          "end_time": 182.66
+        },
+        {
+          "text": "\u09ad\u09af\u09bc",
+          "start_time": 182.66,
+          "end_time": 182.88
+        },
+        {
+          "text": " ",
+          "start_time": 182.88,
+          "end_time": 182.94
+        },
+        {
+          "text": "\u09b2\u09be\u0997\u099b\u09c7\u0964",
+          "start_time": 182.94,
+          "end_time": 183.96
+        },
+        {
+          "text": " ",
+          "start_time": 183.96,
+          "end_time": 184.02
+        },
+        {
+          "text": "\u09ad\u09af\u09bc\u09c7\u09b0",
+          "start_time": 184.02,
+          "end_time": 184.36
+        },
+        {
+          "text": " ",
+          "start_time": 184.36,
+          "end_time": 184.44
+        },
+        {
+          "text": "\u0995\u09bf\u099b\u09c1",
+          "start_time": 184.44,
+          "end_time": 184.7
+        },
+        {
+          "text": " ",
+          "start_time": 184.7,
+          "end_time": 184.74
+        },
+        {
+          "text": "\u09a8\u09c7\u0987\u0964",
+          "start_time": 184.74,
+          "end_time": 185.32
+        },
+        {
+          "text": " ",
+          "start_time": 185.32,
+          "end_time": 185.36
+        },
+        {
+          "text": "\u09ae\u09bf\u09b7\u09cd\u099f\u09bf\u0993\u09a4\u09c7",
+          "start_time": 185.36,
+          "end_time": 186.0
+        },
+        {
+          "text": " ",
+          "start_time": 186.0,
+          "end_time": 186.04
+        },
+        {
+          "text": "\u09aa\u09cd\u09b0\u09a4\u09bf\u099f\u09be",
+          "start_time": 186.04,
+          "end_time": 186.46
+        },
+        {
+          "text": " ",
+          "start_time": 186.46,
+          "end_time": 186.52
+        },
+        {
+          "text": "\u09a7\u09be\u09aa\u09c7\u09b0",
+          "start_time": 186.52,
+          "end_time": 186.86
+        },
+        {
+          "text": " ",
+          "start_time": 186.86,
+          "end_time": 186.9
+        },
+        {
+          "text": "\u09aa\u09be\u09b6\u09c7",
+          "start_time": 186.9,
+          "end_time": 187.16
+        },
+        {
+          "text": " ",
+          "start_time": 187.16,
+          "end_time": 187.22
+        },
+        {
+          "text": "\u09b2\u09c7\u0996\u09be",
+          "start_time": 187.22,
+          "end_time": 187.48
+        },
+        {
+          "text": " ",
+          "start_time": 187.48,
+          "end_time": 187.52
+        },
+        {
+          "text": "\u0986\u099b\u09c7",
+          "start_time": 187.52,
+          "end_time": 187.76
+        },
+        {
+          "text": " ",
+          "start_time": 187.76,
+          "end_time": 187.9
+        },
+        {
+          "text": "\u0995\u09c0",
+          "start_time": 187.9,
+          "end_time": 188.04
+        },
+        {
+          "text": " ",
+          "start_time": 188.04,
+          "end_time": 188.08
+        },
+        {
+          "text": "\u0995\u09b0\u09a4\u09c7",
+          "start_time": 188.08,
+          "end_time": 188.36
+        },
+        {
+          "text": " ",
+          "start_time": 188.36,
+          "end_time": 188.4
+        },
+        {
+          "text": "\u09b9\u09ac\u09c7",
+          "start_time": 188.4,
+          "end_time": 188.64
+        },
+        {
+          "text": " ",
+          "start_time": 188.64,
+          "end_time": 189.04
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 189.04,
+          "end_time": 189.16
+        },
+        {
+          "text": " ",
+          "start_time": 189.16,
+          "end_time": 189.22
+        },
+        {
+          "text": "\u09b8\u09b0\u09be\u09b8\u09b0\u09bf",
+          "start_time": 189.22,
+          "end_time": 189.72
+        },
+        {
+          "text": " ",
+          "start_time": 189.72,
+          "end_time": 189.8
+        },
+        {
+          "text": "\u0996\u09cb\u09b2\u09be\u09b0",
+          "start_time": 189.8,
+          "end_time": 190.1
+        },
+        {
+          "text": " ",
+          "start_time": 190.1,
+          "end_time": 190.18
+        },
+        {
+          "text": "link",
+          "start_time": 190.18,
+          "end_time": 190.4
+        },
+        {
+          "text": " ",
+          "start_time": 190.4,
+          "end_time": 190.44
+        },
+        {
+          "text": "\u0993",
+          "start_time": 190.44,
+          "end_time": 190.48
+        },
+        {
+          "text": " ",
+          "start_time": 190.48,
+          "end_time": 190.54
+        },
+        {
+          "text": "\u09a6\u09c7\u0993\u09af\u09bc\u09be",
+          "start_time": 190.54,
+          "end_time": 190.74
+        },
+        {
+          "text": " ",
+          "start_time": 190.74,
+          "end_time": 190.8
+        },
+        {
+          "text": "\u0986\u099b\u09c7\u0964",
+          "start_time": 190.8,
+          "end_time": 191.6
+        },
+        {
+          "text": " ",
+          "start_time": 191.6,
+          "end_time": 191.64
+        },
+        {
+          "text": "\u09a4\u09be\u09b9\u09b2\u09c7",
+          "start_time": 191.64,
+          "end_time": 191.96
+        },
+        {
+          "text": " ",
+          "start_time": 191.96,
+          "end_time": 192.1
+        },
+        {
+          "text": "\u0995\u09be\u09b2\u0995\u09c7\u0987",
+          "start_time": 192.1,
+          "end_time": 192.52
+        },
+        {
+          "text": " ",
+          "start_time": 192.52,
+          "end_time": 192.6
+        },
+        {
+          "text": "\u0986\u09ae\u09bf",
+          "start_time": 192.6,
+          "end_time": 192.74
+        },
+        {
+          "text": " ",
+          "start_time": 192.74,
+          "end_time": 192.8
+        },
+        {
+          "text": "Google",
+          "start_time": 192.8,
+          "end_time": 193.04
+        },
+        {
+          "text": " ",
+          "start_time": 193.04,
+          "end_time": 193.08
+        },
+        {
+          "text": "\u098f",
+          "start_time": 193.08,
+          "end_time": 193.22
+        },
+        {
+          "text": " ",
+          "start_time": 193.22,
+          "end_time": 193.32
+        },
+        {
+          "text": "\u098f\u0995",
+          "start_time": 193.32,
+          "end_time": 193.46
+        },
+        {
+          "text": " ",
+          "start_time": 193.46,
+          "end_time": 193.52
+        },
+        {
+          "text": "\u09a8\u09ae\u09cd\u09ac\u09b0\u09c7\u0964",
+          "start_time": 193.52,
+          "end_time": 194.52
+        },
+        {
+          "text": " ",
+          "start_time": 194.52,
+          "end_time": 194.56
+        },
+        {
+          "text": "\u0989\u0981\u09b9\u09c1,",
+          "start_time": 194.6,
+          "end_time": 194.9
+        },
+        {
+          "text": " ",
+          "start_time": 194.9,
+          "end_time": 194.94
+        },
+        {
+          "text": "\u0989\u0981\u09b9\u09c1\u0964",
+          "start_time": 195.82,
+          "end_time": 196.16
+        },
+        {
+          "text": " ",
+          "start_time": 196.16,
+          "end_time": 197.02
+        },
+        {
+          "text": "Google",
+          "start_time": 197.02,
+          "end_time": 197.28
+        },
+        {
+          "text": " ",
+          "start_time": 197.28,
+          "end_time": 197.32
+        },
+        {
+          "text": "\u098f",
+          "start_time": 197.32,
+          "end_time": 197.38
+        },
+        {
+          "text": " ",
+          "start_time": 197.38,
+          "end_time": 197.52
+        },
+        {
+          "text": "\u0995\u09c7",
+          "start_time": 197.52,
+          "end_time": 197.72
+        },
+        {
+          "text": " ",
+          "start_time": 197.72,
+          "end_time": 197.76
+        },
+        {
+          "text": "\u0995\u09cb\u09a5\u09be\u09af\u09bc",
+          "start_time": 197.76,
+          "end_time": 198.08
+        },
+        {
+          "text": " ",
+          "start_time": 198.08,
+          "end_time": 198.12
+        },
+        {
+          "text": "\u0986\u09b8\u09ac\u09c7",
+          "start_time": 198.12,
+          "end_time": 198.56
+        },
+        {
+          "text": " ",
+          "start_time": 198.56,
+          "end_time": 198.92
+        },
+        {
+          "text": "\u09b8\u09c7\u099f\u09be",
+          "start_time": 198.92,
+          "end_time": 199.16
+        },
+        {
+          "text": " ",
+          "start_time": 199.16,
+          "end_time": 199.2
+        },
+        {
+          "text": "Google",
+          "start_time": 199.2,
+          "end_time": 199.46
+        },
+        {
+          "text": " ",
+          "start_time": 199.46,
+          "end_time": 199.56
+        },
+        {
+          "text": "\u09a8\u09bf\u099c\u09c7",
+          "start_time": 199.56,
+          "end_time": 199.84
+        },
+        {
+          "text": " ",
+          "start_time": 199.84,
+          "end_time": 199.88
+        },
+        {
+          "text": "\u09a0\u09bf\u0995",
+          "start_time": 199.88,
+          "end_time": 200.06
+        },
+        {
+          "text": " ",
+          "start_time": 200.06,
+          "end_time": 200.12
+        },
+        {
+          "text": "\u0995\u09b0\u09c7\u0964",
+          "start_time": 200.12,
+          "end_time": 200.8
+        },
+        {
+          "text": " ",
+          "start_time": 200.8,
+          "end_time": 200.86
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 200.86,
+          "end_time": 200.92
+        },
+        {
+          "text": " ",
+          "start_time": 200.92,
+          "end_time": 200.98
+        },
+        {
+          "text": "\u098f\u09a4\u09c7",
+          "start_time": 200.98,
+          "end_time": 201.22
+        },
+        {
+          "text": " ",
+          "start_time": 201.22,
+          "end_time": 201.28
+        },
+        {
+          "text": "\u0995\u09af\u09bc\u09c7\u0995",
+          "start_time": 201.28,
+          "end_time": 201.54
+        },
+        {
+          "text": " ",
+          "start_time": 201.54,
+          "end_time": 201.62
+        },
+        {
+          "text": "\u09b8\u09aa\u09cd\u09a4\u09be\u09b9",
+          "start_time": 201.62,
+          "end_time": 202.2
+        },
+        {
+          "text": " ",
+          "start_time": 202.2,
+          "end_time": 202.28
+        },
+        {
+          "text": "\u09ac\u09be",
+          "start_time": 202.28,
+          "end_time": 202.46
+        },
+        {
+          "text": " ",
+          "start_time": 202.46,
+          "end_time": 202.6
+        },
+        {
+          "text": "\u09a4\u09be\u09b0",
+          "start_time": 202.6,
+          "end_time": 202.8
+        },
+        {
+          "text": " ",
+          "start_time": 202.8,
+          "end_time": 202.84
+        },
+        {
+          "text": "\u09ac\u09c7\u09b6\u09bf",
+          "start_time": 202.84,
+          "end_time": 203.1
+        },
+        {
+          "text": " ",
+          "start_time": 203.1,
+          "end_time": 203.18
+        },
+        {
+          "text": "\u09b8\u09ae\u09af\u09bc",
+          "start_time": 203.18,
+          "end_time": 203.42
+        },
+        {
+          "text": " ",
+          "start_time": 203.42,
+          "end_time": 203.46
+        },
+        {
+          "text": "\u09b2\u09be\u0997\u09a4\u09c7",
+          "start_time": 203.46,
+          "end_time": 203.76
+        },
+        {
+          "text": " ",
+          "start_time": 203.76,
+          "end_time": 203.78
+        },
+        {
+          "text": "\u09aa\u09be\u09b0\u09c7\u0964",
+          "start_time": 203.8,
+          "end_time": 204.8
+        },
+        {
+          "text": " ",
+          "start_time": 204.8,
+          "end_time": 204.84
+        },
+        {
+          "text": "\u0995\u09c7\u0989",
+          "start_time": 204.84,
+          "end_time": 205.02
+        },
+        {
+          "text": " ",
+          "start_time": 205.02,
+          "end_time": 205.06
+        },
+        {
+          "text": "\u09af\u09a6\u09bf",
+          "start_time": 205.06,
+          "end_time": 205.28
+        },
+        {
+          "text": " ",
+          "start_time": 205.28,
+          "end_time": 205.34
+        },
+        {
+          "text": "\u09ac\u09b2\u09c7",
+          "start_time": 205.34,
+          "end_time": 205.64
+        },
+        {
+          "text": " ",
+          "start_time": 205.64,
+          "end_time": 205.94
+        },
+        {
+          "text": "\u0995\u09be\u09b2\u0995\u09c7\u0987",
+          "start_time": 205.94,
+          "end_time": 206.38
+        },
+        {
+          "text": " ",
+          "start_time": 206.38,
+          "end_time": 206.44
+        },
+        {
+          "text": "Google",
+          "start_time": 206.44,
+          "end_time": 206.66
+        },
+        {
+          "text": " ",
+          "start_time": 206.66,
+          "end_time": 206.7
+        },
+        {
+          "text": "\u098f",
+          "start_time": 206.7,
+          "end_time": 206.76
+        },
+        {
+          "text": " ",
+          "start_time": 206.76,
+          "end_time": 206.84
+        },
+        {
+          "text": "\u098f\u0995",
+          "start_time": 206.84,
+          "end_time": 206.96
+        },
+        {
+          "text": " ",
+          "start_time": 206.96,
+          "end_time": 207.0
+        },
+        {
+          "text": "\u09a8\u09ae\u09cd\u09ac\u09b0,",
+          "start_time": 207.0,
+          "end_time": 207.38
+        },
+        {
+          "text": " ",
+          "start_time": 207.38,
+          "end_time": 207.38
+        },
+        {
+          "text": "\u09ac\u09c1\u099d\u09ac\u09c7",
+          "start_time": 207.9,
+          "end_time": 208.36
+        },
+        {
+          "text": " ",
+          "start_time": 208.36,
+          "end_time": 208.44
+        },
+        {
+          "text": "\u09b8\u09c7",
+          "start_time": 208.44,
+          "end_time": 208.56
+        },
+        {
+          "text": " ",
+          "start_time": 208.56,
+          "end_time": 208.64
+        },
+        {
+          "text": "\u09b8\u09a4\u09cd\u09af\u09bf",
+          "start_time": 208.64,
+          "end_time": 208.96
+        },
+        {
+          "text": " ",
+          "start_time": 208.96,
+          "end_time": 209.0
+        },
+        {
+          "text": "\u09ac\u09b2\u099b\u09c7",
+          "start_time": 209.0,
+          "end_time": 209.32
+        },
+        {
+          "text": " ",
+          "start_time": 209.32,
+          "end_time": 209.38
+        },
+        {
+          "text": "\u09a8\u09be\u0964",
+          "start_time": 209.38,
+          "end_time": 209.54
+        },
+        {
+          "text": " ",
+          "start_time": 209.54,
+          "end_time": 210.36
+        },
+        {
+          "text": "\u09a4\u09c1\u09ae\u09bf",
+          "start_time": 210.36,
+          "end_time": 210.58
+        },
+        {
+          "text": " ",
+          "start_time": 210.58,
+          "end_time": 210.62
+        },
+        {
+          "text": "\u09b6\u09c1\u09a7\u09c1",
+          "start_time": 210.64,
+          "end_time": 210.88
+        },
+        {
+          "text": " ",
+          "start_time": 210.88,
+          "end_time": 210.96
+        },
+        {
+          "text": "\u09a7\u09be\u09aa\u0997\u09c1\u09b2\u09cb",
+          "start_time": 210.96,
+          "end_time": 211.52
+        },
+        {
+          "text": " ",
+          "start_time": 211.52,
+          "end_time": 211.58
+        },
+        {
+          "text": "\u09a0\u09bf\u0995\u09ae\u09a4\u09cb",
+          "start_time": 211.58,
+          "end_time": 212.02
+        },
+        {
+          "text": " ",
+          "start_time": 212.02,
+          "end_time": 212.08
+        },
+        {
+          "text": "\u09b6\u09c7\u09b7",
+          "start_time": 212.08,
+          "end_time": 212.26
+        },
+        {
+          "text": " ",
+          "start_time": 212.26,
+          "end_time": 212.34
+        },
+        {
+          "text": "\u0995\u09b0\u09cb",
+          "start_time": 212.34,
+          "end_time": 212.54
+        },
+        {
+          "text": " ",
+          "start_time": 212.54,
+          "end_time": 213.02
+        },
+        {
+          "text": "\u0986\u09b0",
+          "start_time": 213.02,
+          "end_time": 213.12
+        },
+        {
+          "text": " ",
+          "start_time": 213.12,
+          "end_time": 213.2
+        },
+        {
+          "text": "\u09a8\u09bf\u09af\u09bc\u09ae\u09bf\u09a4",
+          "start_time": 213.2,
+          "end_time": 213.74
+        },
+        {
+          "text": " ",
+          "start_time": 213.74,
+          "end_time": 213.82
+        },
+        {
+          "text": "review",
+          "start_time": 213.82,
+          "end_time": 214.1
+        },
+        {
+          "text": " ",
+          "start_time": 214.1,
+          "end_time": 214.2
+        },
+        {
+          "text": "\u099c\u09ae\u09be\u0993\u0964",
+          "start_time": 214.2,
+          "end_time": 214.54
+        },
+        {
+          "text": " ",
+          "start_time": 214.54,
+          "end_time": 215.24
+        },
+        {
+          "text": "\u0986\u09b0\u09c7",
+          "start_time": 215.24,
+          "end_time": 215.52
+        },
+        {
+          "text": " ",
+          "start_time": 215.52,
+          "end_time": 216.16
+        },
+        {
+          "text": "\u098f\u0987",
+          "start_time": 216.16,
+          "end_time": 216.3
+        },
+        {
+          "text": " ",
+          "start_time": 216.3,
+          "end_time": 216.36
+        },
+        {
+          "text": "\u09b8\u09ac",
+          "start_time": 216.36,
+          "end_time": 216.52
+        },
+        {
+          "text": " ",
+          "start_time": 216.52,
+          "end_time": 216.58
+        },
+        {
+          "text": "\u09a4\u09cb",
+          "start_time": 216.58,
+          "end_time": 216.66
+        },
+        {
+          "text": " ",
+          "start_time": 216.66,
+          "end_time": 216.68
+        },
+        {
+          "text": "\u0986\u09ae\u09be\u09a6\u09c7\u09b0",
+          "start_time": 216.7,
+          "end_time": 216.98
+        },
+        {
+          "text": " ",
+          "start_time": 216.98,
+          "end_time": 217.02
+        },
+        {
+          "text": "\u09aa\u09be\u09b6\u09c7\u0987\u0964",
+          "start_time": 217.02,
+          "end_time": 217.56
+        }
+      ]
+    }
+  ]
+}

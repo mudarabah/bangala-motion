@@ -19,6 +19,7 @@ import { TOTAL_SECONDS_18, Video18 } from "./v18/Mishtio";
 import { TOTAL_SECONDS_19, Video19 } from "./v19/MishtioCatalog";
 import { TOTAL_SECONDS_20, Video20 } from "./v20/MishtioNights";
 import { TOTAL_SECONDS_24, Video24 } from "./v24/MishtioExplainer";
+import { TOTAL_SECONDS_27, Video27 } from "./v27/GoogleSeo";
 import { TOTAL_SECONDS_25, Video25 } from "./v25/Tutor";
 import { TOTAL_SECONDS_26, Video26 } from "./v26/Invest";
 import { TOTAL_SECONDS_21, Video21 } from "./v21/NoStock";
@@ -41,6 +42,15 @@ export const RemotionRoot: React.FC = () => {
         />
       </Folder>
       <Folder name="Mishtio">
+        {/* 9:16 reel: 1080x1920 layout zoomed 2x; delivered at 1080x1920 (render --scale=0.5). */}
+        <Composition
+          id="GoogleShopSEO"
+          component={Video27}
+          durationInFrames={Math.ceil(TOTAL_SECONDS_27 * 30)}
+          fps={30}
+          width={2160}
+          height={3840}
+        />
         <Composition
           id="MishtioExplainer"
           component={Video24}
