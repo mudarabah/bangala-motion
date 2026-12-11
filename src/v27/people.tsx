@@ -5,17 +5,18 @@ import React from "react";
 import { useCurrentFrame } from "remotion";
 import { fonts } from "../theme";
 
-export type Who = "tania" | "apu" | "sumaiya" | "rumana";
-export const NAME: Record<Who, string> = { tania: "তানিয়া", apu: "মিষ্টি আপু", sumaiya: "সুমাইয়া", rumana: "রুমানা আপা" };
+export type Who = "tania" | "apu" | "sumaiya" | "rumana" | "nila";
+export const NAME: Record<Who, string> = { tania: "তানিয়া", apu: "মিষ্টি আপু", sumaiya: "সুমাইয়া", rumana: "রুমানা আপা", nila: "নীলা" };
 
 type Look = { bg: string; skin: string; hair: string; cloth: string; trim: string };
 const LOOK: Record<Who, Look> = {
   tania: { bg: "#FCE7F3", skin: "#F1C3A0", hair: "#2A1A16", cloth: "#F472B6", trim: "#FBCFE8" },
   apu: { bg: "#FFE4E6", skin: "#E3AE88", hair: "#33201A", cloth: "#9D174D", trim: "#F59E0B" },
   sumaiya: { bg: "#FEF3C7", skin: "#F3C9A6", hair: "#3A2418", cloth: "#F59E0B", trim: "#FDE68A" },
+  nila: { bg: "#FBEFD5", skin: "#EDBE98", hair: "#1E1412", cloth: "#1C1517", trim: "#D4AF37" },
   rumana: { bg: "#EDE9FE", skin: "#E9B894", hair: "#7C3AED", cloth: "#8B5CF6", trim: "#C4B5FD" },
 };
-const PHASE: Record<Who, number> = { tania: 0, apu: 41, sumaiya: 77, rumana: 23 };
+const PHASE: Record<Who, number> = { tania: 0, apu: 41, sumaiya: 77, rumana: 23, nila: 59 };
 
 // `talk` 0..1 opens the mouth; eyes blink on their own every ~3.6 s.
 export const Avatar: React.FC<{ who: Who; size: number; talk?: number; mood?: "calm" | "worried" | "happy"; style?: React.CSSProperties }> = ({
@@ -42,6 +43,7 @@ export const Avatar: React.FC<{ who: Who; size: number; talk?: number; mood?: "c
       <circle cx="60" cy="60" r="58" fill={L.bg} />
       <g clipPath={`url(#${id})`}>
         {/* hair behind the head */}
+        {who === "nila" ? <path d="M33 52 Q32 22 60 20 Q88 22 87 52 L92 100 Q76 104 60 102 Q44 104 28 100 Z" fill={L.hair} /> : null}
         {who === "sumaiya" ? <path d="M33 52 Q32 22 60 20 Q88 22 87 52 L90 92 Q76 98 60 96 Q44 98 30 92 Z" fill={L.hair} /> : null}
         {who === "tania" ? <path d="M36 54 Q34 24 60 22 Q86 24 84 54 L84 80 Q60 86 36 80 Z" fill={L.hair} /> : null}
         {who === "apu" ? <circle cx="60" cy="24" r="12" fill={L.hair} /> : null}
@@ -57,6 +59,10 @@ export const Avatar: React.FC<{ who: Who; size: number; talk?: number; mood?: "c
         {/* front hair */}
         {who === "apu" ? <path d="M38 54 Q38 32 60 32 Q82 32 82 54 Q74 40 60 41 Q46 40 38 54 Z" fill={L.hair} /> : null}
         {who === "tania" ? <path d="M38 52 Q40 32 60 32 Q80 32 82 52 Q70 38 58 42 Q46 44 38 52 Z" fill={L.hair} /> : null}
+        {who === "nila" ? <path d="M37 54 Q38 30 60 30 Q84 30 83 54 Q72 36 56 40 Q44 42 37 54 Z" fill={L.hair} /> : null}
+        {who === "nila" ? <path d="M30 108 Q60 96 90 108" stroke={L.trim} strokeWidth="3" fill="none" /> : null}
+        {who === "nila" ? <circle cx="37.5" cy="66" r="3.2" fill={L.trim} /> : null}
+        {who === "nila" ? <circle cx="82.5" cy="66" r="3.2" fill={L.trim} /> : null}
         {who === "sumaiya" ? <path d="M37 54 Q38 30 60 30 Q84 30 83 54 Q76 38 62 40 Q48 40 37 54 Z" fill={L.hair} /> : null}
         {who === "rumana" ? <path d="M36 60 Q36 30 60 30 Q84 30 84 60 Q80 38 60 37 Q40 38 36 60 Z" fill={L.hair} /> : null}
         {who === "rumana" ? <path d="M36 42 Q60 26 84 42" stroke={L.trim} strokeWidth="3" fill="none" /> : null}
