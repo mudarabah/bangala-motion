@@ -1,5 +1,5 @@
 // "আপনার এলাকায় আরও ১৯ জন হোম বেকার" — মিষ্টি আপুর কেক ব্যবসার ক্লাস (Mishtio), 9:16 reel.
-// Laid out in 1080x1920 design units, zoomed 2x (2160x3840 composition, rendered at scale 0.5).
+// Laid out and rendered natively at 1080x1920 (a 2x-zoomed 4K canvas dropped paint tiles on some frames).
 // One voice plays every role; the speaker card's talking face and name show who speaks.
 // Spoken lines are word ranges of src/v32/timeline.ts; labels, chips and the end card are the
 // script's on-screen text and visual notes. All numbers are the script's examples.
@@ -1190,7 +1190,7 @@ export const Video32: React.FC = () => {
   return (
     <PaletteProvider value={pinkPalette}>
       <AbsoluteFill>
-        <div style={{ position: "absolute", left: 0, top: 0, width: VW, height: VH, zoom: 2, overflow: "hidden" }}>
+        <div style={{ position: "absolute", left: 0, top: 0, width: VW, height: VH, overflow: "hidden" }}>
           <VBackground />
           {SCENES.map(([start, Comp], i) => {
             const last = i === SCENES.length - 1;

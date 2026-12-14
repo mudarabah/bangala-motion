@@ -48,7 +48,7 @@ export const RemotionRoot: React.FC = () => {
       </Folder>
       <Folder name="Mishtio">
         {/* 9:16 reel: 1080x1920 layout zoomed 2x; delivered at 1080x1920 (render --scale=0.5). */}
-        <Composition id="LocalQueen" component={Video32} durationInFrames={Math.ceil(TOTAL_SECONDS_32 * 30)} fps={30} width={2160} height={3840} />
+        <Composition id="LocalQueen" component={Video32} durationInFrames={Math.ceil(TOTAL_SECONDS_32 * 30)} fps={30} width={1080} height={1920} />
         <Composition id="TroubleTree" component={Video31} durationInFrames={Math.ceil(TOTAL_SECONDS_31 * 30)} fps={30} width={2160} height={3840} />
         <Composition id="DearHomeBaker" component={Video30} durationInFrames={Math.ceil(TOTAL_SECONDS_30 * 30)} fps={30} width={2160} height={3840} />
         <Composition id="JewelryWebsiteAd" component={Video29} durationInFrames={Math.ceil(TOTAL_SECONDS_29 * 30)} fps={30} width={2160} height={3840} />
