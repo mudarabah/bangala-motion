@@ -1197,7 +1197,7 @@ export const Video32: React.FC = () => {
             const from = Math.max(0, start - PRE);
             const to = last ? TOTAL_SECONDS_32 + 1 : SCENES[i + 1][0] - PRE + overlap;
             return (
-              <SlideScene key={i} from={i === 0 ? 0 : from} to={to} first={i === 0} last={last}>
+              <SlideScene key={i} from={i === 0 ? 0 : from} to={to} first={i === 0} last={last} push={false}>
                 <Comp />
               </SlideScene>
             );

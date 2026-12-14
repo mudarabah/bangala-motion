@@ -12,11 +12,12 @@ export const T_OUT = 14; // frames the old scene takes to leave
 const easeOut = Easing.out(Easing.cubic);
 const easeIn = Easing.in(Easing.cubic);
 
-const SlideFrame: React.FC<{ duration: number; first: boolean; last: boolean; children: React.ReactNode }> = ({ duration, first, last, children }) => {
+const SlideFrame: React.FC<{ duration: number; first: boolean; last: boolean; push: boolean; children: React.ReactNode }> = ({ duration, first, last, push: slowPush, children }) => {
   const frame = useCurrentFrame();
   const i = first ? 1 : interpolate(frame, [0, T_IN], [0, 1], { ...clamp, easing: easeOut });
   const o = last ? 0 : interpolate(frame, [duration - T_OUT, duration], [0, 1], { ...clamp, easing: easeIn });
-  const push = interpolate(frame, [0, duration], [1, 1.03]);
+  // the slow camera push re-scales text every frame, which makes small text shimmer; opt out with push={false}
+  const push = slowPush ? interpolate(frame, [0, duration], [1, 1.03]) : 1;
   const x = (1 - i) * 140 - o * 160;
   const scale = push * (0.97 + 0.03 * i) * (1 - 0.04 * o);
   const opacity = Math.min(i, 1 - o);
@@ -28,14 +29,14 @@ const SlideFrame: React.FC<{ duration: number; first: boolean; last: boolean; ch
   );
 };
 
-export const SlideScene: React.FC<{ from: number; to: number; first?: boolean; last?: boolean; children: React.ReactNode }> = ({ from, to, first = false, last = false, children }) => {
+export const SlideScene: React.FC<{ from: number; to: number; first?: boolean; last?: boolean; push?: boolean; children: React.ReactNode }> = ({ from, to, first = false, last = false, push = true, children }) => {
   const { fps } = useVideoConfig();
   const start = Math.max(0, Math.round(from * fps));
   const end = Math.round(to * fps);
   return (
     <Sequence from={start} durationInFrames={end - start} premountFor={fps}>
       <SceneStartProvider value={start}>
-        <SlideFrame duration={end - start} first={first} last={last}>
+        <SlideFrame duration={end - start} first={first} last={last} push={push}>
           {children}
         </SlideFrame>
       </SceneStartProvider>
