@@ -38,7 +38,7 @@ import {
 import { AbsoluteFill, Easing, Img, interpolate, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { Appear, Glass, IconTile, PaletteProvider, Pop, useProgress, useTime } from "../components/kit";
 import { SfxTrack, type Cue } from "../components/SoundDesign";
-import { fonts, greenPalette } from "../theme";
+import { fonts, pinkPalette } from "../theme";
 import { Sweep } from "../v4/parts";
 import { makeSay } from "../v11/sayf";
 import { SlideScene, T_OUT } from "../v24/transition";
@@ -49,11 +49,11 @@ const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const TOTAL_SECONDS_33 = audioDuration + tail;
 const VW = 1080;
 const VH = 1920;
-const INK = "#10261A";
-const MUTED = "#5B6F63";
+const INK = "#3D1029";
+const MUTED = "#8A5A72";
 const RED = "#DC2626";
-const GREEN: [string, string] = ["#86EFAC", "#16A34A"];
-const TEAL: [string, string] = ["#5EEAD4", "#0D9488"];
+const GREEN: [string, string] = ["#F9A8D4", "#DB2777"];
+const TEAL: [string, string] = ["#E9D5FF", "#A855F7"];
 const GOLD: [string, string] = ["#FDE68A", "#D97706"];
 const GREY: [string, string] = ["#E5E7EB", "#9CA3AF"];
 const LOGO = staticFile("logo.jpeg");
@@ -88,7 +88,7 @@ const Caption: React.FC = () => {
   return (
     <div style={{ position: "absolute", left: 50, top: 1150, width: 890, opacity: o, transform: `translateY(${(1 - inn) * 26}px)` }}>
       <Glass style={{ padding: "22px 30px 22px 22px", borderRadius: 40, display: "flex", gap: 24, alignItems: "center", minHeight: 190, background: "rgba(255,255,255,0.95)" }}>
-        <div style={{ flex: "none", width: 112, height: 112, borderRadius: 30, background: "white", boxShadow: "0 8px 20px rgba(20,83,45,0.12)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+        <div style={{ flex: "none", width: 112, height: 112, borderRadius: 30, background: "white", boxShadow: "0 8px 20px rgba(131,24,67,0.12)", display: "flex", alignItems: "center", justifyContent: "center" }}>
           <LogoIcon width={88} />
         </div>
         <div style={{ flex: 1, minHeight: 110, display: "flex", alignItems: "center" }}>
@@ -132,7 +132,7 @@ const Grad: React.FC<{ children: React.ReactNode; size: number; gold?: boolean; 
       fontWeight: 800,
       fontSize: size,
       lineHeight: 1.22,
-      backgroundImage: gold ? "linear-gradient(90deg, #D97706, #B45309)" : "linear-gradient(90deg, #16A34A, #0D9488)",
+      backgroundImage: gold ? "linear-gradient(90deg, #D97706, #B45309)" : "linear-gradient(90deg, #DB2777, #A855F7)",
       WebkitBackgroundClip: "text",
       backgroundClip: "text",
       color: "transparent",
@@ -152,25 +152,54 @@ const Phase: React.FC<{ from: number; to?: number; children: React.ReactNode }> 
 };
 
 const Chip: React.FC<{ icon: LucideIcon; tint?: [string, string]; children: React.ReactNode; size?: number; style?: React.CSSProperties }> = ({ icon, tint = GREEN, children, size = 30, style }) => (
-  <div style={{ display: "inline-flex", alignItems: "center", gap: 14, padding: "10px 24px 10px 10px", borderRadius: 999, background: "rgba(255,255,255,0.97)", boxShadow: "0 12px 28px rgba(20,83,45,0.12)", ...style }}>
+  <div style={{ display: "inline-flex", alignItems: "center", gap: 14, padding: "10px 24px 10px 10px", borderRadius: 999, background: "rgba(255,255,255,0.97)", boxShadow: "0 12px 28px rgba(131,24,67,0.12)", ...style }}>
     <IconTile icon={icon} tint={tint} size={size * 1.9} />
     <Txt size={size}>{children}</Txt>
   </div>
 );
 
-// Product photo, cropped to `ratio` (w/h). `left` keeps the left part (the right edge of some photos has shop icons).
-const PHOTOS: [string, boolean][] = [
-  ["products/earrings.jpg", false],
-  ["products/prod-brooch.jpg", true],
-  ["products/prod-floral.jpg", true],
-  ["products/earrings-green.jpg", false],
-  ["products/prod-pink.jpg", true],
+// Product photos (hair clips sent for this reel + earlier earrings). Each drifts slowly and catches a light sweep now and then.
+const PHOTOS: string[] = [
+  "products/parlour/clip2.jpg",
+  "products/parlour/clip1.jpg",
+  "products/parlour/clip3.jpg",
+  "products/parlour/clip5.jpg",
+  "products/parlour/clip4.jpg",
+  "products/earrings.jpg",
+  "products/earrings-green.jpg",
+  "products/parlour/clip-hair.jpg",
 ];
-const Photo: React.FC<{ k: number; w: number; h: number; style?: React.CSSProperties }> = ({ k, w, h, style }) => {
-  const [src, left] = PHOTOS[k % PHOTOS.length];
+const Photo: React.FC<{ k: number; w: number; h: number; style?: React.CSSProperties; still?: boolean }> = ({ k, w, h, style, still }) => {
+  const frame = useCurrentFrame();
+  const src = PHOTOS[k % PHOTOS.length];
+  const z = still ? 1.02 : 1.06 + 0.04 * Math.sin(frame / 70 + k * 1.7);
+  const dx = still ? 0 : Math.sin(frame / 90 + k) * 2;
+  const cyc = (frame + k * 37) % 150;
+  const shine = interpolate(cyc, [0, 40], [-0.6, 1.6], clamp);
   return (
-    <div style={{ width: w, height: h, borderRadius: 28, overflow: "hidden", border: "5px solid white", boxShadow: "0 18px 40px rgba(20,83,45,0.2)", background: "#F1F5F2", ...style }}>
-      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", objectPosition: left ? "8% 50%" : "50% 50%", transform: left ? "scale(1.25)" : undefined, transformOrigin: "0% 50%" }} />
+    <div style={{ width: w, height: h, borderRadius: 28, overflow: "hidden", border: "5px solid white", boxShadow: "0 18px 40px rgba(131,24,67,0.2)", background: "#FDF2F8", position: "relative", ...style }}>
+      <Img src={staticFile(src)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `scale(${z}) translateX(${dx}%)` }} />
+      <div style={{ position: "absolute", top: -h, left: shine * w - w * 0.3, width: w * 0.28, height: h * 3, transform: "rotate(25deg)", background: "linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.45), rgba(255,255,255,0))", pointerEvents: "none" }} />
+    </div>
+  );
+};
+
+// Endless strip of product photos sliding left.
+const Marquee: React.FC<{ y: number; size: number; speed?: number; from?: number; width?: number }> = ({ y, size, speed = 2.2, from = 0, width = VW }) => {
+  const frame = useCurrentFrame();
+  const gap = 22;
+  const step = size + gap;
+  const total = step * PHOTOS.length;
+  const off = (frame * speed + from) % total;
+  return (
+    <div style={{ position: "absolute", left: 0, top: y, width, height: size + 20, overflow: "hidden" }}>
+      {[0, 1, 2].flatMap((rep) =>
+        PHOTOS.map((_, k) => {
+          const x = rep * total + k * step - off;
+          if (x < -step || x > width + step) return null;
+          return <Photo key={`${rep}-${k}`} k={k} w={size} h={size} still style={{ position: "absolute", left: x, top: 6 }} />;
+        }),
+      )}
     </div>
   );
 };
@@ -179,7 +208,7 @@ const Corner: React.FC = () => (
   <div style={{ position: "absolute", left: 50, right: 50, top: 300, display: "flex", justifyContent: "space-between", alignItems: "center" }}>
     <Glass style={{ padding: "8px 22px 8px 12px", borderRadius: 999, display: "flex", alignItems: "center", gap: 12, background: "rgba(255,255,255,0.95)" }}>
       <LogoIcon width={56} />
-      <span style={{ fontFamily: fonts.body, fontWeight: 600, fontSize: 24, color: "#14532D" }}>মুদারাবাহ ট্রেড লিমিটেড</span>
+      <span style={{ fontFamily: fonts.body, fontWeight: 600, fontSize: 24, color: "#831843" }}>মুদারাবাহ ট্রেড লিমিটেড</span>
     </Glass>
     <div style={{ display: "flex", alignItems: "center", gap: 8, padding: "6px 16px", borderRadius: 999, background: "rgba(255,255,255,0.85)" }}>
       <Gem size={22} color="#D97706" />
@@ -188,15 +217,54 @@ const Corner: React.FC = () => (
   </div>
 );
 
+// [x, speed px/frame, size, phase, heart?] for the drifting petals and hearts.
+const FLOAT: [number, number, number, number, boolean][] = Array.from({ length: 14 }, (_, i) => [
+  (i * 263) % 1040,
+  0.9 + ((i * 7) % 5) * 0.25,
+  22 + ((i * 11) % 4) * 8,
+  ((i * 37) % 100) / 100,
+  i % 3 === 0,
+]);
+
 const VBackground: React.FC = () => {
   const frame = useCurrentFrame();
   const d = (p: number, a: number, ph = 0) => Math.sin(frame / p + ph) * a;
   return (
-    <AbsoluteFill style={{ background: "#F7FCF8", overflow: "hidden" }}>
-      <div style={{ position: "absolute", width: 1100, height: 1100, left: -420 + d(130, 50), top: -180 + d(150, 40, 1), background: "radial-gradient(closest-side, rgba(134,239,172,0.45), rgba(134,239,172,0))" }} />
+    <AbsoluteFill style={{ background: "#FFF7FA", overflow: "hidden" }}>
+      <div style={{ position: "absolute", width: 1100, height: 1100, left: -420 + d(130, 50), top: -180 + d(150, 40, 1), background: "radial-gradient(closest-side, rgba(249,168,212,0.45), rgba(249,168,212,0))" }} />
       <div style={{ position: "absolute", width: 1000, height: 1000, right: -420 + d(140, 50, 2), top: 640 + d(120, 50, 3), background: "radial-gradient(closest-side, rgba(253,214,140,0.42), rgba(253,214,140,0))" }} />
-      <div style={{ position: "absolute", width: 900, height: 900, left: -200 + d(160, 40, 4), bottom: -380, background: "radial-gradient(closest-side, rgba(45,212,191,0.22), rgba(45,212,191,0))" }} />
+      <div style={{ position: "absolute", width: 900, height: 900, left: -200 + d(160, 40, 4), bottom: -380, background: "radial-gradient(closest-side, rgba(216,180,254,0.22), rgba(216,180,254,0))" }} />
+      {FLOAT.map(([x0, sp, sz, ph, kind], i) => {
+        const y = VH + 80 - ((frame * sp + ph * 2400) % (VH + 200));
+        const x = x0 + Math.sin(frame / 50 + ph * 9) * 40;
+        const rot = Math.sin(frame / 40 + i) * 30;
+        const o = 0.35 + 0.2 * Math.sin(frame / 30 + i);
+        return kind ? (
+          <Heart key={i} size={sz} color="#F472B6" fill="#FBCFE8" style={{ position: "absolute", left: x, top: y, opacity: o, transform: `rotate(${rot}deg)` }} />
+        ) : (
+          <div key={i} style={{ position: "absolute", left: x, top: y, width: sz, height: sz * 0.7, borderRadius: "70% 0 70% 0", background: "linear-gradient(135deg, #FBCFE8, #F9A8D4)", opacity: o, transform: `rotate(${rot + 45}deg)` }} />
+        );
+      })}
     </AbsoluteFill>
+  );
+};
+
+// Ring of small sparks flying out once, used when something important appears.
+const Burst: React.FC<{ x: number; y: number; at: number; r?: number; n?: number }> = ({ x, y, at, r = 120, n = 10 }) => {
+  const { frame, f } = useTime();
+  const g = frame - f(at);
+  if (g < 0 || g > 30) return null;
+  const p = Easing.out(Easing.cubic)(g / 30);
+  return (
+    <>
+      {Array.from({ length: n }, (_, i) => {
+        const a = (i / n) * Math.PI * 2 + 0.3;
+        const d = r * p;
+        return (
+          <div key={i} style={{ position: "absolute", left: x + Math.cos(a) * d - 6, top: y + Math.sin(a) * d - 6, width: 12, height: 12, borderRadius: i % 2 ? "50%" : 3, background: i % 3 === 0 ? "#F59E0B" : "#EC4899", opacity: 1 - p, transform: `rotate(${45 + g * 6}deg) scale(${1 - p * 0.5})` }} />
+        );
+      })}
+    </>
   );
 };
 
@@ -205,14 +273,14 @@ const Sparkle: React.FC<{ x: number; y: number; at: number; size?: number }> = (
   const g = frame - f(at);
   if (g < 0) return null;
   const tw = 0.6 + 0.4 * Math.abs(Math.sin(g / 14 + x));
-  return <Sparkles size={size} color="#F59E0B" style={{ position: "absolute", left: x, top: y, opacity: Math.min(1, g / 8) * tw, transform: `scale(${0.8 + 0.2 * tw})` }} />;
+  return <Sparkles size={size} color="#EC4899" style={{ position: "absolute", left: x, top: y, opacity: Math.min(1, g / 8) * tw, transform: `scale(${0.8 + 0.2 * tw})` }} />;
 };
 
 // Section title at the top of a section (the caption card is hidden while it is read).
 const SectionTitle: React.FC<{ from: number; to: number; icon: LucideIcon; tint?: [string, string]; badge?: string }> = ({ from, to, icon, tint = GREEN, badge }) => (
   <Appear at={t(from) - 0.3} style={{ position: "absolute", left: 60, top: 390, width: 960 }}>
-    <div style={{ position: "relative", padding: 3, borderRadius: 36, background: "linear-gradient(120deg, #86EFAC, #16A34A, #F59E0B)", boxShadow: "0 18px 40px rgba(20,83,45,0.18)" }}>
-      <div style={{ borderRadius: 33, background: "rgba(250,255,251,0.98)", padding: "16px 24px", display: "flex", alignItems: "center", gap: 20, overflow: "hidden", position: "relative" }}>
+    <div style={{ position: "relative", padding: 3, borderRadius: 36, background: "linear-gradient(120deg, #F9A8D4, #DB2777, #F59E0B)", boxShadow: "0 18px 40px rgba(131,24,67,0.18)" }}>
+      <div style={{ borderRadius: 33, background: "rgba(255,250,252,0.98)", padding: "16px 24px", display: "flex", alignItems: "center", gap: 20, overflow: "hidden", position: "relative" }}>
         <IconTile icon={icon} tint={tint} size={74} />
         <div style={{ flex: 1 }}>
           <Say from={from} to={to} size={46} align="left" />
@@ -222,11 +290,21 @@ const SectionTitle: React.FC<{ from: number; to: number; icon: LucideIcon; tint?
         ) : null}
         <Sweep from={t(from) + 0.3} to={t(from) + 1.3} strength={0.45} />
       </div>
+      <Burst x={60} y={50} at={t(from) - 0.1} r={110} />
     </div>
   </Appear>
 );
 
 // ---------- 1. hook: the proposal title, jewellery, the greeting ----------
+
+// [photo, x, y, rotation, appear (s), w, h] — five clips fanned behind each other.
+const HOOK_FAN: [number, number, number, number, number, number, number][] = [
+  [1, 40, 110, -12, 0.25, 230, 290],
+  [4, 810, 110, 12, 0.35, 230, 290],
+  [2, 190, 50, -6, 0.15, 260, 330],
+  [3, 630, 50, 6, 0.2, 260, 330],
+  [0, 390, 0, 0, 0.05, 300, 380],
+];
 
 const Hook: React.FC = () => {
   const { frame } = useTime();
@@ -242,19 +320,20 @@ const Hook: React.FC = () => {
           পার্লার পার্টনারশিপ প্রস্তাব
         </Grad>
       </Appear>
-      <div style={{ position: "absolute", left: 60, top: 640, width: 960, height: 460 }}>
-        {[
-          [0, 40, 40, -8, 0.15],
-          [1, 340, 0, 0, 0.35],
-          [3, 640, 40, 8, 0.55],
-        ].map(([k, x, y, r, at]) => (
-          <Pop key={k} at={at} style={{ position: "absolute", left: x, top: y + float(k), transform: `rotate(${r}deg)` }}>
-            <Photo k={k} w={280} h={360} />
-          </Pop>
-        ))}
-        <Sparkle x={300} y={10} at={0.6} />
-        <Sparkle x={610} y={380} at={0.8} />
-        <Sparkle x={900} y={20} at={1.0} size={28} />
+      <div style={{ position: "absolute", left: 0, top: 620, width: VW, height: 500 }}>
+        <div style={{ position: "absolute", left: VW / 2 - 260, top: 0, width: 520, height: 520, borderRadius: "50%", background: "conic-gradient(from " + frame * 1.5 + "deg, rgba(244,114,182,0.0), rgba(244,114,182,0.45), rgba(253,214,140,0.5), rgba(244,114,182,0.0))", filter: "blur(18px)" }} />
+        {HOOK_FAN.map(([k, x, y, r, at, w, h]) => {
+          const p = interpolate(frame, [at * 30, at * 30 + 18], [0, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+          return (
+            <div key={k} style={{ position: "absolute", left: x, top: y + float(k) + (1 - p) * 300, opacity: p, transform: `rotate(${r * p + (1 - p) * r * 3}deg)`, zIndex: k === 0 ? 2 : 1 }}>
+              <Photo k={k} w={w} h={h} />
+            </div>
+          );
+        })}
+        <Sparkle x={250} y={40} at={0.6} />
+        <Sparkle x={780} y={420} at={0.8} />
+        <Sparkle x={860} y={30} at={1.0} size={28} />
+        <Burst x={VW / 2} y={250} at={0.5} r={300} n={16} />
       </div>
       <Appear at={t(2) - 0.2} style={{ position: "absolute", left: 50, top: 1150, width: 890 }}>
         <Glass style={{ padding: "26px 32px", borderRadius: 40, background: "rgba(255,255,255,0.96)", display: "flex", flexDirection: "column", gap: 6 }}>
@@ -282,8 +361,8 @@ const Parlour: React.FC = () => {
       <Phase from={t(8)} to={t(30)}>
         {/* mirror */}
         <Appear at={t(8)} style={{ position: "absolute", left: 340, top: 420, width: 400, height: 500 }}>
-          <div style={{ width: 400, height: 500, borderRadius: "200px 200px 40px 40px", background: "linear-gradient(160deg, #FFFFFF, #E7F6EC)", border: "10px solid #D4A017", boxShadow: `0 0 ${50 + Math.sin(frame / 10) * 8}px rgba(253,214,140,0.7), 0 24px 50px rgba(20,83,45,0.18)`, display: "flex", alignItems: "center", justifyContent: "center", position: "relative", overflow: "hidden" }}>
-            <Users size={180} color="#16A34A" strokeWidth={1.2} />
+          <div style={{ width: 400, height: 500, borderRadius: "200px 200px 40px 40px", background: "linear-gradient(160deg, #FFFFFF, #FCE7F3)", border: "10px solid #D4A017", boxShadow: `0 0 ${50 + Math.sin(frame / 10) * 8}px rgba(253,214,140,0.7), 0 24px 50px rgba(131,24,67,0.18)`, display: "flex", alignItems: "center", justifyContent: "center", position: "relative", overflow: "hidden" }}>
+            <Users size={180} color="#DB2777" strokeWidth={1.2} />
             <div style={{ position: "absolute", left: -60, top: 0, width: 120, height: 600, background: "linear-gradient(90deg, rgba(255,255,255,0), rgba(255,255,255,0.7), rgba(255,255,255,0))", transform: `translateX(${((frame % 120) / 120) * 600}px) rotate(18deg)` }} />
           </div>
         </Appear>
@@ -314,10 +393,10 @@ const Parlour: React.FC = () => {
         <div style={{ position: "absolute", left: 60, width: 960, top: 430, display: "flex", justifyContent: "center", gap: 30 }}>
           {[0, 1, 2].map((k) => (
             <Pop key={k} at={t(31) + k * 0.15}>
-              <div style={{ width: 200, height: 200, borderRadius: "50%", background: ["#DCFCE7", "#FEF3C7", "#CCFBF1"][k], display: "flex", alignItems: "flex-end", justifyContent: "center", overflow: "hidden", boxShadow: "0 14px 30px rgba(20,83,45,0.14)" }}>
+              <div style={{ width: 200, height: 200, borderRadius: "50%", background: ["#FCE7F3", "#FEF3C7", "#F3E8FF"][k], display: "flex", alignItems: "flex-end", justifyContent: "center", overflow: "hidden", boxShadow: "0 14px 30px rgba(131,24,67,0.14)" }}>
                 <svg viewBox="0 0 100 100" width={170} height={170}>
-                  <circle cx="50" cy="38" r="20" fill={["#16A34A", "#D97706", "#0D9488"][k]} opacity={0.75} />
-                  <path d="M12 100 C 12 72, 28 60, 50 60 C 72 60, 88 72, 88 100 Z" fill={["#16A34A", "#D97706", "#0D9488"][k]} opacity={0.75} />
+                  <circle cx="50" cy="38" r="20" fill={["#DB2777", "#D97706", "#A855F7"][k]} opacity={0.75} />
+                  <path d="M12 100 C 12 72, 28 60, 50 60 C 72 60, 88 72, 88 100 Z" fill={["#DB2777", "#D97706", "#A855F7"][k]} opacity={0.75} />
                 </svg>
               </div>
             </Pop>
@@ -359,10 +438,10 @@ const Path: React.FC = () => {
             <Txt size={30}>মুদারাবাহ</Txt>
           </Glass>
         </Appear>
-        <div style={{ flex: 1, height: 10, margin: "0 -6px", borderRadius: 5, background: "#DCFCE7", position: "relative" }}>
-          <div style={{ width: `${link * 100}%`, height: "100%", borderRadius: 5, background: "linear-gradient(90deg, #16A34A, #F59E0B)" }} />
-          <div style={{ position: "absolute", left: "50%", top: -50, transform: `translateX(-50%) scale(${0.6 + 0.4 * link})`, opacity: link, width: 100, height: 100, borderRadius: "50%", background: "white", boxShadow: "0 12px 26px rgba(20,83,45,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-            <Handshake size={56} color="#16A34A" />
+        <div style={{ flex: 1, height: 10, margin: "0 -6px", borderRadius: 5, background: "#FCE7F3", position: "relative" }}>
+          <div style={{ width: `${link * 100}%`, height: "100%", borderRadius: 5, background: "linear-gradient(90deg, #DB2777, #F59E0B)" }} />
+          <div style={{ position: "absolute", left: "50%", top: -50, transform: `translateX(-50%) scale(${0.6 + 0.4 * link})`, opacity: link, width: 100, height: 100, borderRadius: "50%", background: "white", boxShadow: "0 12px 26px rgba(131,24,67,0.2)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <Handshake size={56} color="#DB2777" />
           </div>
         </div>
         <Appear at={t(53)}>
@@ -375,15 +454,15 @@ const Path: React.FC = () => {
       {/* the counter, with a rising path */}
       <Appear at={t(59)} style={{ position: "absolute", left: 140, top: 820, width: 800, height: 290 }}>
         <svg width={800} height={290} style={{ position: "absolute", inset: 0, overflow: "visible" }}>
-          <rect x="0" y="170" width="800" height="120" rx="26" fill="#14532D" opacity={0.9} />
+          <rect x="0" y="170" width="800" height="120" rx="26" fill="#831843" opacity={0.9} />
           <rect x="0" y="160" width="800" height="26" rx="13" fill="#D4A017" />
-          <path d={`M 120 160 C 300 ${160 - 60 * rise}, 420 ${150 - 120 * rise}, ${120 + 560 * rise} ${160 - 150 * rise}`} stroke="#16A34A" strokeWidth={14} fill="none" strokeLinecap="round" opacity={rise > 0 ? 1 : 0} />
+          <path d={`M 120 160 C 300 ${160 - 60 * rise}, 420 ${150 - 120 * rise}, ${120 + 560 * rise} ${160 - 150 * rise}`} stroke="#DB2777" strokeWidth={14} fill="none" strokeLinecap="round" opacity={rise > 0 ? 1 : 0} />
         </svg>
         <div style={{ position: "absolute", left: 120 + 560 * rise - 30, top: 160 - 150 * rise - 30, opacity: rise, transform: `rotate(-25deg)` }}>
-          <ArrowRight size={60} color="#16A34A" strokeWidth={3} />
+          <ArrowRight size={60} color="#DB2777" strokeWidth={3} />
         </div>
         <Pop at={t(63)} style={{ position: "absolute", left: 40, top: 20 }}>
-          <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 28px 12px 14px", borderRadius: 999, background: "linear-gradient(90deg, #16A34A, #22C55E)", boxShadow: "0 14px 30px rgba(22,163,74,0.35)" }}>
+          <div style={{ display: "flex", alignItems: "center", gap: 12, padding: "12px 28px 12px 14px", borderRadius: 999, background: "linear-gradient(90deg, #DB2777, #EC4899)", boxShadow: "0 14px 30px rgba(219,39,119,0.35)" }}>
             <TrendingUp size={40} color="white" />
             <Txt size={40} color="white">
               নতুন আয়ের পথ
@@ -415,13 +494,9 @@ const Offer: React.FC = () => (
         <Say from={70} to={79} size={50} align="left" hi={[72, 73, 74, 75, 76, 77]} />
       </Glass>
     </Appear>
-    <div style={{ position: "absolute", left: 60, width: 960, top: 770, display: "flex", justifyContent: "center", gap: 22 }}>
-      {[0, 1, 2, 3].map((k) => (
-        <Pop key={k} at={t(77) + k * 0.12}>
-          <Photo k={k} w={200} h={150} />
-        </Pop>
-      ))}
-    </div>
+    <Appear at={t(77)} style={{ position: "absolute", left: 0, top: 0, width: VW, height: VH }}>
+      <Marquee y={782} size={150} />
+    </Appear>
     <Appear at={t(80)} style={{ position: "absolute", left: 60, top: 960, width: 960 }}>
       <Glass style={{ borderRadius: 40, padding: "28px 30px", background: "white", display: "flex", alignItems: "center", gap: 24, border: "3px solid #FCD34D" }}>
         <div style={{ flex: "none", display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
@@ -440,8 +515,8 @@ const Offer: React.FC = () => (
 
 const Bottle: React.FC<{ c: string; h: number }> = ({ c, h }) => (
   <div style={{ display: "flex", flexDirection: "column", alignItems: "center" }}>
-    <div style={{ width: 34, height: 26, borderRadius: 6, background: "#14532D" }} />
-    <div style={{ width: 90, height: h, borderRadius: 22, background: `linear-gradient(160deg, white, ${c})`, boxShadow: "0 10px 20px rgba(20,83,45,0.15)", border: "3px solid white" }} />
+    <div style={{ width: 34, height: 26, borderRadius: 6, background: "#831843" }} />
+    <div style={{ width: 90, height: h, borderRadius: 22, background: `linear-gradient(160deg, white, ${c})`, boxShadow: "0 10px 20px rgba(131,24,67,0.15)", border: "3px solid white" }} />
   </div>
 );
 
@@ -451,12 +526,12 @@ const Shelf: React.FC = () => {
     <>
       <div style={{ position: "absolute", left: 90, width: 900, top: 450, height: 430 }}>
         <div style={{ position: "absolute", left: 0, right: 0, top: 360, height: 26, borderRadius: 13, background: "#D4A017" }} />
-        <Appear at={t(92)} style={{ position: "absolute", left: 30, bottom: 70, display: "flex", gap: 18, alignItems: "flex-end" }}>
-          <Bottle c="#BBF7D0" h={170} />
+        <Appear at={t(87) + 0.3} style={{ position: "absolute", left: 30, bottom: 70, display: "flex", gap: 18, alignItems: "flex-end" }}>
+          <Bottle c="#FBCFE8" h={170} />
           <Bottle c="#FDE68A" h={210} />
-          <Bottle c="#CCFBF1" h={150} />
+          <Bottle c="#F3E8FF" h={150} />
         </Appear>
-        <Appear at={t(92)} style={{ position: "absolute", left: 40, top: 395 }}>
+        <Appear at={t(87) + 0.6} style={{ position: "absolute", left: 40, top: 395 }}>
           <Chip icon={Sparkles} tint={TEAL} size={26}>
             স্কিন কেয়ার
           </Chip>
@@ -511,8 +586,8 @@ const GiveTracker: React.FC = () => {
         const done = j < cur;
         void f;
         return (
-          <div key={j} style={{ width: on ? 76 : 60, height: on ? 76 : 60, borderRadius: 22, background: on ? "linear-gradient(135deg, #22C55E, #15803D)" : done ? "#DCFCE7" : "rgba(255,255,255,0.9)", border: on ? "none" : "2px solid #BBF7D0", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: on ? "0 10px 22px rgba(22,163,74,0.3)" : "none" }}>
-            {done ? <Check size={30} color="#15803D" strokeWidth={3} /> : <Icon size={on ? 38 : 30} color={on ? "white" : "#6BBF87"} />}
+          <div key={j} style={{ width: on ? 76 : 60, height: on ? 76 : 60, borderRadius: 22, background: on ? "linear-gradient(135deg, #EC4899, #BE185D)" : done ? "#FCE7F3" : "rgba(255,255,255,0.9)", border: on ? "none" : "2px solid #FBCFE8", display: "flex", alignItems: "center", justifyContent: "center", boxShadow: on ? "0 10px 22px rgba(219,39,119,0.3)" : "none" }}>
+            {done ? <Check size={30} color="#BE185D" strokeWidth={3} /> : <Icon size={on ? 38 : 30} color={on ? "white" : "#E879A9"} />}
           </div>
         );
       })}
@@ -542,13 +617,9 @@ const Give: React.FC = () => {
       <GiveTracker />
       <Phase from={t(121)} to={t(146)}>
         <GiveCard icon={Gem} tint={GOLD} title="বাছাই করা ট্রেন্ডি চায়না কালেকশন">
-          <div style={{ display: "flex", gap: 16, justifyContent: "center" }}>
-            {[0, 1, 2, 4].map((k) => (
-              <Pop key={k} at={t(126) + k * 0.12}>
-                <Photo k={k} w={200} h={210} />
-              </Pop>
-            ))}
-          </div>
+          <Appear at={t(126)} style={{ position: "relative", height: 240, margin: "0 -30px" }}>
+            <Marquee y={0} size={220} width={960} speed={2.6} />
+          </Appear>
           <Appear at={t(139)} style={{ alignSelf: "center" }}>
             <Chip icon={Sparkles} tint={GOLD} size={28}>
               যা সাধারণত পাড়ার মার্কেটে পাওয়া যায় না
@@ -559,9 +630,9 @@ const Give: React.FC = () => {
       <Phase from={t(146)} to={t(183)}>
         <GiveCard icon={BadgePercent} tint={GREEN} title="কম লাভে পাইকারি দাম">
           <div style={{ display: "flex", flexDirection: "column", gap: 12, padding: "10px 6px" }}>
-            <div style={{ display: "flex", height: 84, borderRadius: 22, overflow: "hidden", boxShadow: "inset 0 0 0 2px #DCFCE7" }}>
-              <div style={{ width: "58%", background: "linear-gradient(90deg, #BBF7D0, #86EFAC)", display: "flex", alignItems: "center", justifyContent: "center" }}>
-                <Txt size={30} color="#14532D">
+            <div style={{ display: "flex", height: 84, borderRadius: 22, overflow: "hidden", boxShadow: "inset 0 0 0 2px #FCE7F3" }}>
+              <div style={{ width: "58%", background: "linear-gradient(90deg, #FBCFE8, #F9A8D4)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+                <Txt size={30} color="#831843">
                   পাইকারি দাম
                 </Txt>
               </div>
@@ -588,9 +659,9 @@ const Give: React.FC = () => {
       <Phase from={t(183)} to={t(199)}>
         <GiveCard icon={CalendarDays} tint={TEAL} title="প্রতি ৩০ দিনে নতুন ডিজাইন">
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 40 }}>
-            <div style={{ width: 210, height: 210, borderRadius: "50%", background: `conic-gradient(#0D9488 ${interpolate(frame, [f(t(184)), f(t(187))], [0, 360], clamp)}deg, #CCFBF1 0deg)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
+            <div style={{ width: 210, height: 210, borderRadius: "50%", background: `conic-gradient(#A855F7 ${interpolate(frame, [f(t(184)), f(t(187))], [0, 360], clamp)}deg, #F3E8FF 0deg)`, display: "flex", alignItems: "center", justifyContent: "center" }}>
               <div style={{ width: 160, height: 160, borderRadius: "50%", background: "white", display: "flex", flexDirection: "column", alignItems: "center", justifyContent: "center" }}>
-                <Txt size={64} color="#0D9488">
+                <Txt size={64} color="#A855F7">
                   ৩০
                 </Txt>
                 <Txt size={26} color={MUTED}>
@@ -617,7 +688,7 @@ const Give: React.FC = () => {
         <GiveCard icon={RefreshCw} tint={GREEN} title="৯০ দিনের মধ্যে এক্সচেঞ্জ">
           <div style={{ display: "flex", alignItems: "center", justifyContent: "center", gap: 26 }}>
             <Photo k={4} w={190} h={190} />
-            <RefreshCw size={70} color="#16A34A" style={{ transform: `rotate(${interpolate(frame, [f(t(211)), f(t(212)) + 10], [0, 180], clamp)}deg)` }} />
+            <RefreshCw size={70} color="#DB2777" style={{ transform: `rotate(${interpolate(frame, [f(t(211)), f(t(212)) + 10], [0, 180], clamp)}deg)` }} />
             <Pop at={t(208)}>
               <Photo k={1} w={190} h={190} />
             </Pop>
@@ -661,8 +732,8 @@ const Give: React.FC = () => {
       <Phase from={t(238)}>
         <GiveCard icon={Truck} tint={GOLD} title="সারা দেশে ডেলিভারি, অটোমেটেড অর্ডার">
           <div style={{ position: "relative", height: 150, margin: "10px 20px 0" }}>
-            <div style={{ position: "absolute", left: 60, right: 60, top: 70, height: 10, borderRadius: 5, background: "#DCFCE7" }}>
-              <div style={{ width: `${truck * 100}%`, height: "100%", borderRadius: 5, background: "linear-gradient(90deg, #16A34A, #F59E0B)" }} />
+            <div style={{ position: "absolute", left: 60, right: 60, top: 70, height: 10, borderRadius: 5, background: "#FCE7F3" }}>
+              <div style={{ width: `${truck * 100}%`, height: "100%", borderRadius: 5, background: "linear-gradient(90deg, #DB2777, #F59E0B)" }} />
             </div>
             <div style={{ position: "absolute", left: 0, top: 30, display: "flex", flexDirection: "column", alignItems: "center", gap: 6 }}>
               <IconTile icon={Package} tint={GREEN} size={80} />
@@ -706,7 +777,7 @@ const ROWS2: [number, LucideIcon, string, string, [string, string]][] = [
 
 const Row: React.FC<{ at: number; icon: LucideIcon; label: string; value: string; tint: [string, string]; big?: boolean }> = ({ at, icon, label, value, tint, big }) => (
   <Appear at={at}>
-    <div style={{ display: "flex", alignItems: "center", gap: 18, padding: big ? "18px 24px" : "12px 22px", borderRadius: 28, background: "rgba(255,255,255,0.97)", boxShadow: "0 10px 24px rgba(20,83,45,0.1)" }}>
+    <div style={{ display: "flex", alignItems: "center", gap: 18, padding: big ? "18px 24px" : "12px 22px", borderRadius: 28, background: "rgba(255,255,255,0.97)", boxShadow: "0 10px 24px rgba(131,24,67,0.1)" }}>
       <IconTile icon={icon} tint={tint} size={big ? 78 : 64} />
       <Txt size={big ? 32 : 28} color={MUTED} weight={600} style={{ flex: "none", width: big ? 270 : 250 }}>
         {label}
@@ -761,8 +832,8 @@ const Steps: React.FC = () => {
           const done = j < cur;
           return (
             <Appear key={j} at={t(i)}>
-              <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "14px 22px", borderRadius: 30, background: on ? "white" : "rgba(255,255,255,0.85)", boxShadow: on ? "0 16px 34px rgba(22,163,74,0.22)" : "0 6px 14px rgba(20,83,45,0.06)", border: on ? "3px solid #86EFAC" : "3px solid transparent", transform: `scale(${on ? 1.02 : 1})` }}>
-                <div style={{ flex: "none", width: 64, height: 64, borderRadius: "50%", background: on || done ? "linear-gradient(135deg, #22C55E, #15803D)" : "#E5E7EB", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: fonts.display, fontWeight: 800, fontSize: 34, color: "white" }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "14px 22px", borderRadius: 30, background: on ? "white" : "rgba(255,255,255,0.85)", boxShadow: on ? "0 16px 34px rgba(219,39,119,0.22)" : "0 6px 14px rgba(131,24,67,0.06)", border: on ? "3px solid #F9A8D4" : "3px solid transparent", transform: `scale(${on ? 1.02 : 1})` }}>
+                <div style={{ flex: "none", width: 64, height: 64, borderRadius: "50%", background: on || done ? "linear-gradient(135deg, #EC4899, #BE185D)" : "#E5E7EB", display: "flex", alignItems: "center", justifyContent: "center", fontFamily: fonts.display, fontWeight: 800, fontSize: 34, color: "white" }}>
                   {done ? <Check size={34} color="white" strokeWidth={3} /> : (j + 1).toLocaleString("bn-BD")}
                 </div>
                 <IconTile icon={icon} tint={j === 0 ? GREEN : j % 2 ? GOLD : TEAL} size={62} />
@@ -801,7 +872,7 @@ const Changes: React.FC = () => {
           const on = j === cur;
           return (
             <Appear key={j} at={t(i)}>
-              <div style={{ display: "flex", alignItems: "center", gap: 20, padding: "10px 24px", borderRadius: 30, background: "white", boxShadow: on ? "0 16px 34px rgba(22,163,74,0.22)" : "0 6px 14px rgba(20,83,45,0.06)", border: on ? "3px solid #86EFAC" : "3px solid transparent", opacity: on ? 1 : 0.75 }}>
+              <div style={{ display: "flex", alignItems: "center", gap: 20, padding: "10px 24px", borderRadius: 30, background: "white", boxShadow: on ? "0 16px 34px rgba(219,39,119,0.22)" : "0 6px 14px rgba(131,24,67,0.06)", border: on ? "3px solid #F9A8D4" : "3px solid transparent", opacity: on ? 1 : 0.75 }}>
                 <IconTile icon={icon} tint={tint} size={74} />
                 {on ? <Grad size={40}>{label}</Grad> : <Txt size={36}>{label}</Txt>}
                 {j === 3 && on ? (
@@ -875,9 +946,9 @@ const Online: React.FC = () => {
       <SectionTitle from={495} to={501} icon={Store} tint={GOLD} badge="শীঘ্রই" />
       {/* phone */}
       <Appear at={t(502)} style={{ position: "absolute", left: 70, top: 540, width: 380 }}>
-        <div style={{ width: 380, height: 560, borderRadius: 52, background: "#1B2A21", padding: 12, boxShadow: "0 30px 60px rgba(16,38,26,0.3)" }}>
-          <div style={{ width: "100%", height: "100%", borderRadius: 42, background: "#F7FCF8", overflow: "hidden", display: "flex", flexDirection: "column" }}>
-            <div style={{ padding: "34px 18px 16px", background: "linear-gradient(120deg, #DCFCE7, #FEF3C7)", display: "flex", alignItems: "center", gap: 10 }}>
+        <div style={{ width: 380, height: 560, borderRadius: 52, background: "#2A1020", padding: 12, boxShadow: "0 30px 60px rgba(60,10,35,0.3)" }}>
+          <div style={{ width: "100%", height: "100%", borderRadius: 42, background: "#FFF7FA", overflow: "hidden", display: "flex", flexDirection: "column" }}>
+            <div style={{ padding: "34px 18px 16px", background: "linear-gradient(120deg, #FCE7F3, #FEF3C7)", display: "flex", alignItems: "center", gap: 10 }}>
               <IconTile icon={Store} tint={GOLD} size={52} />
               <Txt size={26}>আপনার পার্লার</Txt>
             </div>
@@ -885,7 +956,7 @@ const Online: React.FC = () => {
               {[0, 1, 2, 3].map((k) => (
                 <div key={k} style={{ display: "flex", flexDirection: "column", gap: 6 }}>
                   <Photo k={k} w={160} h={150} style={{ borderRadius: 18, border: "3px solid white" }} />
-                  <div style={{ height: 10, width: "70%", borderRadius: 5, background: "#DCFCE7" }} />
+                  <div style={{ height: 10, width: "70%", borderRadius: 5, background: "#FCE7F3" }} />
                 </div>
               ))}
             </div>
@@ -899,7 +970,7 @@ const Online: React.FC = () => {
             কাস্টমারের অর্ডার
           </Chip>
         </Appear>
-        <div style={{ height: 30, marginLeft: 40, width: 6, borderRadius: 3, background: flow > 0.4 ? "#16A34A" : "#DCFCE7" }} />
+        <div style={{ height: 30, marginLeft: 40, width: 6, borderRadius: 3, background: flow > 0.4 ? "#DB2777" : "#FCE7F3" }} />
         <Appear at={t(523)}>
           <Chip icon={Truck} size={26}>
             হেড অফিস থেকে পণ্য
@@ -974,10 +1045,10 @@ const Faq: React.FC = () => (
           </Appear>
           <Appear at={t(a0)} style={{ position: "absolute", left: 60, top: 800, width: 900 }}>
             <div style={{ display: "flex", alignItems: "flex-start", gap: 16 }}>
-              <div style={{ flex: "none", width: 96, height: 96, borderRadius: 28, background: "white", boxShadow: "0 8px 20px rgba(20,83,45,0.12)", display: "flex", alignItems: "center", justifyContent: "center" }}>
+              <div style={{ flex: "none", width: 96, height: 96, borderRadius: 28, background: "white", boxShadow: "0 8px 20px rgba(131,24,67,0.12)", display: "flex", alignItems: "center", justifyContent: "center" }}>
                 <LogoIcon width={76} />
               </div>
-              <div style={{ padding: "22px 30px", borderRadius: "10px 38px 38px 38px", background: "white", boxShadow: "0 14px 32px rgba(20,83,45,0.14)", border: "2px solid #BBF7D0" }}>
+              <div style={{ padding: "22px 30px", borderRadius: "10px 38px 38px 38px", background: "white", boxShadow: "0 14px 32px rgba(131,24,67,0.14)", border: "2px solid #FBCFE8" }}>
                 <Say from={a0} to={a1} size={42} align="left" />
               </div>
             </div>
@@ -993,7 +1064,7 @@ const Faq: React.FC = () => (
 const Contact: React.FC = () => (
   <>
     <Pop at={t(687)} style={{ position: "absolute", left: 60, width: 960, top: 520, display: "flex", justifyContent: "center" }}>
-      <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "22px 44px 22px 24px", borderRadius: 999, background: "linear-gradient(90deg, #16A34A, #22C55E)", boxShadow: "0 18px 40px rgba(22,163,74,0.35)" }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 18, padding: "22px 44px 22px 24px", borderRadius: 999, background: "linear-gradient(90deg, #DB2777, #EC4899)", boxShadow: "0 18px 40px rgba(219,39,119,0.35)" }}>
         <MessageCircle size={60} color="white" />
         <Txt size={46} color="white">
           হোয়াটসঅ্যাপে যোগাযোগ
@@ -1004,7 +1075,7 @@ const Contact: React.FC = () => (
       <Txt size={32} color={MUTED} weight={600}>
         বিস্তারিত জানতে
       </Txt>
-      <div style={{ position: "relative", padding: "18px 34px", borderRadius: 999, background: "white", border: "3px solid #86EFAC", boxShadow: "0 14px 30px rgba(20,83,45,0.15)", fontFamily: fonts.ui, fontWeight: 600, fontSize: 36, color: "#15803D", overflow: "hidden" }}>
+      <div style={{ position: "relative", padding: "18px 34px", borderRadius: 999, background: "white", border: "3px solid #F9A8D4", boxShadow: "0 14px 30px rgba(131,24,67,0.15)", fontFamily: fonts.ui, fontWeight: 600, fontSize: 36, color: "#BE185D", overflow: "hidden" }}>
         www.uddoktajourney.com/partner
         <Sweep from={t(694)} to={t(694) + 1.2} strength={0.6} />
       </div>
@@ -1021,6 +1092,10 @@ const Closing: React.FC = () => (
       <Say from={700} to={705} size={62} hi={[704, 705]} />
     </div>
     <Sparkle x={140} y={420} at={t(704)} />
+    <Burst x={VW / 2} y={600} at={t(704)} r={380} n={18} />
+    <Appear at={t(707)} style={{ position: "absolute", left: 0, top: 0, width: VW, height: VH }}>
+      <Marquee y={1250} size={140} speed={1.8} />
+    </Appear>
     <Sparkle x={900} y={660} at={t(705)} />
     <Appear at={t(706) - 0.2} style={{ position: "absolute", left: 60, width: 960, top: 760, display: "flex", flexDirection: "column", alignItems: "center", gap: 16 }}>
       <Txt size={32} color={MUTED} weight={600}>
@@ -1029,7 +1104,7 @@ const Closing: React.FC = () => (
       <Glass style={{ padding: "18px 26px", borderRadius: 36, background: "white" }}>
         <LogoFull width={380} />
       </Glass>
-      <div style={{ position: "relative", padding: "14px 32px", borderRadius: 999, background: "linear-gradient(90deg, #16A34A, #22C55E)", boxShadow: "0 16px 34px rgba(22,163,74,0.3)", fontFamily: fonts.ui, fontWeight: 600, fontSize: 32, color: "white", overflow: "hidden", marginTop: 10 }}>
+      <div style={{ position: "relative", padding: "14px 32px", borderRadius: 999, background: "linear-gradient(90deg, #DB2777, #EC4899)", boxShadow: "0 16px 34px rgba(219,39,119,0.3)", fontFamily: fonts.ui, fontWeight: 600, fontSize: 32, color: "white", overflow: "hidden", marginTop: 10 }}>
         www.uddoktajourney.com/partner
         <Sweep from={t(709)} to={t(709) + 1.2} />
       </div>
@@ -1073,7 +1148,7 @@ export const Video33: React.FC = () => {
   const { fps } = useVideoConfig();
   const overlap = T_OUT / fps;
   return (
-    <PaletteProvider value={greenPalette}>
+    <PaletteProvider value={pinkPalette}>
       <AbsoluteFill>
         <div style={{ position: "absolute", left: 0, top: 0, width: VW, height: VH, overflow: "hidden" }}>
           <VBackground />
